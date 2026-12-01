@@ -53,3 +53,45 @@ https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live
 # service-stitcher.clusters.pluto.tv: Pluto TV, official FAST platform (US): WeatherNation channel on Pluto TV's own stitcher (Comedy Central Latino left out: already in the directory). Reviewed 2026-12-01.
 #EXTINF:-1 tvg-id="WeatherNation.us",WeatherNation
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5bdce04659ee03633e758130/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5bdce04659ee03633e758130&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=217&terminate=false&userId=
+
+# Official free sports channels on FAST platforms (docs/curator.md step 3). Each link is the
+# platform's own channel (via jmp2.uk, resolved and judged at build time), matched to iptv-org by
+# name and checked by hand. Probed ok 2026-12-01. Reviewed 2026-12-01.
+# Pluto TV
+#EXTINF:-1 tvg-id="AWSN.us",AWSN
+https://jmp2.uk/plu-682e43b21295f98347710917.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFutbol.us",Pluto TV Fútbol
+https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8
+#EXTINF:-1 tvg-id="RacerBrasil.br",Racer Brasil
+https://jmp2.uk/plu-65a6818c7bdc8d0008457b21.m3u8
+# Samsung TV Plus
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us",CBS Sports Golazo Network
+https://jmp2.uk/stvp-US100000704
+#EXTINF:-1 tvg-id="NASCARChannel.us",NASCAR Channel
+https://jmp2.uk/stvp-US700021SM
+#EXTINF:-1 tvg-id="ScrippsSportsNetwork.us",Scripps Sports Network
+https://jmp2.uk/stvp-US400221W2
+#EXTINF:-1 tvg-id="FieldStream.us",Field & Stream
+https://jmp2.uk/stvp-USBD1200020Y4
+#EXTINF:-1 tvg-id="PadelTimeTV.us",Padel Time TV
+https://jmp2.uk/stvp-GB4700003NV
+#EXTINF:-1 tvg-id="automotorundsportchannel.de",auto motor und sport
+https://jmp2.uk/stvp-DEAK0500452A
+#EXTINF:-1 tvg-id="DF1.de",DF1
+https://jmp2.uk/stvp-DE400010IF
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de",More Than Sports TV
+https://jmp2.uk/stvp-DEBD26000034M
+#EXTINF:-1 tvg-id="JournalDuGolf.fr",Journal du Golf TV
+https://jmp2.uk/stvp-FR2000005YM
+#EXTINF:-1 tvg-id="SuperTennis.it",SuperTennis
+https://jmp2.uk/stvp-IT800003V4
+#EXTINF:-1 tvg-id="AdventureSportsNetwork.us",Adventure Sports Network
+https://jmp2.uk/stvp-ITBC400005TF
+#EXTINF:-1 tvg-id="TheBoatShow.us",The Boat Show
+https://jmp2.uk/stvp-IT18000098G
+#EXTINF:-1 tvg-id="PickleballNow.in",Pickleball Now
+https://jmp2.uk/stvp-IN4600020Q3
+#EXTINF:-1 tvg-id="wedotvSports.ch",wedotv Sports
+https://jmp2.uk/stvp-IN2100015RL
+#EXTINF:-1 tvg-id="wedotvCars.ch",wedotv Cars
+https://jmp2.uk/stvp-IN3300004EI
