@@ -105,7 +105,9 @@ geo-locked stream looks dead from the cloud). Never add channels to that list in
   (`chore: weekly curation <date>`), a pull request whose body lists every host accepted (with
   the evidence) or rejected, every policy change and every removal.
 - Merge it yourself with a squash merge once it is open (`gh api -X PUT repos/<owner>/<repo>/pulls/<n>/merge -f merge_method=squash`).
-- Then start the build so the directory updates today:
+  If the merge is refused (a permission prompt or rule), leave the pull request open, ready for
+  review, and put its link at the top of the report as the one thing a person needs to do.
+- After a merge, start the build so the directory updates today:
   `gh api -X POST repos/streamline-iptv/iptv-playlists/actions/workflows/build.yml/dispatches -f ref=main`.
 - If nothing changed, open no pull request.
 
