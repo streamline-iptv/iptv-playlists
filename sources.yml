@@ -25,6 +25,12 @@ sources:
     path: sources/sea-curated.m3u
     # reviewed from discovered/REPORT.md: only CDN accounts that serve one broadcaster's own channels
 
+  - id: reviewed
+    name: Streams reviewed by the weekly curator agent
+    kind: curated
+    path: sources/reviewed.m3u
+    # reviewed from discovered/candidates.json following docs/curator.md
+
   - id: discovered
     name: Streams found by scripts/discover.py
     kind: discovered

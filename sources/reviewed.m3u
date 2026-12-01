@@ -1,0 +1,5 @@
+#EXTM3U
+# Streams the weekly curator agent reviewed from discovered/candidates.json (docs/curator.md).
+# Each group sits on one host that serves a single broadcaster's own free channels, or an
+# official FAST platform account; the owner, the evidence and the review date are noted above
+# each group. Like every other source, these still have to pass POLICY.md at each daily build.
