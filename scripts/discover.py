@@ -6,8 +6,9 @@ every entry that names a known channel (tvg-id in iptv-org/database):
 - served from the channel's own website domain, and not yet listed: added to
   discovered/official.m3u, which the daily build merges like any other source (so it
   still has to pass POLICY.md and the playback check);
-- served from an allowlisted CDN only: counted in discovered/REPORT.md for a person to
-  review, never added automatically (relays of paid channels often sit on such CDNs);
+- served from an allowlisted CDN only: counted in discovered/REPORT.md and written to
+  discovered/candidates.json (grouped by host) for review (docs/curator.md), never added
+  automatically (relays of paid channels often sit on such CDNs);
 - anything else: ignored.
 
 Searches for the focus in sources.yml (countries and categories) run first, so playlists
@@ -46,6 +47,9 @@ MAX_FILES = 200
 MAX_BYTES = 5 * 1024 * 1024
 OFFICIAL = ROOT / "discovered" / "official.m3u"
 REPORT = ROOT / "discovered" / "REPORT.md"
+# Machine-readable list of this run's CDN-hosted streams, grouped by stream host, for the
+# weekly curator agent (docs/curator.md) to review. Never merged into the directory as is.
+CANDIDATES = ROOT / "discovered" / "candidates.json"
 RETRIES = 4
 MAX_WAIT = 120  # seconds; keeps the job well inside its 30-minute timeout
 # The job has 30 minutes. Runs on 2026-10-19, 11-09 and 11-16 were cancelled at that limit
@@ -195,6 +199,7 @@ def main() -> None:
         sys.exit("code search returned no playlist files; nothing to report")
 
     rows, added = [], []
+    candidates: dict[str, dict[str, dict]] = {}  # stream host -> url -> entry
     texts = fetch_all(files, deadline)
     for url in files:
         text = texts.get(url)
@@ -217,6 +222,17 @@ def main() -> None:
                 known.add(s.url)
             else:
                 review += 1
+                host = (urllib.parse.urlsplit(s.url).hostname or "").lower()
+                candidates.setdefault(host, {}).setdefault(s.url, {
+                    "channel": s.channel_id + ("@" + s.feed_id if s.feed_id else ""),
+                    "title": s.title,
+                    "country": channel.country,
+                    "categories": list(channel.categories),
+                    "website": channel.website,
+                    "url": s.url,
+                    "options": s.options,
+                    "playlist": url,
+                })
         if identified:
             rows.append((url, len(streams), identified, official, review, focused))
 
@@ -242,6 +258,14 @@ def main() -> None:
         tags = ", ".join(f"{k} {v}" for k, v in focused.most_common())
         lines.append(f"| {url} | {total} | {identified} | {official} | {review} | {tags} |")
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    groups = sorted(
+        ({"host": host, "channels": len({e["channel"].split("@")[0] for e in entries.values()}),
+          "streams": sorted(entries.values(), key=lambda e: (e["channel"], e["url"]))}
+         for host, entries in candidates.items()),
+        key=lambda g: (-g["channels"], g["host"]),
+    )
+    CANDIDATES.write_text(json.dumps({"generated": stamp, "hosts": groups}, ensure_ascii=False, indent=1) + "\n",
+                          encoding="utf-8")
     print(f"{len(rows)} playlists with known channels, {len(added)} official streams added")
 
 
