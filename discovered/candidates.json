@@ -1,0 +1,5588 @@
+{
+ "generated": "2026-12-01",
+ "hosts": [
+  {
+   "host": "dsgtq5sngxkde.cloudfront.net",
+   "channels": 25,
+   "streams": [
+    {
+     "channel": "ABCAustralia.au@SD",
+     "title": "ABC Australia (Vision+)",
+     "country": "AU",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.abcaustralia.net.au/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/abcaus/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "AlJazeera.qa@Arabic",
+     "title": "Al Jazeera Arabic",
+     "country": "QA",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.aljazeera.net/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/bbcworld/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "AnhuiTV.cn@SD",
+     "title": "Anhui TV (Vision+)",
+     "country": "CN",
+     "categories": [],
+     "website": "http://www.ahtv.cn/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/anhui/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "CelebritiesTV.id",
+     "title": "CelebritiesTV (Vision+)",
+     "country": "ID",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.mncchannels.com/micro/mncinfotainment",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/celebrities/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "CinemachiXtra.uk@SD",
+     "title": "Uniquest (Vision+)",
+     "country": "UK",
+     "categories": [
+      "movies"
+     ],
+     "website": "https://www.mimyuni.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/uniques/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "DragonTV.cn@SD",
+     "title": "Shanghai Dragon TV (Vision+)",
+     "country": "CN",
+     "categories": [
+      "general"
+     ],
+     "website": "https://weibo.com/dongfangweishifqt",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/shanghai/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "FTV.tw@SD",
+     "title": "Formosa (Vision+)",
+     "country": "TW",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.ftv.com.tw/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/formosa/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "Galaxy.id@SD",
+     "title": "Galaxy (Vision+)",
+     "country": "ID",
+     "categories": [
+      "movies"
+     ],
+     "website": "https://www.k-vision.tv/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/galaxy/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "HITS.sg@SD",
+     "title": "Hits (Vision+)",
+     "country": "SG",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://www.hitstv.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/hits/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "HanacarakaTV.id",
+     "title": "Hanacaraka TV (2)",
+     "country": "ID",
+     "categories": [],
+     "website": "",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "HunanTV.cn@SD",
+     "title": "Hunan TV (Vision+)",
+     "country": "CN",
+     "categories": [],
+     "website": "https://www.mgtv.com/tv/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/hunan/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "IDXChannel.id@SD",
+     "title": "IDX (Vision+)",
+     "country": "ID",
+     "categories": [
+      "business"
+     ],
+     "website": "https://www.idxchannel.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "JiangsuTV.cn@SD",
+     "title": "Jiangsu TV (Vision+)",
+     "country": "CN",
+     "categories": [],
+     "website": "http://www.jstv.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/jiangsu/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "KidsTV.id",
+     "title": "Kids TV (Vision+)",
+     "country": "ID",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://www.mncchannels.com/micro/Kids-TV",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/hapykids/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "Moji.id@SD",
+     "title": "Moji TV (Vision+)",
+     "country": "ID",
+     "categories": [
+      "general"
+     ],
+     "website": "https://moji.id/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/moji/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "SPOTV2.id",
+     "title": "SPOTV 2 (Vision+)",
+     "country": "ID",
+     "categories": [
+      "sports"
+     ],
+     "website": "",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "SindoNewsTV.id",
+     "title": "SindoNews (Vision+)",
+     "country": "ID",
+     "categories": [
+      "news"
+     ],
+     "website": "http://www.mncchannels.com/micro/mncnews",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/sindonews/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "SoccerChannel.id",
+     "title": "SOCCER CHANNEL(Vision+)",
+     "country": "ID",
+     "categories": [],
+     "website": "https://www.mncchannels.com/micro/Soccer-Channel",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/soccer/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "Sportstars.id",
+     "title": "SPORTSTARS",
+     "country": "ID",
+     "categories": [
+      "sports"
+     ],
+     "website": "https://www.mncchannels.com/micro/MNC-Sport",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "Sportstars2.id",
+     "title": "SPORTSTARS 2 (Vision+)",
+     "country": "ID",
+     "categories": [
+      "sports"
+     ],
+     "website": "https://www.mncchannels.com/micro/MNC-Sport",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/ss2/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "TV5MondeAsia.fr@SD",
+     "title": "TV5 Monde (Vision+)",
+     "country": "FR",
+     "categories": [],
+     "website": "https://apac.tv5monde.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/tv5/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "Thrill.hk@SD",
+     "title": "Thriil (Vision+)",
+     "country": "HK",
+     "categories": [
+      "movies"
+     ],
+     "website": "http://www.thrill-tv.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/thrill/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "VisionPrime.id",
+     "title": "Vision Prime (Vision+)",
+     "country": "ID",
+     "categories": [],
+     "website": "https://www.mncchannels.com/micro/vision-prime",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/visionprime/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "ZeeBioskop.id",
+     "title": "Zee Bioskop (Vision+)",
+     "country": "ID",
+     "categories": [],
+     "website": "https://www.zeebioskop.com/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/zeebioskop/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    },
+    {
+     "channel": "tvNAsia.hk@SD",
+     "title": "TVN (Vision+)",
+     "country": "HK",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.tvnasia.net/",
+     "url": "https://dsgtq5sngxkde.cloudfront.net/tvn/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/dhanytv.m3u"
+    }
+   ]
+  },
+  {
+   "host": "bcovlive-a.akamaihd.net",
+   "channels": 11,
+   "streams": [
+    {
+     "channel": "AlMamlakaTV.jo",
+     "title": "Al Mamlaka TV (1080p)",
+     "country": "JO",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.almamlakatv.com/",
+     "url": "https://bcovlive-a.akamaihd.net/4109c7ba30fd4a44ad9afe917c67a8c8/eu-central-1/6415809151001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlMashhad.ae",
+     "title": "Al Mashhad (1080p)",
+     "country": "AE",
+     "categories": [
+      "news"
+     ],
+     "website": "https://almashhad.com",
+     "url": "https://bcovlive-a.akamaihd.net/20c3ca22be3c4f03b30afbf3c92cfd14/ap-south-1/6313884884001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlQaheraNews.eg",
+     "title": "Al Qahera News (1080p) [Not 24/7]",
+     "country": "EG",
+     "categories": [
+      "news"
+     ],
+     "website": "https://alqaheranews.net/",
+     "url": "https://bcovlive-a.akamaihd.net/d30cbb3350af4cb7a6e05b9eb1bfd850/eu-west-1/6057955906001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AsharqNews.sa",
+     "title": "Asharq News (1080p)",
+     "country": "SA",
+     "categories": [
+      "business",
+      "news"
+     ],
+     "website": "https://asharq.com/",
+     "url": "https://bcovlive-a.akamaihd.net/0b75ef0a49e24704a4ca023d3a82c2df/ap-south-1/6203311941001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AsharqNewsPortrait.sa",
+     "title": "Asharq News Portrait (1280p)",
+     "country": "SA",
+     "categories": [
+      "business",
+      "news"
+     ],
+     "website": "https://asharq.com/",
+     "url": "https://bcovlive-a.akamaihd.net/ed81ac1118414d4fa893d3a83ccec9be/eu-central-1/6203311941001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "RotanaCinemaKSA.sa",
+     "title": "Rotana Cinema KSA (1080p)",
+     "country": "SA",
+     "categories": [
+      "movies"
+     ],
+     "website": "http://www.cinema.rotana.net/",
+     "url": "https://bcovlive-a.akamaihd.net/9527a892aeaf43019fd9eeb77ad1516e/eu-central-1/6057955906001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "SSport2.tr@SD",
+     "title": "S Sport 2",
+     "country": "TR",
+     "categories": [
+      "sports"
+     ],
+     "website": "https://www.ssport.tv/",
+     "url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/was.m3u"
+    },
+    {
+     "channel": "TVMax.pa@SD",
+     "title": "TVMax (720p)",
+     "country": "PA",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.tvmax-9.com/",
+     "url": "https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    },
+    {
+     "channel": "TaiwanPlusTV.tw@SD",
+     "title": "Taiwan Plus TV (1080p)",
+     "country": "TW",
+     "categories": [],
+     "website": "https://www.taiwanplus.com",
+     "url": "https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    },
+    {
+     "channel": "i24NEWSArabic.il",
+     "title": "I24 News Arabic (720p)",
+     "country": "IL",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.i24news.tv/ar/",
+     "url": "https://bcovlive-a.akamaihd.net/773a2fa387914315ad11e6957cd54f6e/eu-central-1/5377161796001/playlist-all_dvr.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "i24NEWSEnglishWorld.il",
+     "title": "i24 News",
+     "country": "IL",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.i24news.tv/en/",
+     "url": "https://bcovlive-a.akamaihd.net/6e3dd61ac4c34d6f8fb9698b565b9f50/eu-central-1/5377161796001/playlist-all_dvr.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mdstrm.com",
+   "channels": 11,
+   "streams": [
+    {
+     "channel": "AztecaUno.mx",
+     "title": "Azteca Uno",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.tvazteca.com/aztecauno",
+     "url": "https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosBajio.mx@SD",
+     "title": "Multimedios Bajio",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimedios.com/video/bajio-tv-en-vivo/v17351",
+     "url": "https://mdstrm.com/live-stream-playlist/5d4b0fec848918070128c8cb.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosCDMX.mx@SD",
+     "title": "Multimedios CDMX",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimedios.com/television",
+     "url": "https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosCiudadJuarez.mx@SD",
+     "title": "Multimedios Ciudad Juarez",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimedios.com/video/ciudad-juarez-tv-en-vivo/v19824",
+     "url": "https://mdstrm.com/live-stream-playlist/5d9e440d675235586a92be7f.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosGuadalajara.mx@SD",
+     "title": "Multimedios Guadalajara",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimediostv.com/programas",
+     "url": "https://mdstrm.com/live-stream-playlist/5c54d38ca392a5119bb0aa0d.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosLaguna.mx@SD",
+     "title": "Multimedios Laguna",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimediostv.com/programas",
+     "url": "https://mdstrm.com/live-stream-playlist/57bf686a61ff39e1085d43e1.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosMonterrey.mx@SD",
+     "title": "Multimedios Monterrey",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimediostv.com/programas",
+     "url": "https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosPuebla.mx@SD",
+     "title": "Multimedios Puebla",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimedios.com/video/puebla-tv-en-vivo/v17946",
+     "url": "https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "MultimediosSaltillo.mx@SD",
+     "title": "Multimedios Saltillo",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.multimedios.com/video/saltillo-tv-en-vivo/v17784",
+     "url": "https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "TVPlus.cl",
+     "title": "TV+ [Geo-blocked]",
+     "country": "CL",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.tvmas.tv/",
+     "url": "https://mdstrm.com/live-stream-playlist/5c0e8b19e4c87f3f2d3e6a59.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "Teleritmo.mx@SD",
+     "title": "Teleritmo",
+     "country": "MX",
+     "categories": [],
+     "website": "https://www.multimedios.com/television",
+     "url": "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5f700d5b2c46f.streamlock.net",
+   "channels": 10,
+   "streams": [
+    {
+     "channel": "Canal12Web.ar@SD",
+     "title": "Canal 12 Puerto Madryn (720p) [Not 24/7]",
+     "country": "AR",
+     "categories": [],
+     "website": "https://canal12web.com/",
+     "url": "https://5f700d5b2c46f.streamlock.net/madryntv/madryntv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    },
+    {
+     "channel": "Canal22.ar@SD",
+     "title": "Canal 22 (720p)",
+     "country": "AR",
+     "categories": [],
+     "website": "https://canal22web.com/",
+     "url": "https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    },
+    {
+     "channel": "ChacraTV.ar@SD",
+     "title": "Chacra TV",
+     "country": "AR",
+     "categories": [
+      "outdoor"
+     ],
+     "website": "http://www.chacratv.com/",
+     "url": "https://5f700d5b2c46f.streamlock.net/chacratv/chacratv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    },
+    {
+     "channel": "ElSelloTVMadariaga.ar",
+     "title": "El SelloTV Madariaga (720p)",
+     "country": "AR",
+     "categories": [
+      "general"
+     ],
+     "website": "https://elsellotv.com.ar",
+     "url": "https://5f700d5b2c46f.streamlock.net/elsellotv/elsellotv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "Radio3CadenaPatagonia.ar",
+     "title": "Radio 3 Cadena Patagonia (720p)",
+     "country": "AR",
+     "categories": [
+      "general"
+     ],
+     "website": "https://radio3cadenapatagonia.com.ar/",
+     "url": "https://5f700d5b2c46f.streamlock.net/radio3/radio3/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "RadioSublimeGraciaTV.ar@SD",
+     "title": "Radio Sublime Gracia TV (720p)",
+     "country": "AR",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://sublimegraciatv.com/",
+     "url": "https://5f700d5b2c46f.streamlock.net/sublime/sublime/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    },
+    {
+     "channel": "TheCabbinFM.ar@SD",
+     "title": "The Cabbin FM (1080p)",
+     "country": "AR",
+     "categories": [
+      "music"
+     ],
+     "website": "https://thecabinn.com.ar/",
+     "url": "https://5f700d5b2c46f.streamlock.net/thecabinn/thecabinn/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    },
+    {
+     "channel": "UnirioTV.ar",
+     "title": "Unirio TV (720p)",
+     "country": "AR",
+     "categories": [],
+     "website": "https://uniriotv.unrc.edu.ar/",
+     "url": "https://5f700d5b2c46f.streamlock.net/uniriotv/uniriotv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "VTV.ar@SD",
+     "title": "VerTV (VTV) (720p) [Not 24/7]",
+     "country": "AR",
+     "categories": [],
+     "website": "http://quierovertv.com/",
+     "url": "https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    },
+    {
+     "channel": "VTVMendoza.ar",
+     "title": "VTV Mendoza (720p)",
+     "country": "AR",
+     "categories": [
+      "general"
+     ],
+     "website": "",
+     "url": "https://5f700d5b2c46f.streamlock.net/vtvmendoza/vtvmendoza/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "59d39900ebfb8.streamlock.net",
+   "channels": 8,
+   "streams": [
+    {
+     "channel": "AdinkraTV.gh@SD",
+     "title": "Adinkra TV (1080p)",
+     "country": "GH",
+     "categories": [],
+     "website": "",
+     "url": "https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    },
+    {
+     "channel": "DegaTV.us@SD",
+     "title": "Dega TV (720p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://59d39900ebfb8.streamlock.net/saintlouisltv/saintlouisltv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    },
+    {
+     "channel": "Globovision.ve@SD",
+     "title": "Globovision (720p)",
+     "country": "VE",
+     "categories": [
+      "general"
+     ],
+     "website": "https://globovision.com/",
+     "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/ve.m3u"
+    },
+    {
+     "channel": "IslaTV.ve@SD",
+     "title": "Isla TV (480p)",
+     "country": "VE",
+     "categories": [
+      "general"
+     ],
+     "website": "https://islatv.tv/",
+     "url": "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/ve.m3u"
+    },
+    {
+     "channel": "LaTop1077.hn@SD",
+     "title": "La Top 107.7",
+     "country": "HN",
+     "categories": [
+      "music"
+     ],
+     "website": "https://www.latop.hn/",
+     "url": "https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/music.m3u"
+    },
+    {
+     "channel": "RadioTeleHit.ht@SD",
+     "title": "Radio Tele Hit",
+     "country": "HT",
+     "categories": [
+      "music"
+     ],
+     "website": "http://www.hitfmhaiti.com/tele-hit/",
+     "url": "https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/music.m3u"
+    },
+    {
+     "channel": "RadioTeleKajou.us@SD",
+     "title": "Radio Tele Kajou (480p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://59d39900ebfb8.streamlock.net/RadioTelekAJOU/RadioTelekAJOU/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    },
+    {
+     "channel": "RadioTeleWisdom.us@SD",
+     "title": "Radio Tele Wisdom (360p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://radiotelewisdom.com/",
+     "url": "https://59d39900ebfb8.streamlock.net/daniel/daniel/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "63b03f7689049.streamlock.net",
+   "channels": 7,
+   "streams": [
+    {
+     "channel": "AfaqTV.iq",
+     "title": "Afaq TV",
+     "country": "IQ",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.afaq.tv/",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/1/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlAyyamTV.iq",
+     "title": "Al Ayyam TV",
+     "country": "IQ",
+     "categories": [],
+     "website": "",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/6/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlEshraqTV.iq",
+     "title": "Al Eshraq TV",
+     "country": "IQ",
+     "categories": [
+      "news"
+     ],
+     "website": "https://aleshraqtv.iq/",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/19/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlEtejah.iq",
+     "title": "Al Etejah TV",
+     "country": "IQ",
+     "categories": [
+      "news"
+     ],
+     "website": "http://www.aletejahtv.iq/",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/33/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlNujabaTV.iq",
+     "title": "Al Nujaba",
+     "country": "IQ",
+     "categories": [
+      "news"
+     ],
+     "website": "http://www.alnujaba-news.com/",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/3/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlahadTV.iq",
+     "title": "Al Ahad TV",
+     "country": "IQ",
+     "categories": [
+      "general"
+     ],
+     "website": "https://alahad.iq/",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/7/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlghadeerTV.iq",
+     "title": "Al Ghadeer TV",
+     "country": "IQ",
+     "categories": [
+      "news"
+     ],
+     "website": "http://alghadeertv.net/",
+     "url": "http://63b03f7689049.streamlock.net:1935/live/2/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5ca3e84a76d30.streamlock.net",
+   "channels": 6,
+   "streams": [
+    {
+     "channel": "TVCuatro41.mx@SD",
+     "title": "TV Cuatro 4.1 (1080p)",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.tvcuatro.com/",
+     "url": "https://5ca3e84a76d30.streamlock.net/tv4gto/tv4gto.smil/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    },
+    {
+     "channel": "TVCuatro43.mx@SD",
+     "title": "TV Cuatro 4.3",
+     "country": "MX",
+     "categories": [
+      "sports"
+     ],
+     "website": "https://tvcuatro.tv/4-3/",
+     "url": "https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "TVCuatro44.mx@SD",
+     "title": "TV Cuatro 4.4",
+     "country": "MX",
+     "categories": [
+      "education"
+     ],
+     "website": "https://tvcuatro.tv/4-4/",
+     "url": "https://5ca3e84a76d30.streamlock.net/tv44gto/tv44gto.smil/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "TVPObregon.mx@SD",
+     "title": "TVP Obregón (720p) [Not 24/7]",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://tvpacifico.mx/",
+     "url": "https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    },
+    {
+     "channel": "TVUG.mx@SD",
+     "title": "TV UG (1080p) [Not 24/7]",
+     "country": "MX",
+     "categories": [
+      "education"
+     ],
+     "website": "https://ugto.mx/sirth/television/",
+     "url": "https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    },
+    {
+     "channel": "UACJTV.mx@SD",
+     "title": "UACJ-TV [Not 24/7]",
+     "country": "MX",
+     "categories": [
+      "education"
+     ],
+     "website": "https://comunica.uacj.mx/uacj-tv2",
+     "url": "https://5ca3e84a76d30.streamlock.net/uacj/videouacj/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-stream-bronxnet.cablecast.tv",
+   "channels": 6,
+   "streams": [
+    {
+     "channel": "BXArts.us@SD",
+     "title": "BX Arts (720p)",
+     "country": "US",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://www.bronxnet.org/watch/",
+     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "BXCulture.us@SD",
+     "title": "BX Culture (720p)",
+     "country": "US",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://www.bronxnet.org/watch/",
+     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "BXInform.us@SD",
+     "title": "BX Inform (1080p)",
+     "country": "US",
+     "categories": [
+      "general",
+      "news"
+     ],
+     "website": "https://www.bronxnet.org/watch/",
+     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "BXInspire.us@SD",
+     "title": "BX Inspire (720p)",
+     "country": "US",
+     "categories": [
+      "religious",
+      "general"
+     ],
+     "website": "https://www.bronxnet.org/watch/",
+     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "BXOmni.us@SD",
+     "title": "BX Omni (720p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.bronxnet.org/watch/",
+     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "NYXT.us@SD",
+     "title": "NYXT (1080p)",
+     "country": "US",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://www.mnn.org/channels/nyxt",
+     "url": "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5c2974786200d.streamlock.net",
+   "channels": 5,
+   "streams": [
+    {
+     "channel": "MidpenMediaCenterChannel26.us@SD",
+     "title": "Midpen Media Center Channel 26",
+     "country": "US",
+     "categories": [],
+     "website": "https://midpenmedia.org/local-tv/",
+     "url": "https://5c2974786200d.streamlock.net/live-chan26/ngrp:ch26_all/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "MidpenMediaCenterChannel28.us@SD",
+     "title": "Midpen Media Center Channel 28",
+     "country": "US",
+     "categories": [
+      "education"
+     ],
+     "website": "https://midpenmedia.org/local-tv/",
+     "url": "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "MidpenMediaCenterChannel29.us@SD",
+     "title": "Midpen Media Center Channel 29",
+     "country": "US",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://midpenmedia.org/local-tv/",
+     "url": "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "MidpenMediaCenterChannel30.us@SD",
+     "title": "Midpen Media Center Channel 30",
+     "country": "US",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://midpenmedia.org/local-tv/",
+     "url": "https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/culture.m3u"
+    },
+    {
+     "channel": "MidpenMediaCenterChannel75.us@SD",
+     "title": "Midpen Media Center Channel 75",
+     "country": "US",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://midpenmedia.org/local-tv/",
+     "url": "https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/culture.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5f22d76e220e1.streamlock.net",
+   "channels": 5,
+   "streams": [
+    {
+     "channel": "DITV80.it@SD",
+     "title": "DI.TV 80",
+     "country": "IT",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.di-tv.net/diretta-streaming/ditv-80/",
+     "url": "https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/quality/sd.m3u"
+    },
+    {
+     "channel": "IuniorTV.it@SD",
+     "title": "Iunior TV",
+     "country": "IT",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://iuniortv.blogspot.com/2021/06/iunior-tv-e-una-televisione-tematica.html",
+     "url": "https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "MedjugorjeItaliaTV.it@SD",
+     "title": "Medjugorje Italia TV",
+     "country": "IT",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.medjugorjeitaliatv.net/",
+     "url": "https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/culture.m3u"
+    },
+    {
+     "channel": "PaciContemporaryChannel.it@SD",
+     "title": "Paci Contemporary Channel",
+     "country": "IT",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://www.pacicontemporary.com/",
+     "url": "https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/culture.m3u"
+    },
+    {
+     "channel": "TLTMolise.it@SD",
+     "title": "TLT Molise",
+     "country": "IT",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.tltmolise.it/",
+     "url": "https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/quality/sd.m3u"
+    }
+   ]
+  },
+  {
+   "host": "vglivessai.akamaized.net",
+   "channels": 5,
+   "streams": [
+    {
+     "channel": "BharatExpress.in@SD",
+     "title": "Bharat Express",
+     "country": "IN",
+     "categories": [
+      "news"
+     ],
+     "website": "https://bharatexpress.com/live-tv",
+     "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e029a22c-cbd9-493b-9b37-e7f0cabe78cc/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/ur.m3u"
+    },
+    {
+     "channel": "DailyPostTV.in@SD",
+     "title": "Daily Post TV",
+     "country": "IN",
+     "categories": [
+      "news"
+     ],
+     "website": "",
+     "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/103b8dd3-a888-4d1d-89a5-8a4bc25e48c1/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u"
+    },
+    {
+     "channel": "GujaratFirst.in@SD",
+     "title": "Gujarat First",
+     "country": "IN",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.gujaratfirst.com/",
+     "url": "https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u"
+    },
+    {
+     "channel": "RPlusGold.in@SD",
+     "title": "R Plus Gold",
+     "country": "IN",
+     "categories": [],
+     "website": "https://rplus.in/",
+     "url": "https://vglivessai.akamaized.net/ptnr-lg/title-Rplus_Gold/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/33172241-82f7-4c91-8ae8-4754309b66a0/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/bn.m3u"
+    },
+    {
+     "channel": "TV7Bharat.in@SD",
+     "title": "TV7 Bharat",
+     "country": "IN",
+     "categories": [
+      "news"
+     ],
+     "website": "https://tv7bharat.tv/",
+     "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/hi.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5fb24b460df87.streamlock.net",
+   "channels": 4,
+   "streams": [
+    {
+     "channel": "CineAr.ar",
+     "title": "CINE.AR (720p) [Not 24/7]",
+     "country": "AR",
+     "categories": [
+      "movies"
+     ],
+     "website": "http://tv.cine.ar/",
+     "url": "https://5fb24b460df87.streamlock.net/live-cont.ar/cinear/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "DeporTV.ar",
+     "title": "DeporTV (1080p)",
+     "country": "AR",
+     "categories": [
+      "sports"
+     ],
+     "website": "http://deportv.gov.ar/",
+     "url": "https://5fb24b460df87.streamlock.net/live-cont.ar/deportv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/MahoChan/JustForFun/HEAD/iptv/streams/ar.m3u"
+    },
+    {
+     "channel": "Encuentro.ar",
+     "title": "ENCUENTRO",
+     "country": "AR",
+     "categories": [
+      "culture"
+     ],
+     "website": "http://encuentro.gob.ar/",
+     "url": "https://5fb24b460df87.streamlock.net/live-cont.ar/encuentro/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/ryuzein/Pandawa-Eazy-Tools/HEAD/IPTV/lista3argentina.m3u"
+    },
+    {
+     "channel": "Pakapaka.ar",
+     "title": "Pakapaka (720p)",
+     "country": "AR",
+     "categories": [
+      "kids"
+     ],
+     "website": "http://www.pakapaka.gob.ar/",
+     "url": "https://5fb24b460df87.streamlock.net/live-cont.ar/pakapaka/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "538d0bde28ccf.streamlock.net",
+   "channels": 3,
+   "streams": [
+    {
+     "channel": "Aunar.ar",
+     "title": "Aunar (720p)",
+     "country": "AR",
+     "categories": [
+      "culture",
+      "travel"
+     ],
+     "website": "https://www.tvpublica.com.ar/",
+     "url": "https://538d0bde28ccf.streamlock.net/live-cont.ar/mirador/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "DeporTV.ar",
+     "title": "DeporTV (1080p) [Not 24/7]",
+     "country": "AR",
+     "categories": [
+      "sports"
+     ],
+     "website": "http://deportv.gov.ar/",
+     "url": "https://538d0bde28ccf.streamlock.net/live-cont.ar/deportv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "Encuentro.ar",
+     "title": "Encuentro (1080p)",
+     "country": "AR",
+     "categories": [
+      "culture"
+     ],
+     "website": "http://encuentro.gob.ar/",
+     "url": "https://538d0bde28ccf.streamlock.net/live-cont.ar/encuentro/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5dcabf026b188.streamlock.net",
+   "channels": 3,
+   "streams": [
+    {
+     "channel": "AfarinBaxcha.iq@SD",
+     "title": "Afarin Baxcha (1080p)",
+     "country": "IQ",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://afarin.tv/",
+     "url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/arab.m3u"
+    },
+    {
+     "channel": "OTV.gh@SD",
+     "title": "OTV (Ghana) (720p)",
+     "country": "GH",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://live.oceanstvgh.com/",
+     "url": "https://5dcabf026b188.streamlock.net/OceansTV/livestream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    },
+    {
+     "channel": "UnifeTV.ar@SD",
+     "title": "Unife TV",
+     "country": "AR",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.unifetv.com/",
+     "url": "https://5dcabf026b188.streamlock.net/StreamUnife/livestream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/S2Hatx/iptv-chile/HEAD/pais/argentina.m3u"
+    }
+   ]
+  },
+  {
+   "host": "abcnews-livestreams.akamaized.net",
+   "channels": 3,
+   "streams": [
+    {
+     "channel": "ABCNewsLive3.us@SD",
+     "title": "ABC News Live 3 (1080p)",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://abcnews.go.com/Live",
+     "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "ABCNewsLive4.us@SD",
+     "title": "ABC News Live 4 (1080p)",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://abcnews.go.com/Live",
+     "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "ABCNewsLive5.us@SD",
+     "title": "ABC News Live 5 (1080p)",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://abcnews.go.com/Live",
+     "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cdn-uw2-prod.tsv2.amagi.tv",
+   "channels": 3,
+   "streams": [
+    {
+     "channel": "Fox.us@KDFW",
+     "title": "Fox (KDFW)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.fox.com/",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "Fox.us@KTTV",
+     "title": "Fox (KTTV)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.fox.com/",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "Fox.us@WJBK",
+     "title": "Fox (WJBK)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.fox.com/",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "Fox.us@WTTG",
+     "title": "Fox (WTTG)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.fox.com/",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "Fox.us@WTVT",
+     "title": "Fox (WTVT)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.fox.com/",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "Fox.us@WTXFTV",
+     "title": "Fox (WTXF-TV)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.fox.com/",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "ShemarooBollywood.us@SD",
+     "title": "Shemaroo Bollywood (1080p)",
+     "country": "US",
+     "categories": [],
+     "website": "https://watch.plex.tv/live-tv/channel/shemaroo-bollywood",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "TraceLatina.fr",
+     "title": "Trace Latina",
+     "country": "FR",
+     "categories": [
+      "music"
+     ],
+     "website": "https://trace.company/television/trace-latina",
+     "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/music.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-hudsonctv.cablecast.tv",
+   "channels": 3,
+   "streams": [
+    {
+     "channel": "HCTVEducationalAccessChannel.us@SD",
+     "title": "HCTV Educational Access Channel",
+     "country": "US",
+     "categories": [
+      "education"
+     ],
+     "website": "http://www.hudsonctv.com/CablecastPublicSite/?site=2",
+     "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "HCTVGovernmentChannel.us@SD",
+     "title": "HCTV Government Channel",
+     "country": "US",
+     "categories": [
+      "legislative"
+     ],
+     "website": "http://www.hudsonctv.com/CablecastPublicSite/?site=3",
+     "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "HCTVPublicAccessChannel.us@SD",
+     "title": "HCTV Public Access Channel",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.hudsonctv.com/CablecastPublicSite/watch-now?site=1",
+     "url": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-vod-cmac.cablecast.tv",
+   "channels": 3,
+   "streams": [
+    {
+     "channel": "CMAC1.us@SD",
+     "title": "CMAC 1",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://cmac.tv/public/",
+     "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "CMAC2.us@SD",
+     "title": "CMAC 2",
+     "country": "US",
+     "categories": [
+      "education"
+     ],
+     "website": "https://cmac.tv/edu/",
+     "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "CMAC3.us@SD",
+     "title": "CMAC 3",
+     "country": "US",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://cmac.tv/gov/",
+     "url": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "59d52c5a5ce5e.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Cadena103TV.ar",
+     "title": "Cadena 103",
+     "country": "AR",
+     "categories": [],
+     "website": "http://www.cadena103.com.ar/",
+     "url": "https://59d52c5a5ce5e.streamlock.net:4443/cadena103/cadena103/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/MahoChan/JustForFun/HEAD/iptv/streams/ar.m3u"
+    },
+    {
+     "channel": "Canal3Rosario.ar",
+     "title": "Canal 3 Rosario (704p) [Geo-blocked]",
+     "country": "AR",
+     "categories": [],
+     "website": "https://www.rosario3.com/el-tres-en-vivo/",
+     "url": "https://59d52c5a5ce5e.streamlock.net:4443/canal3rosario/ngrp:canal3rosario_all/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5a3ed7a72ed4b.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "KurdistanTV.iq@SD",
+     "title": "Kurdistan TV",
+     "country": "IQ",
+     "categories": [
+      "general"
+     ],
+     "website": "https://kurdistantv.net/",
+     "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/ar.m3u"
+    },
+    {
+     "channel": "ZagrosTV.iq",
+     "title": "Zagros TV",
+     "country": "IQ",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.zagrosnews.net/",
+     "url": "https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_general.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5caf24a595d94.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "RCGTV2.mx@SD",
+     "title": "RCG TV 2 (360p) [Not 24/7]",
+     "country": "MX",
+     "categories": [],
+     "website": "",
+     "url": "https://5caf24a595d94.streamlock.net:1937/stream56/stream56/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    },
+    {
+     "channel": "RadioOmegaTV.hn@SD",
+     "title": "Radio Omega TV (720p) [Not 24/7]",
+     "country": "HN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://omegaturadio.com/",
+     "url": "https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5cf4a2c2512a2.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "AllSports.br",
+     "title": "ALL Sports Brasil",
+     "country": "BR",
+     "categories": [
+      "sports"
+     ],
+     "website": "",
+     "url": "https://5cf4a2c2512a2.streamlock.net/dgrau/dgrau/chunklist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "TVMAX.br@SD",
+     "title": "TV MAX (720p)",
+     "country": "BR",
+     "categories": [],
+     "website": "",
+     "url": "https://5cf4a2c2512a2.streamlock.net/tvmax/tvmax/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/HEAD/categories/All/Entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5d82644094cc0.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "ElementalChannel.br@SD",
+     "title": "Elemental Channel (1080p)",
+     "country": "BR",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.elementalchannel.com.br/",
+     "url": "https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    },
+    {
+     "channel": "TVEmpire.br@SD",
+     "title": "TV Empire (720p)",
+     "country": "BR",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5d94523502c2d.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "AlSharqiya.iq",
+     "title": "Al-Sharqiya",
+     "country": "IQ",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.alsharqiya.com/",
+     "url": "https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlSharqiyaNews.iq",
+     "title": "Al-Sharqiya News",
+     "country": "IQ",
+     "categories": [
+      "news"
+     ],
+     "website": "http://www.alsharqiya.com/",
+     "url": "https://5d94523502c2d.streamlock.net/alsharqiyalive/mystream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5db313b643fd8.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "EtnaEspressoChannel.it@SD",
+     "title": "Etna Espresso Channel",
+     "country": "IT",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.radioetnaespresso.com/",
+     "url": "https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u"
+    },
+    {
+     "channel": "MinformoTV.it@SD",
+     "title": "Minformo TV",
+     "country": "IT",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.minformo.tv/",
+     "url": "https://5db313b643fd8.streamlock.net/MinformoTV/MinformoTV/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5e50264bd6766.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Canal10Durango.mx@SD",
+     "title": "Canal 10 Durango (1080p)",
+     "country": "MX",
+     "categories": [],
+     "website": "https://canal10.com.mx/sitio/",
+     "url": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    },
+    {
+     "channel": "TVUJAT.mx@SD",
+     "title": "TV UJAT",
+     "country": "MX",
+     "categories": [
+      "education"
+     ],
+     "website": "http://www.ujat.tv/",
+     "url": "https://5e50264bd6766.streamlock.net/ujat/videoujat/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5fe2654d6127d.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Canal26.mx@SD",
+     "title": "Canal 26",
+     "country": "MX",
+     "categories": [],
+     "website": "https://ryta.com.mx/",
+     "url": "https://5fe2654d6127d.streamlock.net:443/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/kilirushi/iptv/HEAD/mx.m3u"
+    },
+    {
+     "channel": "UAATV.mx@SD",
+     "title": "UAA TV (1080p)",
+     "country": "MX",
+     "categories": [
+      "education",
+      "culture",
+      "public"
+     ],
+     "website": "https://www.uaa.mx/portal/comunicacion/radio-y-tv/",
+     "url": "https://5fe2654d6127d.streamlock.net:443/uaa2/videouaa2/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/kilirushi/iptv/HEAD/mx.m3u"
+    }
+   ]
+  },
+  {
+   "host": "6362ca6f1fc28.streamlock.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "LatinoKidsTV.uy",
+     "title": "LatinoKids (360p) [Not 24/7]",
+     "country": "UY",
+     "categories": [
+      "animation"
+     ],
+     "website": "https://www.latinokids.online/",
+     "url": "https://6362ca6f1fc28.streamlock.net/8062/8062/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    },
+    {
+     "channel": "VariedTV.ar",
+     "title": "VariedTV (480p)",
+     "country": "AR",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.variedtv.online/",
+     "url": "https://6362ca6f1fc28.streamlock.net/8066/8066/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "PortalDigitalTV.do@HD",
+     "title": "Portal Digital TV",
+     "country": "DO",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.vivalivetv.com/channel/portal-digital-tv",
+     "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/5ccadd2a-00ad-4a5b-8322-4b5f69464a68/source/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "SpeedlineTV.bj@SD",
+     "title": "Speedline TV",
+     "country": "BJ",
+     "categories": [
+      "general"
+     ],
+     "website": "https://speedlinetv.bj/",
+     "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    }
+   ]
+  },
+  {
+   "host": "chlivemta1.akamaized.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "MTA1World.uk@SD",
+     "title": "MTA1 World (720p)",
+     "country": "UK",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.mta.tv/",
+     "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/languages/ara.m3u"
+    },
+    {
+     "channel": "MTA2Europe.uk@SD",
+     "title": "MTA2 Europe (720p)",
+     "country": "UK",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.mta.tv/",
+     "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/languages/ara.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1hz1p2gea2zy4.cloudfront.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "CanalZ.be@SD",
+     "title": "Canal Z",
+     "country": "BE",
+     "categories": [
+      "business"
+     ],
+     "website": "http://www.canalz.be/",
+     "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "KanaalZ.be@SD",
+     "title": "Kanaal Z",
+     "country": "BE",
+     "categories": [
+      "business"
+     ],
+     "website": "http://www.kanaalz.be/",
+     "url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2hrvno5bw6tg2.cloudfront.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "SanMarinoRTV.sm",
+     "title": "San Marino Rtv",
+     "country": "SM",
+     "categories": [],
+     "website": "https://www.sanmarinortv.sm/",
+     "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/_definst_/smil:ch-01.smil/chunklist_b2192000_slita.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "SanMarinoRTV.sm",
+     "title": "San Marino Rtv",
+     "country": "SM",
+     "categories": [],
+     "website": "https://www.sanmarinortv.sm/",
+     "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/smil:ch-01.smil/chunklist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_news.m3u"
+    },
+    {
+     "channel": "SanMarinoRTVSport.sm",
+     "title": "San Marino Rtv Sport",
+     "country": "SM",
+     "categories": [
+      "sports"
+     ],
+     "website": "",
+     "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/_definst_/smil:ch-02.smil/chunklist_b1692000_slita.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "SanMarinoRTVSport.sm",
+     "title": "San Marino Rtv Sport",
+     "country": "SM",
+     "categories": [
+      "sports"
+     ],
+     "website": "",
+     "url": "https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_sports.m3u"
+    }
+   ]
+  },
+  {
+   "host": "livecdn.use1-0004.jwplive.com",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "TBN.us@East",
+     "title": "TBN (1080p)",
+     "country": "US",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.tbn.org/",
+     "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "TBNInspire.us@SD",
+     "title": "TBN Inspire (1080p)",
+     "country": "US",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.tbninspire.org/",
+     "url": "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "livemtaasia.akamaized.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "MTA6Asia.uk@SD",
+     "title": "MTA6 Asia (1080p)",
+     "country": "UK",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.mta.tv/",
+     "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/languages/ara.m3u"
+    },
+    {
+     "channel": "MTA7Asia.uk@SD",
+     "title": "MTA7 Asia (1080p)",
+     "country": "UK",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.mta.tv/",
+     "url": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/languages/ara.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mbn-ingest-worldsafe.akamaized.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Alhurra.us",
+     "title": "Alhurra (720p)",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.alhurra.com/",
+     "url": "https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038900/MBN_Alhurra_Worldsafe_HLS/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "AlhurraIraq.us",
+     "title": "Alhurra Iraq (720p)",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.alhurra.com/",
+     "url": "https://mbn-ingest-worldsafe.akamaized.net/hls/live/2038899/MBN_Iraq_Worldsafe_HLS/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-channel18vod-springfield-il-us.cablecast.tv",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Access4PAC.us@SD",
+     "title": "Access 4 PAC (480p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://channel18vod.springfield.il.us/CablecastPublicSite/watch/4?channel=1",
+     "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "Channel18GAC.us@SD",
+     "title": "Channel 18 GAC (480p)",
+     "country": "US",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://channel18vod.springfield.il.us/CablecastPublicSite/watch/1?channel=2",
+     "url": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-monroe-public-access.cablecast.tv",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "MonroeCommunityMediaEducationChannel.us@SD",
+     "title": "Monroe Community Media Education Channel (1920p)",
+     "country": "US",
+     "categories": [
+      "education"
+     ],
+     "website": "https://www.monroecommunitymedia.org/",
+     "url": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    },
+    {
+     "channel": "MonroeCommunityMediaPublicAccessChannel.us@SD",
+     "title": "Monroe Community Media Public Access Channel (1920p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.monroecommunitymedia.org/",
+     "url": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-montgomerycommunitymedia.cablecast.tv",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Access19.us@SD",
+     "title": "Access 19",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://montgomerycommunitymediatv.org/CablecastPublicSite/watch/3?channel=1",
+     "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    },
+    {
+     "channel": "MontgomeryChannel.us@SD",
+     "title": "Montgomery Channel (1080p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://montgomerycommunitymediatv.org/CablecastPublicSite/watch/4?channel=2",
+     "url": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "service-stitcher.clusters.pluto.tv",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "PlutoTVComedyCentralLatino.us@SD",
+     "title": "Pluto TV Comedy Central Latino (720p)",
+     "country": "US",
+     "categories": [
+      "comedy"
+     ],
+     "website": "",
+     "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cf96dad1652631e36d43320/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5cf96dad1652631e36d43320&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=967&terminate=false&userId=",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/HEAD/categories/All/Entertainment.m3u"
+    },
+    {
+     "channel": "WeatherNation.us",
+     "title": "WeatherNation",
+     "country": "US",
+     "categories": [
+      "weather"
+     ],
+     "website": "http://www.weathernationtv.com/",
+     "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5bdce04659ee03633e758130/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5bdce04659ee03633e758130&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=217&terminate=false&userId=",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/fzon10/IPTV/HEAD/IPTV%20Intenational%20Channel.m3u"
+    }
+   ]
+  },
+  {
+   "host": "shls-live-ak.akamaized.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "Alarabiya.ae",
+     "title": "Al Arabiya (1080p)",
+     "country": "AE",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.alarabiya.net/",
+     "url": "https://shls-live-ak.akamaized.net/out/v1/f5f319206ed740f9a831f2097c2ead23/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "MBC1.ae",
+     "title": "MBC 1 (1080p)",
+     "country": "AE",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.mbc.net/mbc1",
+     "url": "https://shls-live-ak.akamaized.net/out/v1/0965e4d7deae49179172426cbfb3bc5e/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "shls-masr-ak.akamaized.net",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "MBC4.ae",
+     "title": "MBC 4 (1080p)",
+     "country": "AE",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://www.mbc.net/mbc4",
+     "url": "https://shls-masr-ak.akamaized.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "MBCMasr.eg",
+     "title": "MBC Masr 1 (1080p)",
+     "country": "EG",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.mbc.net/ar/mbc-maser.html",
+     "url": "https://shls-masr-ak.akamaized.net/out/v1/d5036cabf11e45bf9d0db410ca135c18/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "stitcher-ipv4.pluto.tv",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "MilenioTelevision.mx",
+     "title": "Milenio Television",
+     "country": "MX",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.milenio.com/mileniotv",
+     "url": "https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/652e922db4b047000825f975livestitch/master.m3u8?advertisingId={PSID}&appVersion=unknown&deviceDNT={TARGETOPT}&deviceId={PSID}&deviceLat=0&deviceLon=0&deviceMake=samsung&deviceModel=samsung&deviceType=samsung-tvplus&deviceVersion=unknown&embedPartner=samsung-tvplus&profileFloor=&profileLimit=&profilesFromStream=true&samsung_app_domain={APP_DOMAIN}&samsung_app_name={APP_NAME}&us_privacy=1YNY",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    },
+    {
+     "channel": "TelefeInternacional.ar@SD",
+     "title": "Telefe Internacional (720p)",
+     "country": "AR",
+     "categories": [],
+     "website": "http://telefeinternacional.com.ar/",
+     "url": "https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/613237a1c9e0db0007a91350/master.m3u8?advertisingId=PSID&appVersion=unknown&deviceDNT=TARGETOPT&deviceId=PSID&deviceLat=90&deviceLon=0&deviceMake=unknown&deviceModel=unknown&deviceType=unknown&deviceVersion=unknown&embedPartner=&profileFloor=&profileLimit=&us_privacy=1YNY",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/S2Hatx/iptv-chile/HEAD/pais/argentina.m3u"
+    }
+   ]
+  },
+  {
+   "host": "www.dailymotion.com",
+   "channels": 2,
+   "streams": [
+    {
+     "channel": "CNews.fr",
+     "title": "CNews",
+     "country": "FR",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.cnews.fr/",
+     "url": "https://www.dailymotion.com/video/x3b68jn",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_news.m3u"
+    },
+    {
+     "channel": "VenezolanadeTelevision.ve",
+     "title": "Venezolana de Televisión",
+     "country": "VE",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.vtv.gob.ve/",
+     "url": "https://www.dailymotion.com/embed/video/x828i6j",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/fzon10/IPTV/HEAD/IPTV%20Intenational%20Channel.m3u"
+    }
+   ]
+  },
+  {
+   "host": "00475e6934d74fe48a80427567a45918.mediatailor.us-east-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ElNueve.ar",
+     "title": "CANAL 9 35.1",
+     "country": "AR",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.elnueve.com.ar/",
+     "url": "https://00475e6934d74fe48a80427567a45918.mediatailor.us-east-1.amazonaws.com/v1/manifest/4c8323052bc3dbd9aa2eba0b638d8495561e8377/JW-Octubre-Channel09/0df6d88d-304a-4d15-9cf8-eab1bc9b5e45/3.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/ryuzein/Pandawa-Eazy-Tools/HEAD/IPTV/lista3argentina.m3u"
+    }
+   ]
+  },
+  {
+   "host": "1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DocumentaryPlus.us@International",
+     "title": "Documentary+ International (1080p)",
+     "country": "US",
+     "categories": [
+      "documentary"
+     ],
+     "website": "https://docplus.com/live-channels",
+     "url": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/maghreb.m3u"
+    }
+   ]
+  },
+  {
+   "host": "284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVActionMovies.es@Germany",
+     "title": "Rakuten TV Action Movies (Germany)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6066/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVFamilyMovies.es@Italy",
+     "title": "Rakuten TV Family Movies (Italy)",
+     "country": "ES",
+     "categories": [
+      "family",
+      "movies"
+     ],
+     "website": "",
+     "url": "https://3315fc3e7276420f895e19cf807dbee1.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6215/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVActionMovies.es@UK",
+     "title": "Rakuten TV Action Movies (UK)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5421175365ea3.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Francophonie24.fr@SD",
+     "title": "Francophonie24 (1080p)",
+     "country": "FR",
+     "categories": [
+      "documentary"
+     ],
+     "website": "http://tvfrancophonie.org/",
+     "url": "https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/Heavy-soft/my-iptv-playlist/HEAD/combined.m3u"
+    }
+   ]
+  },
+  {
+   "host": "54627d4fc5996.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TZiK.fr@SD",
+     "title": "TZiK [Not 24/7]",
+     "country": "FR",
+     "categories": [
+      "music"
+     ],
+     "website": "https://www.tzik.com/",
+     "url": "https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/Heavy-soft/my-iptv-playlist/HEAD/combined.m3u"
+    }
+   ]
+  },
+  {
+   "host": "584097344c1f0.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "FamiliaVisionHD.pr@SD",
+     "title": "Familia Vision HD",
+     "country": "PR",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://lafamiliadelafe.net/",
+     "url": "https://584097344c1f0.streamlock.net/29/stream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/culture.m3u"
+    }
+   ]
+  },
+  {
+   "host": "58c04fb1d143f.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TeleMusikSenegal.sn@SD",
+     "title": "TeleMusik Senegal (720p)",
+     "country": "SN",
+     "categories": [
+      "music"
+     ],
+     "website": "https://www.telemusik.tv/",
+     "url": "https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    }
+   ]
+  },
+  {
+   "host": "58cc65c534c67.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CopticTV.eg",
+     "title": "Coptic TV (720p)",
+     "country": "EG",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.ctvchannel.tv/",
+     "url": "https://58cc65c534c67.streamlock.net/ctvchannel.tv/ctv.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "58fe359775f31.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TeleUV.mx@SD",
+     "title": "Tele UV [Not 24/7]",
+     "country": "MX",
+     "categories": [
+      "education"
+     ],
+     "website": "https://www.uv.mx/television/",
+     "url": "https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5949aa132c8fb.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AntaresTelevision.pe@SD",
+     "title": "Antares Television",
+     "country": "PE",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://antarestvradio.com/tvonline.html",
+     "url": "https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "59a564764e2b6.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "VallenatoInternacional.us@SD",
+     "title": "Vallenato Internacional (720p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "http://vallenatointernacional.com/",
+     "url": "https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "59c5c86e10038.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "247CanaldeNoticias.ar",
+     "title": "24/7 Canal de Noticias (720p)",
+     "country": "AR",
+     "categories": [
+      "news"
+     ],
+     "website": "https://cn247.tv/",
+     "url": "https://59c5c86e10038.streamlock.net/6605140/6605140/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "59cba4d34b678.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "HunatTV.tr@SD",
+     "title": "Hunat TV (480p) [Not 24/7]",
+     "country": "TR",
+     "categories": [
+      "general"
+     ],
+     "website": "https://hunattv.com/",
+     "url": "https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/was.m3u"
+    }
+   ]
+  },
+  {
+   "host": "59f2354c05961.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CaboFrioTV.br@SD",
+     "title": "Cabo Frio TV (720p)",
+     "country": "BR",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.redecanal10.com.br/",
+     "url": "https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5a1178b42cc03.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ShamshadTV.af@SD",
+     "title": "Shamshad TV [Not 24/7]",
+     "country": "AF",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://shamshadtv.tv/",
+     "url": "https://5a1178b42cc03.streamlock.net/shamshadtelevision/shamshadtelevision/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5a2b083e9f360.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TVPantanalMS.br@SD",
+     "title": "TV Pantanal MS",
+     "country": "BR",
+     "categories": [],
+     "website": "",
+     "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/quality/sd.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5aafcc5de91f1.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CopticTV.eg",
+     "title": "Coptic TV (720p) [Not 24/7]",
+     "country": "EG",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.ctvchannel.tv/",
+     "url": "https://5aafcc5de91f1.streamlock.net/ctvchannel.tv/ctv.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5b622f07944df.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AghapyKids.us",
+     "title": "Aghapy Kids (1080p)",
+     "country": "US",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://www.aghapykids.com/",
+     "url": "https://5b622f07944df.streamlock.net/aghapykids.tv/aghapykids2/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5be80bd118c27.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "PhenomenalLifeTV.ng@SD",
+     "title": "Phenomenal Life TV (1080p)",
+     "country": "NG",
+     "categories": [
+      "religious"
+     ],
+     "website": "",
+     "url": "https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5bf7b725107e5.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DavikaTV.id@SD",
+     "title": "Davika TV (480p)",
+     "country": "ID",
+     "categories": [],
+     "website": "https://davikatv.co/",
+     "url": "https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8",
+     "options": [
+      "#EXTVLCOPT:http-referrer=https://davikatv.co/livestreaming/"
+     ],
+     "playlist": "https://raw.githubusercontent.com/dhasap/dhanytv/HEAD/update-script/extra_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5c0740dba62b3.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "PlusTVAfrica.ng@SD",
+     "title": "Plus TV Africa (720p) [Not 24/7]",
+     "country": "NG",
+     "categories": [],
+     "website": "https://plustvafrica.com/",
+     "url": "https://5c0740dba62b3.streamlock.net/plustv/myStream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5ca9af4645e15.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AntenaTV.mx@SD",
+     "title": "Antena TV (1080p)",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.antenatele.com.mx/",
+     "url": "https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5cd577a3dd8ec.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Canal4Jujuy.ar",
+     "title": "Canal 4 Jujuy (720p)",
+     "country": "AR",
+     "categories": [],
+     "website": "https://www.elcuatro.com/",
+     "url": "https://5cd577a3dd8ec.streamlock.net/canal4/smil:manifest.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/MahoChan/JustForFun/HEAD/iptv/streams/ar.m3u"
+    },
+    {
+     "channel": "Canal4Jujuy.ar@SD",
+     "title": "Canal 4 Jujuy (1080p)",
+     "country": "AR",
+     "categories": [],
+     "website": "https://www.elcuatro.com/",
+     "url": "https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5d00db0e0fcd5.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TV7Albania.al",
+     "title": "TV 7 Albania",
+     "country": "AL",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://tv7.al/",
+     "url": "https://5d00db0e0fcd5.streamlock.net/7064/7064/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5e7cdf2370883.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CanalTDC.ar",
+     "title": "CANAL TDC (1080p) [Not 24/7]",
+     "country": "AR",
+     "categories": [
+      "news"
+     ],
+     "website": "https://tdconline.com.ar/",
+     "url": "https://5e7cdf2370883.streamlock.net/tdconline/tdconline/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5f1af61612fb5.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TVCuatro41.mx",
+     "title": "TV Cuatro 4.1",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.tvcuatro.com/",
+     "url": "https://5f1af61612fb5.streamlock.net/tv4/videotv4/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/quality/sd.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5f2c1b0d880e5.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TVCuatro42.mx@SD",
+     "title": "TV Cuatro 4.2 (1080p)",
+     "country": "MX",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://tvcuatro.tv/4-2/",
+     "url": "https://5f2c1b0d880e5.streamlock.net/tv42/tv42.smil/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/mx.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5f86a49aedff6.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "NosPais.cw@SD",
+     "title": "Nos Pais (720p) [Not 24/7]",
+     "country": "CW",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.nospais.com/",
+     "url": "https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "5fc584f3f19c9.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TVUNAM.mx",
+     "title": "TV UNAM",
+     "country": "MX",
+     "categories": [],
+     "website": "",
+     "url": "https://5fc584f3f19c9.streamlock.net/tvunam/videotvunam/chunklist_w372205069_DVR.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/quality/sd.m3u"
+    }
+   ]
+  },
+  {
+   "host": "603c568fccdf5.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DHA.tr@SD",
+     "title": "DHA (720p) [Not 24/7]",
+     "country": "TR",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.dha.com.tr/",
+     "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/was.m3u"
+    }
+   ]
+  },
+  {
+   "host": "6096a9cf11ae5.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MissionTV.us@SD",
+     "title": "Mission TV (1080p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://missiontv.com/",
+     "url": "https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "617c5175c970b.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Telenord.ar@SD",
+     "title": "Telenord (720p) [Not 24/7]",
+     "country": "AR",
+     "categories": [],
+     "website": "https://www.telenord.com.ar/",
+     "url": "https://617c5175c970b.streamlock.net:4444/previsoratv/live/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/ar.m3u"
+    }
+   ]
+  },
+  {
+   "host": "639bc5877c5fe.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Channel5.th@SD",
+     "title": "Channel 5",
+     "country": "TH",
+     "categories": [
+      "general"
+     ],
+     "website": "http://tv5.co.th/",
+     "url": "https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "63df3191463ce.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "M24TV.ma",
+     "title": "M24 TV (720p) [Not 24/7]",
+     "country": "MA",
+     "categories": [
+      "news"
+     ],
+     "website": "https://m24tv.ma/",
+     "url": "https://63df3191463ce.streamlock.net/live/ngrp:Live2.stream_all/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "64b16f23efbee.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Telegela647.it@SD",
+     "title": "Telegela 647",
+     "country": "IT",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.quotidianodigela.it/telegela/",
+     "url": "https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u"
+    }
+   ]
+  },
+  {
+   "host": "659605a54e9a6.streamlock.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RitmuTV.kw@SD",
+     "title": "Ritmu TV",
+     "country": "KW",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.ritmu.tv/",
+     "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/gcc.m3u"
+    }
+   ]
+  },
+  {
+   "host": "68f1accef2154d2195cae87dec183843.mediatailor.us-east-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "FashionTVEurope.fr@SD",
+     "title": "FashionTV Europe (1080p)",
+     "country": "FR",
+     "categories": [
+      "lifestyle"
+     ],
+     "website": "https://www.fashiontv.com/",
+     "url": "https://68f1accef2154d2195cae87dec183843.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_FashionTV/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/was.m3u"
+    }
+   ]
+  },
+  {
+   "host": "71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVComedyMovies.es@Spain",
+     "title": "Rakuten TV Comedy Movies",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://71db867f03ce4d71a29e92155f07ab87.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6180/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "7xshreeshyam.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "7XMusic.in@SD",
+     "title": "7X Music",
+     "country": "IN",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/hi.m3u"
+    }
+   ]
+  },
+  {
+   "host": "87f2e2e5e7624e3bad85da1ca2ed31a7.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVActionMovies.es@Italy",
+     "title": "Rakuten TV Action Movies (Italy)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://87f2e2e5e7624e3bad85da1ca2ed31a7.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6067/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVDramaMovies.es@Germany",
+     "title": "Rakuten TV Drama Movies (Germany)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6096/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVComedyMovies.es@UK",
+     "title": "Rakuten TV Comedy Movies (UK)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVDramaMovies.es@Spain",
+     "title": "Rakuten TV Drama Movies",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://a7089c89d85f453d850c4a1518b43076.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6092/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVActionMovies.es@Spain",
+     "title": "Rakuten TV Action Movies",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "abc-iview-mediapackagestreams-2.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ABCNews.au",
+     "title": "ABC News",
+     "country": "AU",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.abc.net.au/news/newschannel/",
+     "url": "https://abc-iview-mediapackagestreams-2.akamaized.net/out/v1/6e1cc6d25ec0480ea099a5399d73bc4b/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "abcnews-streams.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ABCNewsLive.us",
+     "title": "ABC News Live",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://abcnews.go.com/Live",
+     "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/yondor/iptv/HEAD/freetv.m3u"
+    }
+   ]
+  },
+  {
+   "host": "abplivetv.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ABPNews.in",
+     "title": "ABP News",
+     "country": "IN",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.abplive.com/",
+     "url": "https://abplivetv.akamaized.net/hls/live/2043010/hindi/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "aegis-cloudfront-1.tubi.video",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "GordonRamsaysHellsKitchen.us@SD",
+     "title": "Gordon Ramsay's Hell's Kitchen",
+     "country": "US",
+     "categories": [
+      "cooking"
+     ],
+     "website": "https://pluto.tv/en/live-tv/gordon-ramsays-hells-kitchen",
+     "url": "https://aegis-cloudfront-1.tubi.video/c8364f36-c60b-4a39-8d86-0b92db4611c0/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "af230031eeac45f3b78d4f8a13265105.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVFamilyMovies.es@Germany",
+     "title": "Rakuten TV Family Movies (Germany)",
+     "country": "ES",
+     "categories": [
+      "family",
+      "movies"
+     ],
+     "website": "",
+     "url": "https://af230031eeac45f3b78d4f8a13265105.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6209/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "alarabiya-business-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AlArabiyaBusiness.ae",
+     "title": "Al Arabiya Business (1080p)",
+     "country": "AE",
+     "categories": [
+      "business"
+     ],
+     "website": "https://www.alarabiya.net/aswaq",
+     "url": "https://alarabiya-business-ak.akamaized.net/out/v1/126027fa2f8c4d19be4551b77ec08cbb/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "alyaum-tv.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AlYaumTV.ae",
+     "title": "Al Yaum TV (720p)",
+     "country": "AE",
+     "categories": [
+      "news"
+     ],
+     "website": "",
+     "url": "https://alyaum-tv.akamaized.net/hls/alyaum-tv.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amc-amcespanol-1-us.lg.wurl.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AMCenEspanol.us@SD",
+     "title": "AMC en Espanol",
+     "country": "US",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://watch.plex.tv/live-tv/channel/amc-en-espanol",
+     "url": "https://amc-amcespanol-1-us.lg.wurl.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg00327-coxmediagroup-wftvbreaking-ono-hec7b.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ABC.us@WFTV",
+     "title": "ABC (WFTV)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://abc.com/",
+     "url": "https://amg00327-coxmediagroup-wftvbreaking-ono-hec7b.amagi.tv/playlist/amg00327-coxmediagroup-wftvbreaking-ono/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TheChatShowChannel.uk@SD",
+     "title": "The Chat Show Channel",
+     "country": "UK",
+     "categories": [
+      "comedy",
+      "series"
+     ],
+     "website": "https://www.littledotstudios.com/en-us/channels",
+     "url": "https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "OutdoorChannel.us@SD",
+     "title": "Outdoor Channel (1080p)",
+     "country": "US",
+     "categories": [
+      "outdoor"
+     ],
+     "website": "https://www.outdoorchannelplus.com/",
+     "url": "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ZeeDilSe.in@HD",
+     "title": "Zee Dil Se (1080p)",
+     "country": "IN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ZeeHorrorNights.in@HD",
+     "title": "Zee Horror Nights (1080p)",
+     "country": "IN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "FashionTVEurope.fr",
+     "title": "FashionTV Europe",
+     "country": "FR",
+     "categories": [
+      "lifestyle"
+     ],
+     "website": "https://www.fashiontv.com/",
+     "url": "https://amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01546-fashiontv-fashiontv-rakutengb/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TerraMaterWILD.de@English",
+     "title": "Terra Mater WILD English (1080p)",
+     "country": "DE",
+     "categories": [
+      "documentary"
+     ],
+     "website": "https://www.autentic.com/117/Channels.htm#terra_mater",
+     "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "KidoodleTV.ca@SD",
+     "title": "Kidoodle.TV (1080p)",
+     "country": "CA",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://www.kidoodle.tv/",
+     "url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/AdeelWajid/iptv_validated_list/HEAD/playlists/categories/kids.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ZeeOne.uk@UK",
+     "title": "Zee One (1080p)",
+     "country": "UK",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/was.m3u"
+    }
+   ]
+  },
+  {
+   "host": "amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AlMashhad.ae@SD",
+     "title": "Al Mashhad (1080p)",
+     "country": "AE",
+     "categories": [
+      "news"
+     ],
+     "website": "https://almashhad.com",
+     "url": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appversion=[APP_VERSION]&ads.devicemodel=[DEVICE_MODEL]&ads.lat=[LMT]&ads.bundleid=[APP_BUNDLE]&ads.donotsell=[DNS]&ads.ifa=[IFA]&ads.targetad=[TARGETAD_ALLOWED]&ads.appstoreurl=[APP_STOREURL]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicetype=[DEVICE_TYPE]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.appname=[APP_NAME]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.givn=[NONCE]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&ads.coppa=0&ads.ic=[IC]&ads.network_name=[networkname]",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/samakurdrajo/Kurdistan-/HEAD/KURDISTAN-arabic-by-country.m3u"
+    }
+   ]
+  },
+  {
+   "host": "b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVFamilyMovies.es@Spain",
+     "title": "Rakuten TV Family Movies",
+     "country": "ES",
+     "categories": [
+      "family",
+      "movies"
+     ],
+     "website": "",
+     "url": "https://b0d59c8c98974e708e5ccb9a27cdfdfc.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6205/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "b3cc72d0160f4e168712e880c78c4dcc.mediatailor.us-east-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Travelxp.in",
+     "title": "Travelxp",
+     "country": "IN",
+     "categories": [
+      "travel"
+     ],
+     "website": "http://www.travelxp.tv/",
+     "url": "https://b3cc72d0160f4e168712e880c78c4dcc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pt_TravelXP/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/HEAD/categories/All/Entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVComedyMovies.es@Italy",
+     "title": "Rakuten TV Comedy Movies (Italy)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://b8bc6c4b9be64bd6aeb3b92aa8521ed4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6184/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "bamus-spa-roku.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CadenaCoversClasicos.ar",
+     "title": "Cadena Cover's Clásicos (360p)",
+     "country": "AR",
+     "categories": [
+      "music",
+      "classic"
+     ],
+     "website": "",
+     "url": "https://bamus-spa-roku.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "bel-live-hls.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "BelRTL.be@SD",
+     "title": "Bel RTL (1080p)",
+     "country": "BE",
+     "categories": [
+      "music"
+     ],
+     "website": "https://www.belrtl.be/",
+     "url": "https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/Heavy-soft/my-iptv-playlist/HEAD/combined.m3u"
+    }
+   ]
+  },
+  {
+   "host": "c82fe9a663ed758d6c517fb44c28ba73.4gfbw5.channel-assembly.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Kidz.es@SD",
+     "title": "Kidz",
+     "country": "ES",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://c82fe9a663ed758d6c517fb44c28ba73.4gfbw5.channel-assembly.mediatailor.eu-west-1.amazonaws.com/v1/channel/648c271d2bfab0e4177a0d61/648c271d2bfab0e4177a0d61/3.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cable91tataplay.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DharsanTV.in@SD",
+     "title": "Dharsan TV",
+     "country": "IN",
+     "categories": [
+      "religious"
+     ],
+     "website": "",
+     "url": "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "carolburnett-vizio.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TheCarolBurnettShow.us@SD",
+     "title": "The Carol Burnett Show",
+     "country": "US",
+     "categories": [
+      "classic"
+     ],
+     "website": "https://pluto.tv/en/live-tv/the-carol-burnett-show",
+     "url": "https://carolburnett-vizio.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "catholictvhd-lh.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CatholicTV.us@SD",
+     "title": "Catholic TV",
+     "country": "US",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.catholictv.org/",
+     "url": "https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/culture.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cc-mgr91yrk4pehy.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DocuBayTV.in@SD",
+     "title": "DocuBay TV",
+     "country": "IN",
+     "categories": [
+      "documentary"
+     ],
+     "website": "https://www.docubay.com/createaccount",
+     "url": "https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/documentary.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cc-t8lqe1o99pszu.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "EpicKids.in@Digital",
+     "title": "Epic Kids (Digital)",
+     "country": "IN",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://www.in10media.com/gubbare",
+     "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/hi.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cdn-apse1-prod.tsv2.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "OutdoorChannel.us@SD",
+     "title": "Outdoor Channel",
+     "country": "US",
+     "categories": [
+      "outdoor"
+     ],
+     "website": "https://www.outdoorchannelplus.com/",
+     "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "cdn.jwplayer.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "PositivTV.us@SD",
+     "title": "Positiv (720p)",
+     "country": "US",
+     "categories": [
+      "family"
+     ],
+     "website": "https://positiv.tv/",
+     "url": "https://cdn.jwplayer.com/v2/sites/fGLyccP5/media/FoWynVnP/ssai.m3u8?ad_config_id=0",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "channel01-onlymex.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "LasEstrellas.mx@SD",
+     "title": "Las Estrellas",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.lasestrellas.tv/",
+     "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "channel01.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "LasEstrellasLatinAmerica.mx",
+     "title": "Las Estrellas Latin America (720p)",
+     "country": "MX",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.lasestrellas.tv/",
+     "url": "https://channel01.akamaized.net/hls/live/2022749/event01/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "contact-live-hls.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RadioContact.be@SD",
+     "title": "Radio Contact (1080p)",
+     "country": "BE",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://contact-live-hls.akamaized.net/hls/live/2038650/CONTACT-Live-HLS/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/Heavy-soft/my-iptv-playlist/HEAD/combined.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1fodel5fjpe8b.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "EpicTV.in@Digital",
+     "title": "Epic TV (Digital)",
+     "country": "IN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.epicon.in/",
+     "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/hi.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1h1d6qoy9vnra.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "FreebieTV.us@SD",
+     "title": "Freebie TV (720p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://freebie.tv/",
+     "url": "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1hf773q57zx9s.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "VevoRB.us@SD",
+     "title": "Vevo R&B",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-randb",
+     "url": "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1j2csarxnwazk.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ClubbingTV.us@France",
+     "title": "Clubbing TV France",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/clubbing-tv-de",
+     "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1ji7e9jbzm5g8.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SatsangWebTV.in@SD",
+     "title": "Satsang Web TV",
+     "country": "IN",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://app.sanskargroup.in/",
+     "url": "https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/hi.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1jlnqid3sfc6m.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Channel200.nz@SD",
+     "title": "Channel 200 (540p)",
+     "country": "NZ",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://ch200.co.nz/watch-live/",
+     "url": "https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1k3vzh2ivy22k.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Historia.es@HD",
+     "title": "Historia",
+     "country": "ES",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://tuamc.tv/canal-historia/",
+     "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1rqgw5gocwo9i.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TelemundoAlDia.us@HD",
+     "title": "Telemundo Al Dia",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.telemundo.com/telemundo-al-dia",
+     "url": "https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/10a44c37-f976-4d2b-ab23-8637a7a094ca/3.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1vgg34wqvwdqj.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "VevoLatino.us@SD",
+     "title": "Vevo Latino",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-latino",
+     "url": "https://d1vgg34wqvwdqj.cloudfront.net/Vevo_Latino.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d1zx6l1dn8vaj5.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SIC.pt",
+     "title": "SIC",
+     "country": "PT",
+     "categories": [
+      "general"
+     ],
+     "website": "https://sic.pt/",
+     "url": "https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d29u7uq3k6xqk0.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Vevo90s.us@SD",
+     "title": "Vevo '90s",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-90s",
+     "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2hng5r56zpsbw.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AbdulmajeedAbdullah.sa@SD",
+     "title": "Abdulmajeed Abdullah (1080p)",
+     "country": "SA",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/gcc.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2iqjnqfr8pv3b.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "FilinfoTV.bf@SD",
+     "title": "Filinfo TV (1080p)",
+     "country": "BF",
+     "categories": [
+      "news"
+     ],
+     "website": "https://filinfos.net/",
+     "url": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/waf.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2n5ee9u100agb.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "VevoPop.us@SD",
+     "title": "Vevo Pop",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-pop",
+     "url": "https://d2n5ee9u100agb.cloudfront.net/Vevo_Pop.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2ow8h651gs7dx.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MohammedAbdo.sa@SD",
+     "title": "Mohammed Abdo (1080p)",
+     "country": "SA",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/gcc.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2p4mrcwl6ly4.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CGNTVJapan.jp",
+     "title": "CGNTV Japan",
+     "country": "JP",
+     "categories": [
+      "religious"
+     ],
+     "website": "http://japan.cgntv.net/",
+     "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP_1.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/sesukyothole/privatetv/HEAD/Playlist%20B2%20KBTRTV%20Gratis%20%28SFILE.MOBI%29.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d2xeo83q8fcni6.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SKITV.ch@SD",
+     "title": "SKI TV (1080p) [Not 24/7]",
+     "country": "CH",
+     "categories": [
+      "sports"
+     ],
+     "website": "https://www.skitv.tv/",
+     "url": "https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/maghreb.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3150hggbcolbo.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Vevo2K.us@SD",
+     "title": "Vevo 2K",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-2k",
+     "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d33zah5htxvoxb.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "OireachtasTV.ie",
+     "title": "Houses of the Oireachtas Channel",
+     "country": "IE",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://www.oireachtas.ie/",
+     "url": "https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d341pfs1smb2ef.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Vevo70s.us@SD",
+     "title": "Vevo '70s",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-70s",
+     "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d39g1vxj2ef6in.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "HardKnocksFightingChampionship.pl",
+     "title": "Hard Knocks Fighting Championship",
+     "country": "PL",
+     "categories": [],
+     "website": "",
+     "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_general.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3cx6yargdnl7q.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CanelaTV.us@SD",
+     "title": "Canela TV",
+     "country": "US",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.canela.tv/",
+     "url": "https://d3cx6yargdnl7q.cloudfront.net/canelatv.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3dt6rg724ecr3.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SunSurya.in@HD",
+     "title": "Sun Surya HD (1080p)",
+     "country": "IN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://www.sunnetwork.in/tv-channel-details.aspx?Channelid=20&channelname=SURYA%20TV&LanguageID=4&Type=4",
+     "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3f4oii5n0oeqi.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TelemundoAlDia.us@HD",
+     "title": "Telemundo Al Dia (720p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.telemundo.com/telemundo-al-dia",
+     "url": "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3k8wzt41aflvx.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RaiPremium.it",
+     "title": "Rai Premium",
+     "country": "IT",
+     "categories": [],
+     "website": "http://www.rai.it/raipremium/",
+     "url": "https://d3k8wzt41aflvx.cloudfront.net/RaiPremium/Live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_general.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3o3cim6uzorb4.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MBC1.ae",
+     "title": "MBC 1 (1080p)",
+     "country": "AE",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.mbc.net/mbc1",
+     "url": "https://d3o3cim6uzorb4.cloudfront.net/out/v1/0965e4d7deae49179172426cbfb3bc5e/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3s7x6kmqcnb6b.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ViajarTV.ar@SD",
+     "title": "Viajar TV (1080p)",
+     "country": "AR",
+     "categories": [],
+     "website": "https://viajartv.tv/",
+     "url": "https://d3s7x6kmqcnb6b.cloudfront.net/d/distro001a/VVP0MGDRUILC8BDR6S0M/hls3/now,-1m/m.m3u8?ads.vf=X90osqQhWPS",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/tokio14-dot/prrr/HEAD/argentina.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3svsvgc81yfe1.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Vevo80s.us@SD",
+     "title": "Vevo '80s",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://pluto.tv/en/live-tv/vevo-80s",
+     "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d3vgs3ro3x6v8a.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "VevoHipHop.us@SD",
+     "title": "Vevo Hip Hop",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d4oe4cnrgi9c9.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CanalSurAndalucia.es",
+     "title": "Canal Sur Andalucía",
+     "country": "ES",
+     "categories": [
+      "general",
+      "public"
+     ],
+     "website": "http://www.canalsur.es/television-544.html",
+     "url": "https://d4oe4cnrgi9c9.cloudfront.net/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/yondor/iptv/HEAD/freetv.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d7z3qjdsxbwoq.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CPACEnglish.ca",
+     "title": "CPAC (EN)",
+     "country": "CA",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://www.cpac.ca/",
+     "url": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "d9quh89lh7dtw.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AusbizTV.au",
+     "title": "Ausbiz",
+     "country": "AU",
+     "categories": [
+      "business"
+     ],
+     "website": "https://company.ausbiz.com.au/",
+     "url": "https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/mrmezan06/IPTV-Playlist/HEAD/Only%20Online/Free%20TV%20Online.m3u"
+    }
+   ]
+  },
+  {
+   "host": "da86m1sqpm3o0.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ZeeTamil.in@HD",
+     "title": "Zee Tamil HD (720p)",
+     "country": "IN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://zeetamil.zee5.com/",
+     "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "dpg-eventstreams.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "HLNLive.be@SD",
+     "title": "HLN Live (720p)",
+     "country": "BE",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.hln.be/",
+     "url": "https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/Heavy-soft/my-iptv-playlist/HEAD/combined.m3u"
+    }
+   ]
+  },
+  {
+   "host": "dphwv2ufgnfsq.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RashidAlMajed.sa@SD",
+     "title": "Rashid AlMajed (1080p)",
+     "country": "SA",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/gcc.m3u"
+    }
+   ]
+  },
+  {
+   "host": "dwamdstream102.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DW.de@English",
+     "title": "DW English",
+     "country": "DE",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.dw.com/",
+     "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u"
+    }
+   ]
+  },
+  {
+   "host": "dwamdstream103.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "DW.de@Arabic",
+     "title": "DW Arabic",
+     "country": "DE",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.dw.com/",
+     "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/ar.m3u"
+    }
+   ]
+  },
+  {
+   "host": "dx4452e0qv6r9.cloudfront.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TG4.ie",
+     "title": "TG4",
+     "country": "IE",
+     "categories": [],
+     "website": "http://www.tg4.ie/",
+     "url": "https://dx4452e0qv6r9.cloudfront.net/tg4_vod_national.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVFamilyMovies.es@UK",
+     "title": "Rakuten TV Family Movies (UK)",
+     "country": "ES",
+     "categories": [
+      "family",
+      "movies"
+     ],
+     "website": "",
+     "url": "https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVComedyMovies.es@Germany",
+     "title": "Rakuten TV Comedy Movies (Germany)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6182/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "epiconvh.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "EpicBharat.in@Digital",
+     "title": "Epic Bharat",
+     "country": "IN",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://www.epicon.in/live-tv/nazara-live-tv",
+     "url": "https://epiconvh.akamaized.net/live/nazara/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/hi.m3u"
+    }
+   ]
+  },
+  {
+   "host": "estrella-games-oando.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "EstrellaGames.us@SD",
+     "title": "Estrella Games",
+     "country": "US",
+     "categories": [
+      "entertainment",
+      "family"
+     ],
+     "website": "https://estrellatv.com/live/estrella-games/",
+     "url": "https://estrella-games-oando.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "euronews-live-spa-es.fast.rakuten.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "EuronewsSpanish.fr@SD",
+     "title": "Euronews Spanish (1080p)",
+     "country": "FR",
+     "categories": [
+      "news"
+     ],
+     "website": "https://es.euronews.com/",
+     "url": "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/was.m3u"
+    }
+   ]
+  },
+  {
+   "host": "f84e0b1628464fab846160df957f269e.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVDramaMovies.es@Italy",
+     "title": "Rakuten TV Drama Movies (Italy)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://f84e0b1628464fab846160df957f269e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6094/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "family-rakuten-tv-pt.fast.rakuten.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVFamilyMovies.es",
+     "title": "Rakuten TV Family Movies",
+     "country": "ES",
+     "categories": [
+      "family",
+      "movies"
+     ],
+     "website": "",
+     "url": "https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6213-playout/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVDramaMovies.es@UK",
+     "title": "Rakuten TV Drama Movies (UK)",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "frndlymsl.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "PixLTV.us@SD",
+     "title": "PixL TV (720p)",
+     "country": "US",
+     "categories": [],
+     "website": "http://pixltv.com/",
+     "url": "https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "hlspackager.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AVAMedia.iq@HD",
+     "title": "AVA Media (1080p)",
+     "country": "IQ",
+     "categories": [],
+     "website": "https://ava.news/",
+     "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/regions/arab.m3u"
+    }
+   ]
+  },
+  {
+   "host": "hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "HOLAPlay.es@SD",
+     "title": "HOLA! Play",
+     "country": "ES",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "irctv.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "COStv.us@SD",
+     "title": "COStv",
+     "country": "US",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://www.cityofsebastian.org/274/Web-Channel---Live",
+     "url": "https://irctv.cablecast.tv/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "johnnycarson-vizio.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "JohnnyCarsonTV.us@SD",
+     "title": "Johnny Carson TV",
+     "country": "US",
+     "categories": [
+      "series"
+     ],
+     "website": "https://pluto.tv/en/live-tv/johnny-carson-tv",
+     "url": "https://johnnycarson-vizio.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "linear-10.frequency.stream",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "PopstarTV.us@SD",
+     "title": "Popstar! TV (1080p) [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "",
+     "url": "https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "linear-690.frequency.stream",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Roar.us@WKEF",
+     "title": "Roar WKEF (1080p)",
+     "country": "US",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://watchroar.com/",
+     "url": "https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "linear-693.frequency.stream",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Roar.us@WSBTTV",
+     "title": "Roar WSBT-TV (1080p)",
+     "country": "US",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://watchroar.com/",
+     "url": "https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "live-kto.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "KTO.fr@SD",
+     "title": "KTO (404p) [Not 24/7]",
+     "country": "FR",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.ktotv.com/",
+     "url": "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "live-radio-cf-vrt.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MNM.be@SD",
+     "title": "MNM (720p)",
+     "country": "BE",
+     "categories": [
+      "music"
+     ],
+     "website": "",
+     "url": "https://live-radio-cf-vrt.akamaized.net/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/Heavy-soft/my-iptv-playlist/HEAD/combined.m3u"
+    }
+   ]
+  },
+  {
+   "host": "livechannel.mdc.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "GMTV.us@SD",
+     "title": "GMTV (1080p)",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://guyanatvnetwork.com/",
+     "url": "https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "lnc-abc-news.tubi.video",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ABCNewsLive.us",
+     "title": "ABC News Live",
+     "country": "US",
+     "categories": [
+      "news"
+     ],
+     "website": "https://abcnews.go.com/Live",
+     "url": "https://lnc-abc-news.tubi.video/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "lnc-fox-weather.tubi.video",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "FoxWeather.us",
+     "title": "Fox Weather",
+     "country": "US",
+     "categories": [
+      "weather"
+     ],
+     "website": "https://www.foxweather.com/",
+     "url": "https://lnc-fox-weather.tubi.video/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "manatv.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MagnavisionTV.uk@SD",
+     "title": "Magnavision TV",
+     "country": "UK",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "https://magnavision.tv/",
+     "url": "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "masr-usa-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MBCMasrUSA.us",
+     "title": "MBC Masr 1 USA (1080p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.mbc.net/ar/mbc-maser.html",
+     "url": "https://masr-usa-ak.akamaized.net/out/v1/5fcaf05b5cd64b3cb4a969e0470080c8/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mbc-1-usa-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MBC1USA.us",
+     "title": "MBC 1",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.mbc.net/mbc1",
+     "url": "https://mbc-1-usa-ak.akamaized.net/out/v1/8c1ce74bfd0743aab1026ef5b2aecfa4/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mbc-3-usa-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MBC3USA.us",
+     "title": "MBC 5",
+     "country": "US",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://mbc3.mbc.net/",
+     "url": "https://mbc-3-usa-ak.akamaized.net/out/v1/8bbfec9446d84c9ea0dfa34edede6db9/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mbc4-prod-dub-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MBC4.ae",
+     "title": "MBC 4 (1080p)",
+     "country": "AE",
+     "categories": [
+      "entertainment"
+     ],
+     "website": "http://www.mbc.net/mbc4",
+     "url": "https://mbc4-prod-dub-ak.akamaized.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mbc5-prod-dub-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MBC5.ae",
+     "title": "MBC 5",
+     "country": "AE",
+     "categories": [
+      "family"
+     ],
+     "website": "https://www.mbc.net/channels/mbc5",
+     "url": "https://mbc5-prod-dub-ak.akamaized.net/out/v1/2720564b6a4641658fdfb6884b160da2/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "mst3k-vizio.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "MysteryScienceTheater3000.us@SD",
+     "title": "Mystery Science Theater 3000",
+     "country": "US",
+     "categories": [
+      "comedy"
+     ],
+     "website": "",
+     "url": "https://mst3k-vizio.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/entertainment.m3u"
+    }
+   ]
+  },
+  {
+   "host": "newidco-newkid-1-eu.xiaomi.wurl.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "NEWKPOP.us@SD",
+     "title": "NEW K-POP (1080p)",
+     "country": "US",
+     "categories": [
+      "music"
+     ],
+     "website": "https://watch.plex.tv/live-tv/channel/new-k-id",
+     "url": "https://newidco-newkid-1-eu.xiaomi.wurl.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "novelisima.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Novelisima.us",
+     "title": "Novelísima [Not 24/7]",
+     "country": "US",
+     "categories": [
+      "series"
+     ],
+     "website": "https://www.novelisima.com/live-broadcast",
+     "url": "https://novelisima.akamaized.net/hls/live/2031534/novelisimaABR/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "ottop-live-meride.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "OttoChannel.it@SD",
+     "title": "Otto Channel",
+     "country": "IT",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.ottochannel.tv/",
+     "url": "https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "p-ltv.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "LanaTV.lb",
+     "title": "LTV (360p)",
+     "country": "LB",
+     "categories": [
+      "general"
+     ],
+     "website": "https://ltv.com.lb/",
+     "url": "https://p-ltv.akamaized.net/ltv/ltv.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "qatartv.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "QatarTelevision2.qa",
+     "title": "Qatar Television 2",
+     "country": "QA",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.qtv.qa/",
+     "url": "https://qatartv.akamaized.net/hls/live/2026573/qtv1/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    },
+    {
+     "channel": "QatarTelevision2.qa",
+     "title": "Qatar Television 2 (720p)",
+     "country": "QA",
+     "categories": [
+      "general"
+     ],
+     "website": "http://www.qtv.qa/",
+     "url": "https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "rakuten-guardian-1-ie.samsung.wurl.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TheGuardian.uk",
+     "title": "The Guardian",
+     "country": "UK",
+     "categories": [
+      "news",
+      "documentary"
+     ],
+     "website": "",
+     "url": "https://rakuten-guardian-1-ie.samsung.wurl.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "rcavlive.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "IciRDI.ca@SD",
+     "title": "Ici RDI",
+     "country": "CA",
+     "categories": [
+      "news"
+     ],
+     "website": "http://ici.radio-canada.ca/rdi",
+     "url": "https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-access-sacramento.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AccessSacramentoChannel18.us",
+     "title": "Access Sacramento Channel 18",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://www.accesssacramento.org/watch/tv.html",
+     "url": "https://reflect-access-sacramento.cablecast.tv/live-8/live/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-brookline-interactive-group.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "BIGCommunityChannel.us@SD",
+     "title": "BIG Community Channel (1080p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://brooklineinteractive.org/live/",
+     "url": "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-ccx.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CCX1.us@SD",
+     "title": "CCX1 (1080p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "http://ccxmedia.org/ccx-tv-schedule/",
+     "url": "http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-greater-clackamas-county-tv.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "WillametteFallsMediaCenter.us@SD",
+     "title": "Willamette Falls Media Center (1080p)",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://wfmcstudios.org/programming/",
+     "url": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-monroe-mi-ci.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "CityofMonroeGovernmentChannel.us@SD",
+     "title": "City of Monroe Government Channel (1280p)",
+     "country": "US",
+     "categories": [
+      "legislative"
+     ],
+     "website": "https://www.monroemi.gov/",
+     "url": "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/iptv-org/iptv/HEAD/streams/us.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-stlucie-ps-fl.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "StLuciePublicSchools.us@SD",
+     "title": "St Lucie Public Schools",
+     "country": "US",
+     "categories": [
+      "education"
+     ],
+     "website": "https://www.stlucie.k12.fl.us/",
+     "url": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-temecula.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TemeculaTV.us@SD",
+     "title": "Temecula TV",
+     "country": "US",
+     "categories": [],
+     "website": "https://temeculaca.gov/tv",
+     "url": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "reflect-tuolumne.cablecast.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AccessTuolumne.us@SD",
+     "title": "Access Tuolumne",
+     "country": "US",
+     "categories": [
+      "general"
+     ],
+     "website": "https://accesstuolumne.org/",
+     "url": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/languages/en.m3u"
+    }
+   ]
+  },
+  {
+   "host": "rtsinfo-d.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RTSInfo.ch@SD",
+     "title": "RTS Info",
+     "country": "CH",
+     "categories": [
+      "news"
+     ],
+     "website": "https://www.rts.ch/",
+     "url": "https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "s3-us-west-2.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "KBEV.us@SD",
+     "title": "KBEV",
+     "country": "US",
+     "categories": [
+      "education"
+     ],
+     "website": "https://www.kbev6.com/",
+     "url": "https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "sbc-prod-dub-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SBC.sa",
+     "title": "SBC (1080p) [Not 24/7]",
+     "country": "SA",
+     "categories": [
+      "general"
+     ],
+     "website": "https://sbctv.sba.sa/Home",
+     "url": "https://sbc-prod-dub-ak.akamaized.net/out/v1/2eb1ad0f29984a339bc0fce4ce94dcbb/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "shls-masr2-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "AlSaudiya.sa",
+     "title": "Al Saudiya (1080p) [Not 24/7]",
+     "country": "SA",
+     "categories": [
+      "general"
+     ],
+     "website": "https://saudiatv.sa/",
+     "url": "https://shls-masr2-ak.akamaized.net/out/v1/5ae66b453b62403199811ab78da9982a/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "siloh.pluto.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TelefeInternacional.ar",
+     "title": "Telefe Internacional (720p) [Not 24/7]",
+     "country": "AR",
+     "categories": [],
+     "website": "http://telefeinternacional.com.ar/",
+     "url": "https://siloh.pluto.tv/lilo/production/TelefePluto/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "simaytv.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SimayeAzadi.uk@SD",
+     "title": "Simaye Azadi",
+     "country": "UK",
+     "categories": [
+      "general"
+     ],
+     "website": "https://iranntv.com/",
+     "url": "https://simaytv.akamaized.net/hls/live/2043550/simayhls/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "spi-filmstream-1-in.samsung.wurl.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Filmstream.nl",
+     "title": "Filmstream",
+     "country": "NL",
+     "categories": [
+      "movies"
+     ],
+     "website": "https://spiintl.com/channels/filmstream",
+     "url": "https://spi-filmstream-1-in.samsung.wurl.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "streamipcf.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "IndigenousTV.tw@SD",
+     "title": "Indigenous TV",
+     "country": "TW",
+     "categories": [
+      "culture"
+     ],
+     "website": "https://www.ipcf.org.tw/",
+     "url": "http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "stv-live.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "ServusTV.at@SD",
+     "title": "ServusTV",
+     "country": "AT",
+     "categories": [
+      "movies"
+     ],
+     "website": "https://www.servustv.com/",
+     "url": "https://stv-live.akamaized.net/hls/live/2031011/lingeoSTVATwebPri/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "tastemade-es8intl-roku.amagi.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TastemadeenEspanol.us",
+     "title": "Tastemade en Español (1080p)",
+     "country": "US",
+     "categories": [
+      "cooking"
+     ],
+     "website": "",
+     "url": "https://tastemade-es8intl-roku.amagi.tv/playlist.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/JuanesR2/Colflixtv/HEAD/Argentina_238.m3u"
+    }
+   ]
+  },
+  {
+   "host": "thaqafeyyah-ak.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "SaudiThaqafiyaTV.sa",
+     "title": "Saudi Thaqafiya TV (1080p)",
+     "country": "SA",
+     "categories": [
+      "culture"
+     ],
+     "website": "http://thaqafiyatv.sa/",
+     "url": "https://thaqafeyyah-ak.akamaized.net/out/v1/f6851f68ada94f82ae6b64a441eb5ab1/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "top-movies-rakuten-tv-pt.fast.rakuten.tv",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RakutenTVTopMovies.es",
+     "title": "Rakuten TV Top Movies",
+     "country": "ES",
+     "categories": [
+      "movies"
+     ],
+     "website": "",
+     "url": "https://top-movies-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6741-playout/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/movies.m3u"
+    }
+   ]
+  },
+  {
+   "host": "tvi-live-hls.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "RTLTVI.be@SD",
+     "title": "RTL-TVI (1080p) [Not 24/7]",
+     "country": "BE",
+     "categories": [],
+     "website": "http://www.rtl.be/tv/rtltvi",
+     "url": "https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "tvsnhlslivetest.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "TVSN.au",
+     "title": "TVSN",
+     "country": "AU",
+     "categories": [
+      "shop"
+     ],
+     "website": "https://www.itvsn.com.au/",
+     "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/EXPO-MSL4/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hirotomasato/msplayiptv/HEAD/static/msplay_general.m3u"
+    },
+    {
+     "channel": "TVSN.au@SD",
+     "title": "TVSN (1080p)",
+     "country": "AU",
+     "categories": [
+      "shop"
+     ],
+     "website": "https://www.itvsn.com.au/",
+     "url": "https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/hst1189/m3u-iptv/HEAD/m3u/1_iptv-org_iptv/countries/int.m3u"
+    }
+   ]
+  },
+  {
+   "host": "unseenlive.s3.eu-west-1.amazonaws.com",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "KSTVUganda.ug@SD",
+     "title": "KSTV Uganda",
+     "country": "UG",
+     "categories": [
+      "religious"
+     ],
+     "website": "https://www.kstvuganda.com/home.php",
+     "url": "https://unseenlive.s3.eu-west-1.amazonaws.com/kstv/hls/0/stream.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "vimnitaly.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Super.it",
+     "title": "Super!",
+     "country": "IT",
+     "categories": [
+      "kids"
+     ],
+     "website": "https://www.supertv.it/",
+     "url": "https://vimnitaly.akamaized.net/hls/live/2094034/super/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/lamin69/youtube-playlist/HEAD/arabic_channels.m3u"
+    }
+   ]
+  },
+  {
+   "host": "visualradio-rts-couleur3-d.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "Couleur3.ch@SD",
+     "title": "Couleur 3",
+     "country": "CH",
+     "categories": [
+      "music"
+     ],
+     "website": "https://www.rts.ch/couleur3",
+     "url": "https://visualradio-rts-couleur3-d.akamaized.net/out/v1/6a1472634ad745f59a9e63ee8adbbc00/index.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  },
+  {
+   "host": "ylestudiolive.akamaized.net",
+   "channels": 1,
+   "streams": [
+    {
+     "channel": "YleX.fi@SD",
+     "title": "YleX",
+     "country": "FI",
+     "categories": [
+      "music"
+     ],
+     "website": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
+     "url": "https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8",
+     "options": [],
+     "playlist": "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/community/untested.m3u"
+    }
+   ]
+  }
+ ]
+}

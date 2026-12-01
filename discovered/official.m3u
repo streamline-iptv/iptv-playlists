@@ -1396,3 +1396,11 @@ https://live.apollon.tv/Apollon-Web/video.m3u8?token=tnt9u76reF0d1
 http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="WOXTV.us@SD",WOX TV (1080p)
 https://www.woxtv.net/senal/woxtv.m3u8
+#EXTINF:-1 tvg-id="La2.es@SD",La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
+#EXTINF:-1 tvg-id="IBC24.in@SD",IBC 24
+https://ott-prasar.ibc24.in/livestream.m3u8
+#EXTINF:-1 tvg-id="FrecuenciaFTV.co@SD",Frecuencia F TV
+https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
+#EXTINF:-1 tvg-id="CanalPulpoTV.ar@SD",Canal Pulpo TV
+https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
