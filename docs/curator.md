@@ -80,7 +80,40 @@ the channel's own domain, grouped by the stream's hostname. For each host, top d
    `policy/official-domains.csv` with the evidence column filled; discovery will then add its
    streams by itself.
 
-### 3. Keep the hand-picked lists healthy
+### 3. Add official free sports channels
+
+Max wants sports (2026-12-01), and the lawful way to carry it is the free sports channels that
+leagues, clubs, federations and sports networks run themselves on FAST platforms (FIFA+, beIN
+SPORTS XTRA, NASCAR Channel, CBS Sports Golazo, SuperTennis, Red Bull TV and the like) or on
+their own websites.
+
+```bash
+python scripts/curate.py fast-sports --data ../database/data
+```
+
+It reads the sports groups of Pluto TV, Samsung TV Plus, Plex and Roku, matches each channel to
+iptv-org/database by name, and for channels the directory does not list yet follows the link,
+applies the policy and probes it. For each `ok` line:
+
+- Check the match: the iptv-org channel must be the same channel (same brand and owner, a
+  plausible country). Fuzzy name matching produces false friends ("FOX Sports" on Pluto US is
+  not `FoxSports.ar`, "Drive TV" is not `Drive.ru`); skip those.
+- Keep the platform's own link (`jmp2.uk/plu-…`, `jmp2.uk/stvp-…`): the build follows it every
+  day and lists where it lands.
+- Add it to the sports group at the end of `sources/reviewed.m3u`.
+
+Also look, at most one search per run, for a free sports channel run by a league, club or
+federation on its own website (its own domain, or an official FAST account). The channel must
+already be in iptv-org/database, otherwise the build cannot list it; channels the command reports
+as "not in iptv-org/database" (UEFA Champions League, Bundesliga, NBA Channel, UFC, MotoGP…)
+cannot be added here, list the notable ones in the report.
+
+These rules still hold: a sports channel that a pay-TV operator or rights holder sells (beIN
+SPORTS 1-n, Sky Sports, ESPN, DAZN main channels, TNT Sports, SuperSport, S Sport…) is never
+listed from an unofficial relay; only the free channels those companies run themselves on FAST
+platforms (beIN SPORTS XTRA, DAZN Rise, Sky Sports Classics on Samsung TV Plus…) are fine.
+
+### 4. Keep the hand-picked lists healthy
 
 ```bash
 python scripts/curate.py probe sources/sea-curated.m3u
@@ -99,7 +132,7 @@ ten minutes later. For an entry dead both times: if the directory (`/tmp/index.m
 playing stream for the same `tvg-id`, replace the URL; otherwise leave it and report it (a
 geo-locked stream looks dead from the cloud). Never add channels to that list in this job.
 
-### 4. Ship
+### 5. Ship
 
 - One branch per repository, `curator/<YYYY-MM-DD>`, one Conventional Commit
   (`chore: weekly curation <date>`), a pull request whose body lists every host accepted (with
@@ -111,8 +144,8 @@ geo-locked stream looks dead from the cloud). Never add channels to that list in
   `gh api -X POST repos/streamline-iptv/iptv-playlists/actions/workflows/build.yml/dispatches -f ref=main`.
 - If nothing changed, open no pull request.
 
-### 5. Report
+### 6. Report
 
 Reply with a short summary in Simplified Chinese: pipeline status, streams added (by
-broadcaster), hosts rejected and why, removals, the official-tv list status, links to the merged
+broadcaster, with the sports channels listed separately), hosts rejected and why, removals, the official-tv list status, links to the merged
 pull requests, and anything that needs a person.
