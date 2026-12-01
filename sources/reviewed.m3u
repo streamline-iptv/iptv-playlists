@@ -3,3 +3,53 @@
 # Each group sits on one host that serves a single broadcaster's own free channels, or an
 # official FAST platform account; the owner, the evidence and the review date are noted above
 # each group. Like every other source, these still have to pass POLICY.md at each daily build.
+
+# reflect-stream-bronxnet.cablecast.tv: BronxNet, Bronx public access TV (US): Cablecast account named for BronxNet, carries only its BX channels (NYXT left out: dead). Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="BXArts.us@SD",BX Arts (720p)
+https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="BXCulture.us@SD",BX Culture (720p)
+https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="BXInform.us@SD",BX Inform (1080p)
+https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="BXInspire.us@SD",BX Inspire (720p)
+https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
+#EXTINF:-1 tvg-id="BXOmni.us@SD",BX Omni (720p)
+https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
+
+# reflect-hudsonctv.cablecast.tv: Hudson Community Television, public/education/government access (US): hudsonctv.com Cablecast public site loads this host. Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us@SD",HCTV Educational Access Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="HCTVGovernmentChannel.us@SD",HCTV Government Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="HCTVPublicAccessChannel.us@SD",HCTV Public Access Channel
+https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
+
+# reflect-vod-cmac.cablecast.tv: CMAC, Central Michigan public access (US): cmac.tv/public/ loads this host. Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="CMAC1.us@SD",CMAC 1
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="CMAC2.us@SD",CMAC 2
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="CMAC3.us@SD",CMAC 3
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8
+
+# reflect-channel18vod-springfield-il-us.cablecast.tv: City of Springfield, Illinois, government and public access (US): channel18vod.springfield.il.us Cablecast public site loads this host. Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="Access4PAC.us@SD",Access 4 PAC (480p)
+https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="Channel18GAC.us@SD",Channel 18 GAC (480p)
+https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8
+
+# reflect-monroe-public-access.cablecast.tv: Monroe Community Media, public access (US): monroecommunitymedia.org loads this host. Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us@SD",Monroe Community Media Education Channel (1920p)
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
+#EXTINF:-1 tvg-id="MonroeCommunityMediaPublicAccessChannel.us@SD",Monroe Community Media Public Access Channel (1920p)
+https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8
+
+# reflect-montgomerycommunitymedia.cablecast.tv: Montgomery Community Media, public access (US): montgomerycommunitymediatv.org Cablecast public site loads this host. Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="Access19.us@SD",Access 19
+https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="MontgomeryChannel.us@SD",Montgomery Channel (1080p)
+https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
+
+# service-stitcher.clusters.pluto.tv: Pluto TV, official FAST platform (US): WeatherNation channel on Pluto TV's own stitcher (Comedy Central Latino left out: already in the directory). Reviewed 2026-12-01.
+#EXTINF:-1 tvg-id="WeatherNation.us",WeatherNation
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5bdce04659ee03633e758130/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5bdce04659ee03633e758130&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=217&terminate=false&userId=
