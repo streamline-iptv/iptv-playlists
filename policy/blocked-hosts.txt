@@ -15,3 +15,7 @@ d3b0v7fggu5zwm.cloudfront.net
 d2tjypxxy769fn.cloudfront.net
 d2xz2v5wuvgur6.cloudfront.net
 d84q7nw4qf3j3.cloudfront.net
+
+# CloudFront account relaying Vision+ (Indonesian paid OTT) channels: 22 of its 25 discovered
+# titles carry "(Vision+)", mixed with Al Jazeera, ABC Australia and Chinese provincial channels
+dsgtq5sngxkde.cloudfront.net
