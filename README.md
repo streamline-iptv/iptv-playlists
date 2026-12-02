@@ -30,6 +30,21 @@ Paste any of these links into [Doubo](https://doubo.tv) or any player that suppo
 
 Mirror: if jsDelivr is slow or blocked on your network, replace `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist` with `https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist`. jsDelivr can lag a few hours behind the daily build; the GitHub link is never more than a few minutes old.
 
+### Topic playlists
+
+Ready-made playlists by interest, rebuilt daily. Each topic page shows what is on now and next, how to add the list, and a free web player.
+
+| Topic | Page | Playlist |
+| --- | --- | --- |
+| Sports live | [doubo.tv/en/sports/](https://doubo.tv/en/sports/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=sports) | `https://doubo.tv/m3u/topics/sports.m3u` |
+| Football live (World Cup, Premier League) | [doubo.tv/en/football/](https://doubo.tv/en/football/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=football) | `https://doubo.tv/m3u/topics/football.m3u` |
+| Cartoons & anime live | [doubo.tv/en/cartoons/](https://doubo.tv/en/cartoons/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=cartoons) | `https://doubo.tv/m3u/topics/cartoons.m3u` |
+| Free movie channels | [doubo.tv/en/movies/](https://doubo.tv/en/movies/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=movies) | `https://doubo.tv/m3u/topics/movies.m3u` |
+| Shopping TV live (Korea home shopping) | [doubo.tv/en/shopping/](https://doubo.tv/en/shopping/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=shopping) | `https://doubo.tv/m3u/topics/shopping.m3u` |
+| Outdoor, fishing & golf | [doubo.tv/en/outdoor/](https://doubo.tv/en/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
+| Japan & Korea TV live | [doubo.tv/en/japan-korea/](https://doubo.tv/en/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
+| Documentary channels | [doubo.tv/en/documentaries/](https://doubo.tv/en/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+
 ## What gets listed
 
 1. Only streams served from the channel's own website domain, or from a broadcast-grade CDN / official free streaming platform on the [allowlist](policy/allowed-hosts.txt).

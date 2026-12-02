@@ -29,6 +29,21 @@ Dán bất kỳ liên kết nào dưới đây vào [Doubo](https://doubo.tv) ho
 
 Liên kết dự phòng: nếu jsDelivr chậm hoặc bị chặn trên mạng của bạn, thay `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist` bằng `https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist`. jsDelivr có thể chậm vài giờ so với bản dựng hằng ngày; liên kết GitHub chỉ chậm tối đa vài phút.
 
+### Danh sách phát theo chủ đề
+
+Danh sách phát dựng sẵn theo sở thích, cập nhật hằng ngày. Mỗi trang chủ đề cho biết chương trình đang và sắp phát, cách thêm danh sách và trình phát web miễn phí.
+
+| Chủ đề | Trang | Danh sách phát |
+| --- | --- | --- |
+| Thể thao trực tiếp | [doubo.tv/vi/sports/](https://doubo.tv/vi/sports/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=sports) | `https://doubo.tv/m3u/topics/sports.m3u` |
+| Bóng đá trực tiếp (World Cup, Ngoại hạng Anh) | [doubo.tv/vi/football/](https://doubo.tv/vi/football/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=football) | `https://doubo.tv/m3u/topics/football.m3u` |
+| Phim hoạt hình & anime trực tiếp | [doubo.tv/vi/cartoons/](https://doubo.tv/vi/cartoons/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=cartoons) | `https://doubo.tv/m3u/topics/cartoons.m3u` |
+| Kênh phim miễn phí | [doubo.tv/vi/movies/](https://doubo.tv/vi/movies/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=movies) | `https://doubo.tv/m3u/topics/movies.m3u` |
+| Mua sắm trên TV trực tiếp (Hàn Quốc) | [doubo.tv/vi/shopping/](https://doubo.tv/vi/shopping/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=shopping) | `https://doubo.tv/m3u/topics/shopping.m3u` |
+| Dã ngoại, câu cá & golf | [doubo.tv/vi/outdoor/](https://doubo.tv/vi/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
+| TV Nhật Bản & Hàn Quốc trực tiếp | [doubo.tv/vi/japan-korea/](https://doubo.tv/vi/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
+| Kênh phim tài liệu | [doubo.tv/vi/documentaries/](https://doubo.tv/vi/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+
 ## Nguyên tắc chọn kênh
 
 1. Chỉ đưa vào luồng phát từ tên miền trang web chính thức của kênh, hoặc từ CDN phát sóng / nền tảng xem miễn phí chính thức trong [danh sách cho phép](policy/allowed-hosts.txt).
