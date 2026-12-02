@@ -29,6 +29,21 @@
 
 备用镜像：如果 jsDelivr 在你的网络下访问慢或无法访问，把 `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist` 替换为 `https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist`. jsDelivr 可能比每日构建晚几个小时更新；GitHub 链接最多只晚几分钟。
 
+### 专题播放列表
+
+按兴趣整理好的播放列表，每天更新。每个专题页列出正在播放和接下来的节目、添加方法，并可在网页上免费直接看。
+
+| 专题 | 页面 | 播放列表 |
+| --- | --- | --- |
+| 体育直播 | [doubo.tv/sports/](https://doubo.tv/sports/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=sports) | `https://doubo.tv/m3u/topics/sports.m3u` |
+| 足球直播（世界杯·英超） | [doubo.tv/football/](https://doubo.tv/football/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=football) | `https://doubo.tv/m3u/topics/football.m3u` |
+| 动画片与动漫直播 | [doubo.tv/cartoons/](https://doubo.tv/cartoons/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=cartoons) | `https://doubo.tv/m3u/topics/cartoons.m3u` |
+| 免费电影频道 | [doubo.tv/movies/](https://doubo.tv/movies/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=movies) | `https://doubo.tv/m3u/topics/movies.m3u` |
+| 电视购物直播（韩国购物） | [doubo.tv/shopping/](https://doubo.tv/shopping/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=shopping) | `https://doubo.tv/m3u/topics/shopping.m3u` |
+| 户外·钓鱼·高尔夫 | [doubo.tv/outdoor/](https://doubo.tv/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
+| 日本·韩国电视直播 | [doubo.tv/japan-korea/](https://doubo.tv/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
+| 纪录片频道 | [doubo.tv/documentaries/](https://doubo.tv/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+
 ## 收录规则
 
 1. 只收录由频道官方网站域名，或[白名单](policy/allowed-hosts.txt)中的正规广播 CDN、官方免费频道平台提供的直播流。

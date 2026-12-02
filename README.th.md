@@ -29,6 +29,21 @@
 
 ลิงก์สำรอง: หาก jsDelivr ช้าหรือถูกบล็อกในเครือข่ายของคุณ ให้แทนที่ `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist` ด้วย `https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist`. jsDelivr อาจช้ากว่าการอัปเดตรายวันได้หลายชั่วโมง ส่วนลิงก์ GitHub จะช้ากว่าไม่เกินไม่กี่นาที
 
+### เพลย์ลิสต์ตามหัวข้อ
+
+เพลย์ลิสต์สำเร็จรูปตามความสนใจ อัปเดตทุกวัน แต่ละหน้าหัวข้อแสดงรายการที่กำลังออกอากาศและถัดไป วิธีเพิ่มเพลย์ลิสต์ และเครื่องเล่นบนเว็บฟรี
+
+| หัวข้อ | หน้า | เพลย์ลิสต์ |
+| --- | --- | --- |
+| กีฬาสด | [doubo.tv/th/sports/](https://doubo.tv/th/sports/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=sports) | `https://doubo.tv/m3u/topics/sports.m3u` |
+| ฟุตบอลสด (ฟุตบอลโลก พรีเมียร์ลีก) | [doubo.tv/th/football/](https://doubo.tv/th/football/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=football) | `https://doubo.tv/m3u/topics/football.m3u` |
+| การ์ตูนและอนิเมะสด | [doubo.tv/th/cartoons/](https://doubo.tv/th/cartoons/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=cartoons) | `https://doubo.tv/m3u/topics/cartoons.m3u` |
+| ช่องหนังฟรี | [doubo.tv/th/movies/](https://doubo.tv/th/movies/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=movies) | `https://doubo.tv/m3u/topics/movies.m3u` |
+| ช้อปปิ้งทีวีสด (เกาหลี) | [doubo.tv/th/shopping/](https://doubo.tv/th/shopping/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=shopping) | `https://doubo.tv/m3u/topics/shopping.m3u` |
+| กลางแจ้ง ตกปลา และกอล์ฟ | [doubo.tv/th/outdoor/](https://doubo.tv/th/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
+| ทีวีญี่ปุ่นและเกาหลีสด | [doubo.tv/th/japan-korea/](https://doubo.tv/th/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
+| ช่องสารคดี | [doubo.tv/th/documentaries/](https://doubo.tv/th/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+
 ## หลักการคัดเลือก
 
 1. รวมเฉพาะสตรีมจากโดเมนเว็บไซต์ทางการของช่อง หรือจาก CDN สำหรับการแพร่ภาพ / แพลตฟอร์มดูฟรีอย่างเป็นทางการใน[รายการที่อนุญาต](policy/allowed-hosts.txt)

@@ -29,6 +29,21 @@ Tempel salah satu tautan ini ke [Doubo](https://doubo.tv) atau pemutar apa pun y
 
 Tautan cadangan: jika jsDelivr lambat atau diblokir di jaringan Anda, ganti `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist` dengan `https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist`. jsDelivr bisa tertinggal beberapa jam dari build harian; tautan GitHub paling lama tertinggal beberapa menit.
 
+### Playlist per topik
+
+Playlist siap pakai per minat, diperbarui setiap hari. Setiap halaman topik menampilkan acara yang sedang dan akan tayang, cara menambahkan daftar, dan pemutar web gratis.
+
+| Topik | Halaman | Playlist |
+| --- | --- | --- |
+| Olahraga live | [doubo.tv/id/sports/](https://doubo.tv/id/sports/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=sports) | `https://doubo.tv/m3u/topics/sports.m3u` |
+| Sepak bola live (Piala Dunia, Liga Inggris) | [doubo.tv/id/football/](https://doubo.tv/id/football/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=football) | `https://doubo.tv/m3u/topics/football.m3u` |
+| Kartun & anime live | [doubo.tv/id/cartoons/](https://doubo.tv/id/cartoons/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=cartoons) | `https://doubo.tv/m3u/topics/cartoons.m3u` |
+| Saluran film gratis | [doubo.tv/id/movies/](https://doubo.tv/id/movies/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=movies) | `https://doubo.tv/m3u/topics/movies.m3u` |
+| TV belanja live (Korea) | [doubo.tv/id/shopping/](https://doubo.tv/id/shopping/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=shopping) | `https://doubo.tv/m3u/topics/shopping.m3u` |
+| Outdoor, memancing & golf | [doubo.tv/id/outdoor/](https://doubo.tv/id/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
+| TV Jepang & Korea live | [doubo.tv/id/japan-korea/](https://doubo.tv/id/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
+| Saluran dokumenter | [doubo.tv/id/documentaries/](https://doubo.tv/id/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+
 ## Apa yang dicantumkan
 
 1. Hanya stream dari domain situs resmi saluran, atau dari CDN penyiaran / platform streaming gratis resmi dalam [daftar izin](policy/allowed-hosts.txt).
