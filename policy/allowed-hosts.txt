@@ -45,3 +45,5 @@ dailymotion.com
 # Public, educational and government access TV
 cablecast.tv
 telvue.com
+# Swagit: streaming platform for city and county government meetings and channels; its customers are governments
+swagit.com
