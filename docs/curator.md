@@ -118,6 +118,7 @@ platforms (beIN SPORTS XTRA, DAZN Rise, Sky Sports Classics on Samsung TV Plusâ€
 ```bash
 python scripts/curate.py probe sources/sea-curated.m3u
 python scripts/curate.py probe sources/reviewed.m3u
+python scripts/curate.py probe sources/cn-official.m3u
 curl -fsSL -o /tmp/index.m3u https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/index.m3u
 ```
 
