@@ -1,0 +1,61 @@
+#EXTM3U
+# Chinese broadcasters' own free web streams, reviewed 2026-12-05 from two community lists
+# (github.com/fanmingming/live and github.com/CCSH/IPTV). Only streams served from the
+# broadcaster's own streaming domain were taken; the operator-IPTV relays (China Mobile /
+# Unicom / Telecom ITV), bare-IP hosts and personal relays that make up most of those lists
+# were left out. Junk query strings the lists append (ads, tracking) were removed. Like every
+# other source, these still have to pass POLICY.md at each daily build. Most provincial
+# satellite channels in those lists only play from inside mainland China and are not listed.
+
+# ali-m-l.cztv.com: Zhejiang Radio & TV Group (中国蓝), its own channels.
+#EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn@SD",Zhejiang Satellite TV (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-id="QianjiangChannel.cn@SD",Zhejiang Qianjiang Channel (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1 tvg-id="ZhejiangEconomicChannel.cn@SD",Zhejiang Economic Channel (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-id="ZhejiangEducationTechnologyChannel.cn@SD",Zhejiang Education Technology Channel (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-id="ZhejiangFilmEntertainmentChannel.cn@SD",Zhejiang Film Entertainment Channel (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
+#EXTINF:-1 tvg-id="ZhejiangMinshengLeisure.cn@SD",Zhejiang Minsheng Leisure (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-id="ZhejiangChildrensChannel.cn@SD",Zhejiang Children's Channel (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn@SD",Zhejiang International Channel (1080p)
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+
+# ali-xwl.cztv.com: city stations' news channels on Zhejiang Radio & TV Group's
+# 中国蓝 cloud, the provincial platform the city stations publish their own live streams to.
+#EXTINF:-1 tvg-id="JiaxingComprehensiveNewsChannel.cn@SD",Jiaxing Comprehensive News Channel
+https://ali-xwl.cztv.com/live/jiaxingds.m3u8
+#EXTINF:-1 tvg-id="WenzhouNewsIntegratedChannel.cn@SD",Wenzhou News Integrated Channel
+https://ali-xwl.cztv.com/live/wenzhouds.m3u8
+#EXTINF:-1 tvg-id="HuzhouNewsIntegratedChannel.cn@SD",Huzhou News Integrated Channel
+https://ali-xwl.cztv.com/live/huzhouds.m3u8
+#EXTINF:-1 tvg-id="ZhoushanNewsComprehensiveChannel.cn@SD",Zhoushan News Comprehensive Channel
+https://ali-xwl.cztv.com/live/zhoushands.m3u8
+
+# stream.hrbtv.net: Harbin Radio & TV, its own site's streaming host.
+#EXTINF:-1 tvg-id="HarbinEntertainmentChannel.cn@SD",Harbin Entertainment Channel
+http://stream.hrbtv.net/ylpd/playlist.m3u8
+#EXTINF:-1 tvg-id="HarbinLifestyleChannel.cn@SD",Harbin Lifestyle Channel
+http://stream.hrbtv.net/shpd/sd/live.m3u8
+#EXTINF:-1 tvg-id="HarbinCityInformationChannel.cn@SD",Harbin City Information Channel
+http://stream.hrbtv.net/zxpd/sd/live.m3u8
+
+# play1-qk.nmtv.cn: Nei Monggol (Inner Mongolia) Radio & TV, its own site's streaming host.
+#EXTINF:-1 tvg-id="NeiMonggolTVAgricultureAnimalChannel.cn@SD",Nei Monggol TV Agriculture & Animal Channel
+http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTVCultureEntertainmentChannel.cn@SD",Nei Monggol TV Culture Entertainment Channel
+http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
+#EXTINF:-1 tvg-id="NeiMonggolTVEconomicLifeChannel.cn@SD",Nei Monggol TV Economic & Life Channel
+http://play1-qk.nmtv.cn/live/1769652200508020.m3u8
+
+# stream2.jlntv.cn: Jilin Radio & TV's streaming host, carrying Yanbian Satellite TV.
+#EXTINF:-1 tvg-id="YanbianSatelliteTV.cn@SD",Yanbian Satellite TV
+https://stream2.jlntv.cn/jlyb/sd/live.m3u8
+
+# dxtx.hntv.tv: Henan Radio & TV (大象), its opera channel Liyuan (signed link from its own site).
+#EXTINF:-1 tvg-id="LiyuanTV.cn@SD",Liyuan TV
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=be4a1a51a91fcb26b2be9e9bdcfbeb8d&wsTime=1796450669

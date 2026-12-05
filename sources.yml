@@ -31,6 +31,12 @@ sources:
     path: sources/reviewed.m3u
     # reviewed from discovered/candidates.json following docs/curator.md
 
+  - id: cn-official
+    name: Chinese broadcasters' own free streams
+    kind: curated
+    path: sources/cn-official.m3u
+    # reviewed 2026-12-05 from fanmingming/live and CCSH/IPTV: only streams on the broadcaster's own domain
+
   - id: discovered
     name: Streams found by scripts/discover.py
     kind: discovered
