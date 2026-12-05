@@ -1,0 +1,23 @@
+#EXTM3U
+# Asian drama channels (Korean, Chinese, Japanese series) from official free ad-supported
+# platforms, reviewed 2026-12-05 for the "Asian dramas" collection on doubo.tv. Every entry is
+# a channel that iptv-org/database already identifies, on a host in policy/allowed-hosts.txt
+# (or a redirect service that lands on one). Like every other source, these still have to
+# pass POLICY.md at each daily build.
+#
+# Looked at and left out for now:
+# - FAST drama channels with no iptv-org channel id yet (Samsung TV Plus "Genie K-Drama",
+#   "K-Drama+", "CJ ENM K-Stories", the Korean Samsung TV Plus KBS/MBC/SBS/tvN drama
+#   channels, Plex "Asian Drama", "ROMCOM K-Drama", "TVB Pearl Drama"). They can be listed
+#   once iptv-org/database has them.
+# - Taiwanese and Hong Kong drama channels: the free links in public lists are relays
+#   (4GTV/sason.top restreams, bare IPs), not the broadcasters' own streams.
+# - KBS World: no working official stream outside Korea's own players.
+
+# Rakuten Viki on Rakuten TV Europe (wurl.tv is Rakuten TV's FAST playout).
+#EXTINF:-1 tvg-id="RakutenViki.us",Rakuten Viki Europe (720p)
+https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
+
+# NEW K.MOVIES (New ID) on Samsung TV Plus US; jmp2.uk lands on samsungtv.plus.
+#EXTINF:-1 tvg-id="NEWKMOVIES.us@SD",NEW K.MOVIES (1080p)
+https://jmp2.uk/stvp-USAJ30000122O

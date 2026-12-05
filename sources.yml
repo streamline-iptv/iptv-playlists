@@ -37,6 +37,12 @@ sources:
     path: sources/cn-official.m3u
     # reviewed 2026-12-05 from fanmingming/live and CCSH/IPTV: only streams on the broadcaster's own domain
 
+  - id: asian-drama
+    name: Asian drama channels on official FAST platforms
+    kind: curated
+    path: sources/asian-drama.m3u
+    # reviewed 2026-12-05 for the doubo.tv Asian dramas collection: iptv-org ids only, allowlisted hosts
+
   - id: discovered
     name: Streams found by scripts/discover.py
     kind: discovered
