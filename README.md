@@ -17,6 +17,7 @@ Paste any of these links into [Doubo](https://doubo.tv) or any player that suppo
 | By category | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/categories/<id>.m3u` (e.g. `news`, `kids`, `sports`) |
 | By language | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/languages/<code>.m3u` (ISO 639-3, e.g. `msa`, `ind`, `vie`) |
 | Machine-readable index | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/index.json` |
+| Official YouTube channels of broadcasters (JSON, play in YouTube's embed only) | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/youtube.json` |
 | Programme guide (XMLTV) | `https://doubo.tv/epg/doubo.xml.gz` (already named in every playlist's `x-tvg-url` header; covers the channels with a public guide, about 800) |
 
 ### Popular countries
@@ -64,7 +65,7 @@ Rights holders can ask for a channel or link to be removed with a [takedown requ
 
 ## Repository layout
 
-- `main`: the generator (`scripts/build.py`), the policy (`policy/`) and the workflow.
+- `main`: the generator (`scripts/build.py`), the policy (`policy/`), the official YouTube channel list (`youtube/channels.yml`, built by `scripts/youtube.py`) and the workflow.
 - `dist`: the playlists generated every day by GitHub Actions. Do not edit it by hand.
 
 ## Contributing
