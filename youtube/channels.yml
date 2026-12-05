@@ -1,0 +1,59 @@
+# Official YouTube channels of broadcasters and rights holders.
+#
+# Only a channel run by the broadcaster or rights holder itself is listed (its website links
+# to it, or YouTube shows it as the broadcaster's official channel). Re-uploads, fan channels
+# and clip channels are never listed. Videos are only ever played in YouTube's own embedded
+# player, so views, ads, captions and regional rules stay with the channel. See POLICY.md.
+#
+# handle      the channel's @handle
+# channel_id  its UC… id (checked against the handle at each build)
+# name        the channel's own name
+# broadcaster who runs it
+# country     ISO 3166-1 alpha-2 of the broadcaster
+# languages   ISO 639-3, the main spoken languages
+# category    news | drama | documentary | general
+# website     the broadcaster's own site
+#
+# scripts/youtube.py turns this into dist/youtube.json. Changes go through a pull request.
+channels:
+  # Taiwan
+  - { handle: PNNPTS, channel_id: UCexpzYDEnfmAvPSfG4xbcjA, name: 公視新聞網, broadcaster: Public Television Service, country: TW, languages: [zho], category: news, website: https://news.pts.org.tw }
+  - { handle: PTSDrama, channel_id: UCH_5vj94el18quHAg_QwlMw, name: 公視戲劇 PTS Drama, broadcaster: Public Television Service, country: TW, languages: [zho], category: drama, website: https://www.pts.org.tw }
+  - { handle: TVBSNEWS01, channel_id: UC5nwNW4KdC0SzrhF9BXEYOQ, name: TVBS NEWS, broadcaster: TVBS, country: TW, languages: [zho], category: news, website: https://news.tvbs.com.tw }
+  - { handle: FTV_News, channel_id: UC2VmWn8dAqkzlQqvy02E1PA, name: 民視新聞網 Formosa TV News, broadcaster: Formosa Television, country: TW, languages: [zho, nan], category: news, website: https://www.ftvnews.com.tw }
+  - { handle: FTVDRAMA, channel_id: UCiMiEL1XRXANaypB2wEdr5w, name: 民視戲劇館 Formosa TV Dramas, broadcaster: Formosa Television, country: TW, languages: [nan, zho], category: drama, website: https://www.ftv.com.tw }
+  - { handle: TTV_NEWS, channel_id: UC8ROUUjHzEQm-ndb69CX8Ww, name: 台視新聞 TTV NEWS, broadcaster: Taiwan Television, country: TW, languages: [zho], category: news, website: https://news.ttv.com.tw }
+  - { handle: CtsTw, channel_id: UCDCJyLpbfgeVE9iZiEam-Kg, name: 華視新聞 CH52, broadcaster: Chinese Television System, country: TW, languages: [zho], category: news, website: https://news.cts.com.tw }
+  - { handle: chinatvnews, channel_id: UCO3bfz4KY6zGT5IOaFJuxpA, name: 中視新聞, broadcaster: China Television, country: TW, languages: [zho], category: news, website: https://www.ctv.com.tw }
+  - { handle: SETDRAMA, channel_id: UC0Bp71S54Jsw9XsapPoUVFQ, name: 三立戲劇, broadcaster: Sanlih E-Television, country: TW, languages: [zho, nan], category: drama, website: https://www.settv.com.tw }
+  - { handle: newsebc, channel_id: UCR3asjvr_WAaxwJYEDV_Bfw, name: 東森新聞 EBC News, broadcaster: Eastern Broadcasting, country: TW, languages: [zho], category: news, website: https://news.ebc.net.tw }
+  # South Korea
+  - { handle: KBSDrama, channel_id: UChpjIaEgwtDZtmWEkzFulSA, name: KBS Drama, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: drama, website: https://www.kbs.co.kr }
+  - { handle: KBSWorldTV, channel_id: UC5BMQOsAB8hKUyHu9KI6yig, name: KBS WORLD TV, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: general, website: https://kbsworld.kbs.co.kr }
+  - { handle: newskbs, channel_id: UCcQTRi69dsVYHN3exePtZ1A, name: KBS News, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: news, website: https://news.kbs.co.kr }
+  - { handle: MBCdrama, channel_id: UCBAEVMr0li9YYF8IwZHfusw, name: MBC DRAMA, broadcaster: Munhwa Broadcasting Corporation, country: KR, languages: [kor], category: drama, website: https://www.imbc.com }
+  - { handle: sbsnews8, channel_id: UCkinYTS9IHqOEwR1Sze2JTw, name: SBS 뉴스, broadcaster: Seoul Broadcasting System, country: KR, languages: [kor], category: news, website: https://news.sbs.co.kr }
+  - { handle: ytnnews24, channel_id: UChlgI3UHCOnwUGzWzbJ3H5w, name: YTN, broadcaster: YTN, country: KR, languages: [kor], category: news, website: https://www.ytn.co.kr }
+  # Japan
+  - { handle: NHKWORLDJAPAN, channel_id: UCSPEjw8F2nQDtmUKPFNF7_A, name: NHK WORLD-JAPAN, broadcaster: NHK, country: JP, languages: [eng], category: general, website: https://www3.nhk.or.jp/nhkworld/ }
+  - { handle: ANNnewsCH, channel_id: UCGCZAYq5Xxojl_tSXcVJhiQ, name: ANNnewsCH, broadcaster: TV Asahi, country: JP, languages: [jpn], category: news, website: https://news.tv-asahi.co.jp }
+  - { handle: tbsnewsdig, channel_id: UC6AG81pAkf6Lbi_1VC5NmPA, name: TBS NEWS DIG, broadcaster: TBS Television, country: JP, languages: [jpn], category: news, website: https://newsdig.tbs.co.jp }
+  - { handle: ntvnews24, channel_id: UClh812WF78mA2zTl9ilADKw, name: 日テレNEWS, broadcaster: Nippon Television, country: JP, languages: [jpn], category: news, website: https://news.ntv.co.jp }
+  # Hong Kong
+  - { handle: RTHK, channel_id: UC6of7UYhctnYmqABjUqzuxw, name: RTHK 香港電台, broadcaster: Radio Television Hong Kong, country: HK, languages: [yue], category: general, website: https://www.rthk.hk }
+  - { handle: TVBNewsOfficial, channel_id: UC_ifDTtFAcsj-wJ5JfM27CQ, name: TVB NEWS 無綫新聞, broadcaster: Television Broadcasts Limited, country: HK, languages: [yue], category: news, website: https://news.tvb.com }
+  - { handle: TVBDrama, channel_id: UCJL8FI5LLq1G_qE5Ny-Zsqw, name: TVB 國語劇場, broadcaster: Television Broadcasts Limited, country: HK, languages: [zho], category: drama, website: https://www.tvb.com }
+  # Mainland China
+  - { handle: CGTN, channel_id: UCgrNz-aDmcr2uuto8_DL2jg, name: CGTN, broadcaster: China Global Television Network, country: CN, languages: [eng], category: news, website: https://www.cgtn.com }
+  - { handle: WeTVEnglish, channel_id: UCiu3bj4rR8KOYcUA4KNkOAA, name: WeTV English, broadcaster: Tencent Video, country: CN, languages: [zho], category: drama, website: https://wetv.vip }
+  # Southeast Asia
+  - { handle: cnainsider, channel_id: UC_Lnb8ZHqqgLbp-7hltuT9w, name: CNA Insider, broadcaster: Mediacorp, country: SG, languages: [eng], category: documentary, website: https://www.channelnewsasia.com }
+  - { handle: GMMTV, channel_id: UC8BzJM6_VbZTdiNLD4R1jxQ, name: GMMTV OFFICIAL, broadcaster: GMMTV, country: TH, languages: [tha], category: drama, website: https://www.gmm-tv.com }
+  - { handle: Ch3Thailand, channel_id: UC48h7Dst_hX82HxOf3xJw_w, name: Ch3Thailand, broadcaster: BEC World, country: TH, languages: [tha], category: drama, website: https://ch3plus.com }
+  # International news
+  - { handle: DWNews, channel_id: UCknLrEdhRCp1aegoMqRaCZg, name: DW News, broadcaster: Deutsche Welle, country: DE, languages: [eng], category: news, website: https://www.dw.com }
+  - { handle: France24_en, channel_id: UCQfwfsi5VrQ8yKZ-UWmAEFg, name: FRANCE 24 English, broadcaster: France Médias Monde, country: FR, languages: [eng], category: news, website: https://www.france24.com/en/ }
+  - { handle: aljazeeraenglish, channel_id: UCNye-wNBqNL5ZzHSJj3l8Bg, name: Al Jazeera English, broadcaster: Al Jazeera Media Network, country: QA, languages: [eng], category: news, website: https://www.aljazeera.com }
+  - { handle: SkyNews, channel_id: UCoMdktPbSTixAyNGwb-UYkQ, name: Sky News, broadcaster: Sky Group, country: GB, languages: [eng], category: news, website: https://news.sky.com }
+  - { handle: abcnewsaustralia, channel_id: UCVgO39Bk5sMo66-6o6Spn6Q, name: ABC News (Australia), broadcaster: Australian Broadcasting Corporation, country: AU, languages: [eng], category: news, website: https://www.abc.net.au/news }
+  - { handle: euronews, channel_id: UCSrZ3UV4jOidv8ppoVuvW9Q, name: euronews, broadcaster: Euronews, country: FR, languages: [eng], category: news, website: https://www.euronews.com }
