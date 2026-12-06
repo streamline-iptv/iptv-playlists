@@ -14,7 +14,7 @@ downloaded, and players must play everything in YouTube's own embedded player.
 If YouTube does not answer for a channel, its entry from the previous build is kept so one
 failed request does not empty it.
 
-Usage: python scripts/youtube.py --channels youtube/channels.yml --out dist/youtube.json
+Usage: python scripts/youtube.py --channels youtube/channels.yml --out dist/youtube.json [--m3u dist/youtube.m3u]
        [--previous URL] [--uploads N]
 """
 
@@ -97,10 +97,13 @@ def load_channels(path: Path) -> list[dict]:
 
 # ---- YouTube pages --------------------------------------------------------------------------
 
-def handle_channel_id(handle: str) -> str | None:
+def channel_page(handle: str) -> tuple[str | None, str | None]:
+    """The channel id the handle points at, and the channel's avatar (for playlist logos)."""
     page = get(f"https://www.youtube.com/@{handle}").decode("utf-8", "replace")
     m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', page)
-    return m.group(1) if m else None
+    logo = re.search(r'<meta property="og:image" content="(https://yt3\.(?:googleusercontent|ggpht)\.com/[^"]+)"', page)
+    avatar = re.sub(r"=s\d+-", "=s176-", html.unescape(logo.group(1))) if logo else None
+    return (m.group(1) if m else None), avatar
 
 
 def embeddable(video: str) -> bool:
@@ -149,17 +152,48 @@ def uploads(channel_id: str, limit: int) -> list[dict]:
 # ---- build ----------------------------------------------------------------------------------
 
 def entry(ch: dict, limit: int) -> dict:
-    found = handle_channel_id(ch["handle"])
+    found, logo = channel_page(ch["handle"])
     if found and found != ch["channel_id"]:
         # The handle now belongs to another channel: never point people at it.
         raise SystemExit(f"@{ch['handle']} now resolves to {found}, not the listed {ch['channel_id']}; review youtube/channels.yml")
     cid = ch["channel_id"]
     out = {key: ch[key] for key in REQUIRED}
     out["url"] = f"https://www.youtube.com/@{ch['handle']}"
+    if logo:
+        out["logo"] = logo
     out["uploads_playlist"] = f"UU{cid[2:]}"
     out["live"] = live_now(ch["handle"])
     out["videos"] = uploads(cid, limit)
     return out
+
+
+GROUPS = {"news": "News", "drama": "Drama", "documentary": "Documentary", "general": "General"}
+
+
+def m3u(channels: list[dict]) -> str:
+    """The channels as an IPTV playlist, so players list them like any other channel.
+
+    A channel running an embeddable live stream points at that stream; any other channel points at
+    its uploads playlist. Players must recognise these youtube.com addresses and play them in
+    YouTube's embedded player (embed/<video> or embed/videoseries?list=<playlist>), never extract
+    the media."""
+    def attr(value: str) -> str:
+        return value.replace('"', "'").replace("\n", " ").strip()
+
+    lines = ["#EXTM3U", "# Official broadcaster YouTube channels. Play only in YouTube's embedded player (POLICY.md)."]
+    for c in channels:
+        live = c.get("live")
+        if live and live.get("embeddable"):
+            url = f"https://www.youtube.com/watch?v={live['video']}"
+        elif c.get("videos"):
+            url = f"https://www.youtube.com/playlist?list={c.get('uploads_playlist') or 'UU' + c['channel_id'][2:]}"
+        else:
+            continue
+        logo = f' tvg-logo="{attr(c["logo"])}"' if c.get("logo") else ""
+        group = GROUPS.get(c.get("category", ""), "General")
+        lines.append(f'#EXTINF:-1 tvg-country="{attr(c.get("country", ""))}"{logo} group-title="{group}",{attr(c["name"])}')
+        lines.append(url)
+    return "\n".join(lines) + "\n"
 
 
 def previous_entries(url: str) -> dict[str, dict]:
@@ -174,6 +208,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--channels", default="youtube/channels.yml", type=Path)
     parser.add_argument("--out", default="dist/youtube.json", type=Path)
+    parser.add_argument("--m3u", default="dist/youtube.m3u", type=Path, help="the same channels as an M3U playlist")
     parser.add_argument("--previous", default=PREVIOUS, help="last published youtube.json, used when a channel fails")
     parser.add_argument("--uploads", type=int, default=12, help="latest embeddable uploads to keep per channel")
     parser.add_argument("--check", action="store_true", help="only validate the channel list")
@@ -207,6 +242,7 @@ def main() -> None:
     }
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    args.m3u.write_text(m3u(built), encoding="utf-8")
     live = sum(1 for c in built if c.get("live") and c["live"].get("embeddable"))
     print(f"{len(built)} of {len(channels)} channels written ({live} live now, {kept} from the previous build) to {args.out}")
 
