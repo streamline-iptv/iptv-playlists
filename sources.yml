@@ -43,6 +43,12 @@ sources:
     path: sources/asian-drama.m3u
     # reviewed 2026-12-05 for the doubo.tv Asian dramas collection: iptv-org ids only, allowlisted hosts
 
+  - id: sports
+    name: Sports channels on official FAST platforms
+    kind: curated
+    path: sources/sports.m3u
+    # reviewed 2026-12-06 for the doubo.tv sport topic pages: iptv-org ids only, Samsung TV Plus / Pluto TV feeds
+
   - id: discovered
     name: Streams found by scripts/discover.py
     kind: discovered

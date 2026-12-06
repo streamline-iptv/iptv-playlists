@@ -1,0 +1,53 @@
+#EXTM3U
+# Sports channels from official free ad-supported platforms, reviewed 2026-12-06 for the sport
+# topic pages on doubo.tv (tennis, cricket, motorsport, combat sports, golf, US leagues, snooker
+# and darts). These are extra feeds of channels the directory already lists; every entry is a
+# channel iptv-org/database identifies, on Samsung TV Plus or Pluto TV through jmp2.uk (which
+# lands on the platform's own CDN). Like every other source, they still have to pass POLICY.md
+# at each daily build.
+#
+# Looked at and left out for now:
+# - RugbyPass TV (World Rugby's own free channel on Samsung TV Plus and Pluto TV): iptv-org's
+#   RugbyPassTV.uk id is marked closed (it was the old Setanta-era channel), so the build drops
+#   it. Samsung "Rugby Challenge" (Spain) has no iptv-org id either. No rugby channel can be
+#   listed until iptv-org/database has the current one.
+# - FAST channels with no iptv-org id: UFC, Tennis+, GolfPass, Golf Life, MODUS Super Series
+#   Darts, MotoGP Channel, MotoAmerica TV, MAVTV Motorsports, Combate Global, Fight TV,
+#   Wrestling Legends TV.
+# - Formula 1 Channel on Samsung TV Plus US: the stream is DRM-protected.
+# - Premium sports-rights channels (Sky Sports, beIN, ESPN, DAZN 1-6, SuperSport, Willow
+#   cable, Fox Cricket, Astro Cricket): never listed, see docs/curator.md.
+
+# Cricket
+#EXTINF:-1 tvg-id="CricketGold.au@SD",Cricket Gold (1080p)
+https://jmp2.uk/stvp-IN1300001NN
+
+# Tennis (Tennis Channel's own FAST feeds on Pluto TV Spain and France)
+#EXTINF:-1 tvg-id="TennisChannel.us@SD",Tennis Channel España
+https://jmp2.uk/plu-6a43c8e19d516ba88f728627.m3u8
+#EXTINF:-1 tvg-id="TennisChannel.us@SD",Tennis Channel France
+https://jmp2.uk/plu-6a43ab7bfd93e35b5dadb67e.m3u8
+
+# Motorsport
+#EXTINF:-1 tvg-id="RallyTV.us@SD",Rally TV (1080p)
+https://jmp2.uk/stvp-GB51000026A
+
+# Combat sports
+#EXTINF:-1 tvg-id="TNAWrestlingChannel.pl@SD",TNA Wrestling
+https://jmp2.uk/stvp-USBB1000001XP
+
+# Basketball
+#EXTINF:-1 tvg-id="NBATV.us@SD",The NBA Channel
+https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
+
+# Snooker (Pluto TV Snooker 900 in the UK, Germany, France, Spain and Italy)
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us@SD",Pluto TV Snooker 900 UK
+https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us@SD",Pluto TV Snooker 900 Deutschland
+https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us@SD",Pluto TV Snooker 900 France
+https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us@SD",Pluto TV Snooker 900 España
+https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us@SD",Pluto TV Snooker 900 Italia
+https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8
