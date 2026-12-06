@@ -11,7 +11,9 @@
 # broadcaster who runs it
 # country     ISO 3166-1 alpha-2 of the broadcaster
 # languages   ISO 639-3, the main spoken languages
-# category    news | drama | documentary | general
+# category    news | drama | documentary | general (broadcasters), or business | technology |
+#             science | weather | shopping (listed only for a themed playlist, needs topics)
+# topics      optional: the doubo.tv themed playlists the channel belongs to (see the end of the list)
 # website     the broadcaster's own site
 #
 # scripts/youtube.py turns this into dist/youtube.json. Changes go through a pull request.
@@ -57,3 +59,113 @@ channels:
   - { handle: SkyNews, channel_id: UCoMdktPbSTixAyNGwb-UYkQ, name: Sky News, broadcaster: Sky Group, country: GB, languages: [eng], category: news, website: https://news.sky.com }
   - { handle: abcnewsaustralia, channel_id: UCVgO39Bk5sMo66-6o6Spn6Q, name: ABC News (Australia), broadcaster: Australian Broadcasting Corporation, country: AU, languages: [eng], category: news, website: https://www.abc.net.au/news }
   - { handle: euronews, channel_id: UCSrZ3UV4jOidv8ppoVuvW9Q, name: euronews, broadcaster: Euronews, country: FR, languages: [eng], category: news, website: https://www.euronews.com }
+
+  # ---- Themed playlists (doubo.tv topic pages) -------------------------------------------------
+  # Channels below are listed for a themed playlist (`topics`). Same rule as above: only a channel
+  # the company, broadcaster or institution runs itself, checked on 2026-12-06 against a link from its
+  # own website or YouTube's verified badge. business / technology / science / weather / shopping
+  # channels appear only in their topic playlists, not in youtube.m3u or the /youtube/ page.
+  # topics: finance | crypto-commodities | ai-tech | ecommerce | space-weather
+
+  # Global markets and business news
+  - { handle: markets, channel_id: UCIALMKvObZNtJ6AmdCLP7Lg, name: Bloomberg Television, broadcaster: Bloomberg, country: US, languages: [eng], category: business, website: https://www.bloomberg.com, topics: [finance, crypto-commodities] }
+  - { handle: business, channel_id: UCUMZ7gohGI9HcU9VNsr2FJQ, name: Bloomberg Originals, broadcaster: Bloomberg, country: US, languages: [eng], category: business, website: https://www.bloomberg.com, topics: [finance] }
+  - { handle: YahooFinance, channel_id: UCEAZeUIeJs0IjQiqTCdVSIg, name: Yahoo Finance, broadcaster: Yahoo, country: US, languages: [eng], category: business, website: https://finance.yahoo.com, topics: [finance, crypto-commodities] }
+  - { handle: CNBC, channel_id: UCvJJ_dzjViJCoLf5uKUTwoA, name: CNBC, broadcaster: NBCUniversal, country: US, languages: [eng], category: business, website: https://www.cnbc.com, topics: [finance] }
+  - { handle: CNBCtelevision, channel_id: UCrp_UI8XtuYfpiqluWLD7Lw, name: CNBC Television, broadcaster: NBCUniversal, country: US, languages: [eng], category: business, website: https://www.cnbc.com, topics: [finance] }
+  - { handle: CNBCi, channel_id: UCo7a6riBFJ3tkeHjvkXPn1g, name: CNBC International, broadcaster: NBCUniversal, country: GB, languages: [eng], category: business, website: https://www.cnbc.com/world/, topics: [finance] }
+  - { handle: FoxBusiness, channel_id: UCCXoCcu9Rp7NPbTzIvogpZg, name: Fox Business, broadcaster: Fox Corporation, country: US, languages: [eng], category: business, website: https://www.foxbusiness.com, topics: [finance] }
+  - { handle: schwabnetwork, channel_id: UCqoSrYgusd8ZddtMoWhjHYA, name: Schwab Network, broadcaster: Charles Schwab, country: US, languages: [eng], category: business, website: https://schwabnetwork.com, topics: [finance] }
+  - { handle: Reuters, channel_id: UChqUTb7kYRX8-EiaN3XFrSQ, name: Reuters, broadcaster: Thomson Reuters, country: GB, languages: [eng], category: news, website: https://www.reuters.com, topics: [finance, crypto-commodities] }
+  - { handle: WSJNews, channel_id: UCMliswJ7oukCeW35GSayhRA, name: WSJ News, broadcaster: Dow Jones, country: US, languages: [eng], category: business, website: https://www.wsj.com, topics: [finance] }
+  - { handle: FinancialTimes, channel_id: UCoUxsWakJucWg46KW5RsvPw, name: Financial Times, broadcaster: Financial Times, country: GB, languages: [eng], category: business, website: https://www.ft.com, topics: [finance] }
+  - { handle: tastyliveshow, channel_id: UCLJiSMXJ9K-1AOTqIqdXJgQ, name: tastylive, broadcaster: tastylive, country: US, languages: [eng], category: business, website: https://www.tastylive.com, topics: [finance, crypto-commodities] }
+  - { handle: CNBC-TV18, channel_id: UCmRbHAgG2k2vDUvb3xsEunQ, name: CNBC-TV18, broadcaster: Network18, country: IN, languages: [eng], category: business, website: https://www.cnbctv18.com, topics: [finance] }
+  - { handle: BFMBusiness, channel_id: UCUsBMOIUl_ad6JUOC16DpmQ, name: BFM Business, broadcaster: BFM, country: FR, languages: [fra], category: business, website: https://www.bfmtv.com/economie/, topics: [finance] }
+  - { handle: AlArabiyaBusiness, channel_id: UC0mthbFRIm_uYkkzMX09sJw, name: العربية Business, broadcaster: Al Arabiya, country: AE, languages: [ara], category: business, website: https://www.alarabiya.net, topics: [finance] }
+  - { handle: 57ETFN, channel_id: UCuzqko_GKcj9922M1gUo__w, name: 57東森財經新聞, broadcaster: Eastern Broadcasting, country: TW, languages: [zho], category: business, website: https://fnc.ebc.net.tw, topics: [finance] }
+  - { handle: ustv, channel_id: UCYIVkruUoN04UjV9pkBTswg, name: USTV 非凡電視, broadcaster: Unique Satellite TV, country: TW, languages: [zho], category: business, website: https://www.ustv.com.tw, topics: [finance] }
+  - { handle: tvtokyobiz, channel_id: UCkKVQ_GNjd8FbAuT6xDcWgg, name: テレ東BIZ, broadcaster: TV Tokyo, country: JP, languages: [jpn], category: business, website: https://txbiz.tv-tokyo.co.jp, topics: [finance] }
+  - { handle: hkwowtv, channel_id: UCF8AeLlUbEpKju6v1H6p8Eg, name: 한국경제TV, broadcaster: Korea Economic TV, country: KR, languages: [kor], category: business, website: https://www.wowtv.co.kr, topics: [finance] }
+  - { handle: yicai2154, channel_id: UClXK6t0YRCD9LG67N9DhMGw, name: Yicai 第一财经, broadcaster: Shanghai Media Group, country: CN, languages: [zho], category: business, website: https://www.yicai.com, topics: [finance] }
+
+  # Crypto, commodities and futures
+  - { handle: kitco, channel_id: UC9ijza42jVR3T6b8bColgvg, name: Kitco NEWS, broadcaster: Kitco Metals, country: CA, languages: [eng], category: business, website: https://www.kitco.com, topics: [crypto-commodities] }
+  - { handle: CoinDesk, channel_id: UC7TghOL755nBk7HelHoi9LQ, name: CoinDesk, broadcaster: CoinDesk, country: US, languages: [eng], category: business, website: https://www.coindesk.com, topics: [crypto-commodities] }
+  - { handle: cointelegraph, channel_id: UCRqBu-grVX1p97WaX4d-OuQ, name: Cointelegraph, broadcaster: Cointelegraph, country: US, languages: [eng], category: business, website: https://cointelegraph.com, topics: [crypto-commodities] }
+  - { handle: theblockcrypto, channel_id: UCqjFueYMJ78eF6G0lGLzzpQ, name: The Block, broadcaster: The Block, country: US, languages: [eng], category: business, website: https://www.theblock.co, topics: [crypto-commodities] }
+  - { handle: cmegroup, channel_id: UCLC4PuFlyKwK03Sc29YLEGQ, name: CME Group, broadcaster: CME Group, country: US, languages: [eng], category: business, website: https://www.cmegroup.com, topics: [crypto-commodities] }
+  - { handle: worldgoldcouncil, channel_id: UClnRIMiqpGha91ld0Zs4mwg, name: World Gold Council, broadcaster: World Gold Council, country: GB, languages: [eng], category: business, website: https://www.gold.org, topics: [crypto-commodities] }
+  - { handle: OPECSecretariat, channel_id: UCRsn6DJQZtj-bdZVuafOnLg, name: OPEC Secretariat, broadcaster: OPEC, country: AT, languages: [eng], category: business, website: https://www.opec.org, topics: [crypto-commodities] }
+
+  # AI and technology: launches, keynotes, demos, conferences
+  - { handle: OpenAI, channel_id: UCXZCJLdBC09xxGZ6gcdrc6A, name: OpenAI, broadcaster: OpenAI, country: US, languages: [eng], category: technology, website: https://openai.com, topics: [ai-tech] }
+  - { handle: googledeepmind, channel_id: UCP7jMXSY2xbc3KCAE0MHQ-A, name: Google DeepMind, broadcaster: Google, country: GB, languages: [eng], category: technology, website: https://deepmind.google, topics: [ai-tech] }
+  - { handle: anthropic-ai, channel_id: UCrDwWp7EBBv4NwvScIpBDOA, name: Anthropic, broadcaster: Anthropic, country: US, languages: [eng], category: technology, website: https://www.anthropic.com, topics: [ai-tech] }
+  - { handle: claude, channel_id: UCV03SRZXJEz-hchIAogeJOg, name: Claude, broadcaster: Anthropic, country: US, languages: [eng], category: technology, website: https://claude.com, topics: [ai-tech] }
+  - { handle: NVIDIA, channel_id: UCHuiy8bXnmK5nisYHUd1J5g, name: NVIDIA, broadcaster: NVIDIA, country: US, languages: [eng], category: technology, website: https://www.nvidia.com, topics: [ai-tech] }
+  - { handle: Microsoft, channel_id: UCFtEEv80fQVKkD4h1PF-Xqw, name: Microsoft, broadcaster: Microsoft, country: US, languages: [eng], category: technology, website: https://www.microsoft.com, topics: [ai-tech] }
+  - { handle: GoogleDevelopers, channel_id: UC_x5XG1OV2P6uZZ5FSM9Ttw, name: Google for Developers, broadcaster: Google, country: US, languages: [eng], category: technology, website: https://developers.google.com, topics: [ai-tech] }
+  - { handle: googlecloudtech, channel_id: UCJS9pqu9BzkAMNTmzNMNhvg, name: Google Cloud Tech, broadcaster: Google, country: US, languages: [eng], category: technology, website: https://cloud.google.com, topics: [ai-tech] }
+  - { handle: AWSEventsChannel, channel_id: UCdoadna9HFHsxXWhafhNvKw, name: AWS Events, broadcaster: Amazon Web Services, country: US, languages: [eng], category: technology, website: https://aws.amazon.com, topics: [ai-tech] }
+  - { handle: IBMTechnology, channel_id: UCKWaEZ-_VweaEx1j62do_vQ, name: IBM Technology, broadcaster: IBM, country: US, languages: [eng], category: technology, website: https://www.ibm.com, topics: [ai-tech] }
+  - { handle: HuggingFace, channel_id: UCHlNU7kIZhRgSbhHvFoy72w, name: Hugging Face, broadcaster: Hugging Face, country: US, languages: [eng], category: technology, website: https://huggingface.co, topics: [ai-tech] }
+  - { handle: MistralAIOfficial, channel_id: UC5-pBdfdA3KUo-vq72l-umA, name: Mistral AI, broadcaster: Mistral AI, country: FR, languages: [eng], category: technology, website: https://mistral.ai, topics: [ai-tech] }
+  - { handle: AlibabaCloud, channel_id: UCipPA-ZHX6UYGH_Iyti1-Jw, name: Alibaba Cloud, broadcaster: Alibaba Group, country: CN, languages: [eng], category: technology, website: https://www.alibabacloud.com, topics: [ai-tech] }
+  - { handle: Apple, channel_id: UCE_M8A5yxnLfW0KghEeajjw, name: Apple, broadcaster: Apple, country: US, languages: [eng], category: technology, website: https://www.apple.com, topics: [ai-tech] }
+  - { handle: Samsung, channel_id: UCWwgaK7x0_FR1goeSRazfsQ, name: Samsung, broadcaster: Samsung Electronics, country: KR, languages: [eng], category: technology, website: https://www.samsung.com, topics: [ai-tech] }
+  - { handle: tesla, channel_id: UC5WjFrtBdufl6CZojX3D8dQ, name: Tesla, broadcaster: Tesla, country: US, languages: [eng], category: technology, website: https://www.tesla.com, topics: [ai-tech] }
+  - { handle: aiDotEngineer, channel_id: UCLKPca3kwwd-B59HNr-_lvA, name: AI Engineer, broadcaster: AI Engineer World's Fair, country: US, languages: [eng], category: technology, website: https://www.ai.engineer, topics: [ai-tech] }
+  - { handle: CES, channel_id: UCF1li8L8kClsAZd3r7zK7ZQ, name: CES, broadcaster: Consumer Technology Association, country: US, languages: [eng], category: technology, website: https://www.ces.tech, topics: [ai-tech] }
+  - { handle: BloombergTech, channel_id: UCrM7B7SL_g1edFOnmj-SDKg, name: Bloomberg Tech, broadcaster: Bloomberg, country: US, languages: [eng], category: technology, website: https://www.bloomberg.com/technology, topics: [ai-tech] }
+  - { handle: TechCrunch, channel_id: UCCjyq_K1Xwfg8Lndy7lKMpA, name: TechCrunch, broadcaster: TechCrunch, country: US, languages: [eng], category: technology, website: https://techcrunch.com, topics: [ai-tech] }
+
+  # E-commerce, cross-border trade and live shopping
+  - { handle: QVC, channel_id: UCW4gXUEypFeI3xgoQ27LFBA, name: QVC, broadcaster: QVC Group, country: US, languages: [eng], category: shopping, website: https://www.qvc.com, topics: [ecommerce] }
+  - { handle: HSN, channel_id: UCKV0PostOmPjnXEbDgDYSFg, name: HSN, broadcaster: QVC Group, country: US, languages: [eng], category: shopping, website: https://www.hsn.com, topics: [ecommerce] }
+  - { handle: JTVjewelry, channel_id: UCv7IxJXF5EMgzZ77DVSx4IQ, name: JTV, broadcaster: Jewelry Television, country: US, languages: [eng], category: shopping, website: https://www.jtv.com, topics: [ecommerce] }
+  - { handle: ShopLCTV, channel_id: UCP_T_GqYquLmsIpmDpJvULw, name: Shop LC, broadcaster: Shop LC, country: US, languages: [eng], category: shopping, website: https://www.shoplc.com, topics: [ecommerce] }
+  - { handle: ShopchannelOfficial, channel_id: UC_I5Dmudikt3EFo0xMoHO8Q, name: ショップチャンネル, broadcaster: Jupiter Shop Channel, country: JP, languages: [jpn], category: shopping, website: https://www.shopch.jp, topics: [ecommerce] }
+  - { handle: GSSHOPSTORY, channel_id: UCFR22SdPEC3XmU7nIygGjXw, name: GS SHOP, broadcaster: GS Retail, country: KR, languages: [kor], category: shopping, website: https://www.gsshop.com, topics: [ecommerce] }
+  - { handle: eBay, channel_id: UCcA6bjXsoqQZst5jlM39A7g, name: eBay, broadcaster: eBay, country: US, languages: [eng], category: shopping, website: https://www.ebay.com, topics: [ecommerce] }
+  - { handle: alibaba.comofficial, channel_id: UCSoIxtP6J6oNo_d1njSluxw, name: Alibaba.com Buyer Central, broadcaster: Alibaba Group, country: CN, languages: [eng], category: shopping, website: https://www.alibaba.com, topics: [ecommerce] }
+  - { handle: alibabagroup, channel_id: UC9awv94A7WzWuTUP2frSuDA, name: Alibaba Group, broadcaster: Alibaba Group, country: CN, languages: [eng], category: shopping, website: https://www.alibabagroup.com, topics: [ecommerce] }
+  - { handle: AmazonNews, channel_id: UCzE5rz2KHTFYAkmMksUpPLA, name: Amazon News, broadcaster: Amazon, country: US, languages: [eng], category: shopping, website: https://www.aboutamazon.com, topics: [ecommerce] }
+  - { handle: AmazonSellerUniversity, channel_id: UCUG5BEHfTZXPLwSHl4NSy3Q, name: Amazon Seller University, broadcaster: Amazon, country: US, languages: [eng], category: shopping, website: https://sell.amazon.com, topics: [ecommerce] }
+  - { handle: shopify, channel_id: UCIv38OrggTu3vNkCAo96-CQ, name: Shopify, broadcaster: Shopify, country: CA, languages: [eng], category: shopping, website: https://www.shopify.com, topics: [ecommerce] }
+  - { handle: learnwithshopify, channel_id: UC7geKfz2-IH0rsgRBtHTm0g, name: Learn With Shopify, broadcaster: Shopify, country: CA, languages: [eng], category: shopping, website: https://www.shopify.com, topics: [ecommerce] }
+  - { handle: Shopee_MY, channel_id: UCuo-9GW0hmlGviP9LGbd9PA, name: Shopee Malaysia, broadcaster: Sea Limited, country: MY, languages: [msa], category: shopping, website: https://shopee.com.my, topics: [ecommerce] }
+  - { handle: LazadaPhilippines, channel_id: UCL6FFzNVSWXHC-kh66e7z-w, name: Lazada Philippines, broadcaster: Lazada Group, country: PH, languages: [eng, fil], category: shopping, website: https://www.lazada.com.ph, topics: [ecommerce] }
+
+  # Space, astronomy, weather and climate
+  - { handle: NASA, channel_id: UCLA_DiR1FfKNvjuUpBHmylQ, name: NASA, broadcaster: NASA, country: US, languages: [eng], category: science, website: https://www.nasa.gov, topics: [space-weather] }
+  - { handle: NASAJPL, channel_id: UCryGec9PdUCLjpJW2mgCuLw, name: NASA Jet Propulsion Laboratory, broadcaster: NASA, country: US, languages: [eng], category: science, website: https://www.jpl.nasa.gov, topics: [space-weather] }
+  - { handle: NASAGoddard, channel_id: UCAY-SMFNfynqz1bdoaV8BeQ, name: NASA Goddard, broadcaster: NASA, country: US, languages: [eng], category: science, website: https://www.nasa.gov/goddard/, topics: [space-weather] }
+  - { handle: NASAKennedy, channel_id: UCjJtr2fFcUp6yljzJOzpHUg, name: NASA's Kennedy Space Center, broadcaster: NASA, country: US, languages: [eng], category: science, website: https://www.nasa.gov/kennedy/, topics: [space-weather] }
+  - { handle: NASAWebbTelescope, channel_id: UCfi4_aCc2nEhtUMSGqaim_Q, name: James Webb Space Telescope, broadcaster: NASA, country: US, languages: [eng], category: science, website: https://science.nasa.gov/mission/webb/, topics: [space-weather] }
+  - { handle: HubbleESA, channel_id: UCllDaJE5yvO0PbjqvIn3iCw, name: ESA/Hubble & ESA/Webb, broadcaster: European Space Agency, country: DE, languages: [eng], category: science, website: https://esahubble.org, topics: [space-weather] }
+  - { handle: EuropeanSpaceAgency, channel_id: UCIBaDdAbGlFDeS33shmlD0A, name: European Space Agency, broadcaster: European Space Agency, country: FR, languages: [eng], category: science, website: https://www.esa.int, topics: [space-weather] }
+  - { handle: JAXA-HQ, channel_id: UCfMIdADo6FQayQCOkLYGhrQ, name: JAXA 宇宙航空研究開発機構, broadcaster: JAXA, country: JP, languages: [jpn], category: science, website: https://www.jaxa.jp, topics: [space-weather] }
+  - { handle: isroofficial5866, channel_id: UCw5hEVOTfz_AfzsNFWyNlNg, name: ISRO Official, broadcaster: Indian Space Research Organisation, country: IN, languages: [eng, hin], category: science, website: https://www.isro.gov.in, topics: [space-weather] }
+  - { handle: ESOobservatory, channel_id: UCIhYoC2VIAJqCkoIWNHBQ3Q, name: European Southern Observatory, broadcaster: ESO, country: DE, languages: [eng], category: science, website: https://www.eso.org, topics: [space-weather] }
+  - { handle: NOIRLabAstro, channel_id: UC6doHJLYMtAbJIEIQDB4Bdw, name: NSF NOIRLab, broadcaster: NSF NOIRLab, country: US, languages: [eng], category: science, website: https://noirlab.edu, topics: [space-weather] }
+  - { handle: RubinObservatory, channel_id: UCoKgqaxFrkwnffyfyhKhC2w, name: NSF–DOE Rubin Observatory, broadcaster: Vera C. Rubin Observatory, country: US, languages: [eng], category: science, website: https://rubinobservatory.org, topics: [space-weather] }
+  - { handle: KeckobservatoryOrg, channel_id: UCmuBOO1lSvugm5OZe9_2nIw, name: W. M. Keck Observatory, broadcaster: W. M. Keck Observatory, country: US, languages: [eng], category: science, website: https://keckobservatory.org, topics: [space-weather] }
+  - { handle: GianMasiVirtualTelescope, channel_id: UCbnPQoG4Oakfz7EW5D8E2ig, name: The Virtual Telescope Project, broadcaster: Virtual Telescope Project, country: IT, languages: [eng], category: science, website: https://www.virtualtelescope.eu, topics: [space-weather] }
+  - { handle: Sen, channel_id: UCkvW_7kp9LJrztmgA4q4bJQ, name: Sen, broadcaster: Sen, country: GB, languages: [eng], category: science, website: https://www.sen.com, topics: [space-weather] }
+  - { handle: SpaceX, channel_id: UCtI0Hodo5o5dUb67FeUjDeA, name: SpaceX, broadcaster: SpaceX, country: US, languages: [eng], category: science, website: https://www.spacex.com, topics: [space-weather] }
+  - { handle: blueorigin, channel_id: UCVxTHEKKLxNjGcvVaZindlg, name: Blue Origin, broadcaster: Blue Origin, country: US, languages: [eng], category: science, website: https://www.blueorigin.com, topics: [space-weather] }
+  - { handle: RocketLabCorp, channel_id: UCsWq7LZaizhIi-c-Yo_bcpw, name: Rocket Lab, broadcaster: Rocket Lab, country: US, languages: [eng], category: science, website: https://www.rocketlabcorp.com, topics: [space-weather] }
+  - { handle: SpaceflightNowVideo, channel_id: UCoLdERT4-TJ82PJOHSrsZLQ, name: Spaceflight Now, broadcaster: Spaceflight Now, country: US, languages: [eng], category: science, website: https://spaceflightnow.com, topics: [space-weather] }
+  - { handle: TheWeatherChannel, channel_id: UCGTUbwceCMibvpbd2NaIP7A, name: The Weather Channel, broadcaster: Weather Group, country: US, languages: [eng], category: weather, website: https://weather.com, topics: [space-weather] }
+  - { handle: Foxweather, channel_id: UC1FbPiXx59_ltnFVx7IxWow, name: FOX Weather, broadcaster: Fox Corporation, country: US, languages: [eng], category: weather, website: https://www.foxweather.com, topics: [space-weather] }
+  - { handle: accuweather, channel_id: UCuYqi3hOfz6-3Hdp6tEJjAg, name: AccuWeather, broadcaster: AccuWeather, country: US, languages: [eng], category: weather, website: https://www.accuweather.com, topics: [space-weather] }
+  - { handle: weathernation, channel_id: UCiOmTCan1HRYtZ_wWu15KJQ, name: WeatherNation, broadcaster: WeatherNation, country: US, languages: [eng], category: weather, website: https://www.weathernationtv.com, topics: [space-weather] }
+  - { handle: weathernetwork, channel_id: UClQK9j4uUAnrZamq1_FhtcQ, name: The Weather Network, broadcaster: Pelmorex, country: CA, languages: [eng], category: weather, website: https://www.theweathernetwork.com, topics: [space-weather] }
+  - { handle: weathernews, channel_id: UCNsidkYpIAQ4QaufptQBPHQ, name: ウェザーニュース, broadcaster: Weathernews, country: JP, languages: [jpn], category: weather, website: https://weathernews.jp, topics: [space-weather] }
+  - { handle: tenkijp, channel_id: UCnywNO-FpXDyQYKDf3EECJg, name: tenki.jp, broadcaster: Japan Weather Association, country: JP, languages: [jpn], category: weather, website: https://tenki.jp, topics: [space-weather] }
+  - { handle: hkweather, channel_id: UC7RQjGU3P6fPKoe74Vw2uXg, name: 香港天文台, broadcaster: Hong Kong Observatory, country: HK, languages: [yue], category: weather, website: https://www.hko.gov.hk, topics: [space-weather] }
+  - { handle: metoffice, channel_id: UC40Tw2tFuMzK305mi7nj8rg, name: Met Office, broadcaster: Met Office, country: GB, languages: [eng], category: weather, website: https://www.metoffice.gov.uk, topics: [space-weather] }
+  - { handle: worldmetorg, channel_id: UCMCDaG2oNwzEZLTk4ZJiWjg, name: World Meteorological Organization, broadcaster: WMO, country: CH, languages: [eng], category: weather, website: https://wmo.int, topics: [space-weather] }
+  - { handle: CopernicusECMWF, channel_id: UCdK5sfMQcJ64q8AGR_7-ZRw, name: Copernicus ECMWF, broadcaster: ECMWF, country: GB, languages: [eng], category: weather, website: https://climate.copernicus.eu, topics: [space-weather] }
+  - { handle: noaa, channel_id: UCe9IxQeBttZIYl5c43ycf9g, name: NOAA, broadcaster: National Oceanic and Atmospheric Administration, country: US, languages: [eng], category: weather, website: https://www.noaa.gov, topics: [space-weather] }

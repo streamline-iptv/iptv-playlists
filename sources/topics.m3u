@@ -1,0 +1,28 @@
+#EXTM3U
+# Business news channels from official free ad-supported platforms, reviewed 2026-12-06 for the
+# doubo.tv themed playlists (global markets, AI and technology). Every entry is the channel owner's
+# own FAST feed on Samsung TV Plus or Pluto TV, reached through jmp2.uk (which lands on the platform's
+# own CDN). Like every other source, they still have to pass POLICY.md at each daily build.
+#
+# Most channels for these playlists are already in the directory from iptv-org (Bloomberg TV+,
+# Yahoo Finance, Schwab Network, the home-shopping networks, weather channels, Space Live) or are
+# official YouTube channels (youtube/channels.yml, `topics`).
+#
+# Looked at and left out for now:
+# - Cheddar News on Samsung TV Plus US: lands on transmit.live, not a listed host.
+# - CNBC, Fox Business, Bloomberg TV (linear): pay-TV channels, only their official YouTube.
+# - NASA TV: closed in August 2024 (NASA+ is not a public stream); NASA's live events are on YouTube.
+
+# BFM Business and Tech & Co (BFM / 01net), Samsung TV Plus France
+#EXTINF:-1 tvg-id="BFMBusiness.fr@SD",BFM Business
+https://jmp2.uk/stvp-FRBD4100006OC
+#EXTINF:-1 tvg-id="TechCo.fr@SD",Tech & Co
+https://jmp2.uk/stvp-FRBD4100010ZZ
+
+# Times Brasil | CNBC (CNBC's Brazilian licensee), Pluto TV Brazil
+#EXTINF:-1 tvg-id="TimesBrasil.br@SD",Times Brasil | CNBC
+https://jmp2.uk/plu-679a973a97782f0008ff4bb6.m3u8
+
+# Channels iptv-org does not list yet; their data and evidence are in policy/extra-channels.csv.
+#EXTINF:-1 tvg-id="BusinessInsider.us@SD",Business Insider
+https://jmp2.uk/stvp-US2400013TO

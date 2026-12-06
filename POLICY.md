@@ -18,13 +18,13 @@ This directory is an index only: it stores, transcodes and relays no video and o
 
 [`youtube/channels.yml`](youtube/channels.yml) 列出电视台和版权方自己的 YouTube 频道（24 小时直播和官方上传的完整节目），每日构建写入 `youtube.json` 和 `youtube.m3u`（M3U 里是 youtube.com 链接，播放器须用官方嵌入播放器打开）：
 
-1. 只收电视台或版权方自己运营的频道（官网链接到它，或 YouTube 标示为官方频道），不收搬运、剪辑或粉丝频道。
+1. 只收电视台或版权方自己运营的频道（官网链接到它，或 YouTube 标示为官方频道），不收搬运、剪辑或粉丝频道。主题播放列表（财经、加密货币与大宗商品、AI 科技、电商直播、太空与天气）也可收录公司、交易所、航天机构和气象机构自己的官方频道，规则相同，只出现在对应主题里（`topics`）。
 2. 只记录频道和视频 ID，不下载、不缓存、不转发任何视频；构建时用 oEmbed 去掉关闭嵌入的视频。
 3. 播放器必须使用 YouTube 官方嵌入播放器，不得去除或遮挡广告、不得在播放器上方叠加内容、不得分离音轨或后台播放，观看数、广告、字幕和地区限制都留给频道方（[YouTube API Services 开发者政策](https://developers.google.com/youtube/terms/developer-policies)）。
 
 [`youtube/channels.yml`](youtube/channels.yml) lists broadcasters' and rights holders' own YouTube channels (24/7 live streams and full programmes they upload); the daily build writes them to `youtube.json` and `youtube.m3u` (youtube.com links that players must open in YouTube's embedded player):
 
-1. Only a channel the broadcaster or rights holder runs itself (its website links to it, or YouTube marks it official). No re-uploads, clip or fan channels.
+1. Only a channel the broadcaster or rights holder runs itself (its website links to it, or YouTube marks it official). No re-uploads, clip or fan channels. The themed playlists (markets, crypto and commodities, AI and technology, e-commerce and live shopping, space and weather) may also list a company's, exchange's, space agency's or weather service's own channel under the same rule; those appear only in their topic (`topics`).
 2. Only channel and video IDs are recorded. No video is downloaded, cached or relayed; videos with embedding turned off are dropped using oEmbed.
 3. Players must use YouTube's own embedded player: no removing or covering ads, no overlays on the player, no separating audio, no background playback. Views, ads, captions and regional rules stay with the channel ([YouTube API Services Developer Policies](https://developers.google.com/youtube/terms/developer-policies)).
 
