@@ -1,0 +1,213 @@
+"""Build dist/youtube.json from youtube/channels.yml.
+
+Each listed channel is an official channel of a broadcaster or rights holder (POLICY.md).
+For every channel the build records:
+
+- whether the handle still points at the listed channel id (a handle can be given away),
+- the live stream it is running now, if any, and whether that stream may be embedded,
+- its latest uploads that may be embedded (Shorts left out).
+
+Only public pages are read: the channel page, its /live page, the uploads RSS feed and
+oEmbed (which answers 401 when the owner turned embedding off). No API key, no video data is
+downloaded, and players must play everything in YouTube's own embedded player.
+
+If YouTube does not answer for a channel, its entry from the previous build is kept so one
+failed request does not empty it.
+
+Usage: python scripts/youtube.py --channels youtube/channels.yml --out dist/youtube.json
+       [--previous URL] [--uploads N]
+"""
+
+from __future__ import annotations
+
+import argparse
+import concurrent.futures
+import datetime as dt
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import yaml
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept-Language": "en",
+    # Skip the EU consent interstitial, which has no channel data in it.
+    "Cookie": "SOCS=CAI; CONSENT=YES+1",
+}
+PREVIOUS = "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/youtube.json"
+CATEGORIES = {"news", "drama", "documentary", "general"}
+REQUIRED = ("handle", "channel_id", "name", "broadcaster", "country", "languages", "category", "website")
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "media": "http://search.yahoo.com/mrss/"}
+
+
+class Unavailable(Exception):
+    """YouTube did not answer usefully for this channel."""
+
+
+def get(url: str, tries: int = 2, timeout: int = 20) -> bytes:
+    last: Exception | None = None
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429:
+                raise
+            last = e
+        except Exception as e:  # network errors
+            last = e
+        time.sleep(1 + attempt * 2)
+    raise last or Unavailable(url)
+
+
+# ---- channel list ---------------------------------------------------------------------------
+
+def load_channels(path: Path) -> list[dict]:
+    channels = yaml.safe_load(path.read_text(encoding="utf-8"))["channels"]
+    errors, seen = [], set()
+    for i, ch in enumerate(channels):
+        where = f"entry {i + 1} (@{ch.get('handle', '?')})"
+        for key in REQUIRED:
+            if not ch.get(key):
+                errors.append(f"{where}: missing {key}")
+        if not re.fullmatch(r"UC[\w-]{22}", str(ch.get("channel_id", ""))):
+            errors.append(f"{where}: channel_id must look like UC + 22 characters")
+        if ch.get("category") not in CATEGORIES:
+            errors.append(f"{where}: category must be one of {sorted(CATEGORIES)}")
+        if not re.fullmatch(r"[A-Z]{2}", str(ch.get("country", ""))):
+            errors.append(f"{where}: country must be an ISO 3166-1 alpha-2 code")
+        if not all(re.fullmatch(r"[a-z]{3}", str(lang)) for lang in ch.get("languages") or []):
+            errors.append(f"{where}: languages must be ISO 639-3 codes")
+        if not str(ch.get("website", "")).startswith("https://"):
+            errors.append(f"{where}: website must be an https URL")
+        if ch.get("channel_id") in seen:
+            errors.append(f"{where}: channel_id listed twice")
+        seen.add(ch.get("channel_id"))
+    if errors:
+        raise SystemExit("youtube/channels.yml is invalid:\n  " + "\n  ".join(errors))
+    return channels
+
+
+# ---- YouTube pages --------------------------------------------------------------------------
+
+def handle_channel_id(handle: str) -> str | None:
+    page = get(f"https://www.youtube.com/@{handle}").decode("utf-8", "replace")
+    m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', page)
+    return m.group(1) if m else None
+
+
+def embeddable(video: str) -> bool:
+    try:
+        get(f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={video}", timeout=15)
+        return True
+    except urllib.error.HTTPError:
+        return False
+
+
+def live_now(handle: str) -> dict | None:
+    """The live stream the channel is running now, from its /live page (the /channel/UC…/live
+    form no longer resolves to the stream)."""
+    page = get(f"https://www.youtube.com/@{handle}/live").decode("utf-8", "replace")
+    # YouTube serves two shapes of this page: one with the player response (canonical link,
+    # isLiveNow) and a lighter one with only the watch-next data (videoId, isLive on the view count).
+    live = '"isLiveNow":true' in page or '"isLive":true,"extraShortViewCount"' in page
+    m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"', page) \
+        or re.search(r'"videoId":"([\w-]{11})"', page)
+    if not m or not live:
+        return None
+    runs = re.search(r'"videoPrimaryInfoRenderer":\{"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"', page)
+    meta = re.search(r'<meta name="title" content="([^"]+)"', page)
+    title = json.loads(f'"{runs.group(1)}"') if runs else html.unescape(meta.group(1)) if meta else ""
+    video = m.group(1)
+    return {"video": video, "title": title.strip(), "embeddable": embeddable(video)}
+
+
+def uploads(channel_id: str, limit: int) -> list[dict]:
+    feed = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?playlist_id=UU{channel_id[2:]}", tries=3))
+    items = []
+    for entry in feed.findall("a:entry", NS):
+        video = entry.findtext("yt:videoId", namespaces=NS)
+        title = entry.findtext("a:title", namespaces=NS) or ""
+        link = entry.find("a:link", NS)
+        if not video or "/shorts/" in (link.get("href", "") if link is not None else "") or re.search(r"#shorts\b", title, re.I):
+            continue
+        items.append({"video": video, "title": title.strip()[:200], "published": (entry.findtext("a:published", namespaces=NS) or "")[:10]})
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        allowed = list(pool.map(lambda i: embeddable(i["video"]), items))
+    return [i for i, ok in zip(items, allowed) if ok][:limit]
+
+
+# ---- build ----------------------------------------------------------------------------------
+
+def entry(ch: dict, limit: int) -> dict:
+    found = handle_channel_id(ch["handle"])
+    if found and found != ch["channel_id"]:
+        # The handle now belongs to another channel: never point people at it.
+        raise SystemExit(f"@{ch['handle']} now resolves to {found}, not the listed {ch['channel_id']}; review youtube/channels.yml")
+    cid = ch["channel_id"]
+    out = {key: ch[key] for key in REQUIRED}
+    out["url"] = f"https://www.youtube.com/@{ch['handle']}"
+    out["uploads_playlist"] = f"UU{cid[2:]}"
+    out["live"] = live_now(ch["handle"])
+    out["videos"] = uploads(cid, limit)
+    return out
+
+
+def previous_entries(url: str) -> dict[str, dict]:
+    try:
+        data = json.loads(get(url, tries=2))
+        return {c["channel_id"]: c for c in data.get("channels", [])}
+    except Exception:
+        return {}
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--channels", default="youtube/channels.yml", type=Path)
+    parser.add_argument("--out", default="dist/youtube.json", type=Path)
+    parser.add_argument("--previous", default=PREVIOUS, help="last published youtube.json, used when a channel fails")
+    parser.add_argument("--uploads", type=int, default=12, help="latest embeddable uploads to keep per channel")
+    parser.add_argument("--check", action="store_true", help="only validate the channel list")
+    args = parser.parse_args()
+
+    channels = load_channels(args.channels)
+    if args.check:
+        print(f"{len(channels)} channels OK")
+        return
+
+    previous = previous_entries(args.previous)
+    built, kept = [], 0
+    for ch in channels:
+        try:
+            item = entry(ch, args.uploads)
+        except (Unavailable, urllib.error.URLError, ET.ParseError, TimeoutError) as e:
+            old = previous.get(ch["channel_id"])
+            print(f"  @{ch['handle']}: {type(e).__name__} {e}; {'kept previous entry' if old else 'left out'}", file=sys.stderr)
+            if old:
+                built.append({**old, **{key: ch[key] for key in REQUIRED}})
+                kept += 1
+            continue
+        live = item["live"]
+        print(f"  @{ch['handle']}: live={'yes' if live and live['embeddable'] else 'no'}, {len(item['videos'])} videos")
+        built.append(item)
+
+    out = {
+        "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "note": "Official broadcaster channels. Play only in YouTube's embedded player (POLICY.md).",
+        "channels": built,
+    }
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    live = sum(1 for c in built if c.get("live") and c["live"].get("embeddable"))
+    print(f"{len(built)} of {len(channels)} channels written ({live} live now, {kept} from the previous build) to {args.out}")
+
+
+if __name__ == "__main__":
+    main()
