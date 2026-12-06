@@ -18,6 +18,7 @@ Paste any of these links into [Doubo](https://doubo.tv) or any player that suppo
 | By language | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/languages/<code>.m3u` (ISO 639-3, e.g. `msa`, `ind`, `vie`) |
 | Machine-readable index | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/index.json` |
 | Official YouTube channels of broadcasters (JSON, play in YouTube's embed only) | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/youtube.json` |
+| The same channels as an M3U playlist (youtube.com links; players open them in YouTube's embed) | `https://cdn.jsdelivr.net/gh/streamline-iptv/iptv-playlists@dist/youtube.m3u` |
 | Programme guide (XMLTV) | `https://doubo.tv/epg/doubo.xml.gz` (already named in every playlist's `x-tvg-url` header; covers the channels with a public guide, about 800) |
 
 ### Popular countries
