@@ -7,7 +7,7 @@
 #
 # Looked at and left out for now:
 # - FAST drama channels with no iptv-org channel id yet (Samsung TV Plus "Genie K-Drama",
-#   "K-Drama+", "CJ ENM K-Stories", the Korean Samsung TV Plus KBS/MBC/SBS/tvN drama
+#   "K-Drama+", the Korean Samsung TV Plus KBS/MBC/SBS/tvN drama
 #   channels, Plex "Asian Drama", "ROMCOM K-Drama", "TVB Pearl Drama"). They can be listed
 #   once iptv-org/database has them.
 # - Taiwanese and Hong Kong drama channels: the free links in public lists are relays
@@ -21,3 +21,8 @@ https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
 # NEW K.MOVIES (New ID) on Samsung TV Plus US; jmp2.uk lands on samsungtv.plus.
 #EXTINF:-1 tvg-id="NEWKMOVIES.us@SD",NEW K.MOVIES (1080p)
 https://jmp2.uk/stvp-USAJ30000122O
+
+# CJ ENM K-Stories on Samsung TV Plus US: channel data in policy/extra-channels.csv (not in
+# iptv-org/database yet). Reviewed 2026-12-06.
+#EXTINF:-1 tvg-id="CJENMKStories.us",CJ ENM K-Stories
+https://jmp2.uk/stvp-US17000164B

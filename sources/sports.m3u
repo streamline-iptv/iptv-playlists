@@ -6,14 +6,14 @@
 # lands on the platform's own CDN). Like every other source, they still have to pass POLICY.md
 # at each daily build.
 #
+# The last group are channels iptv-org does not list yet; their channel data (and the evidence
+# that they are the rights holder's own FAST channel) is in policy/extra-channels.csv.
+#
 # Looked at and left out for now:
-# - RugbyPass TV (World Rugby's own free channel on Samsung TV Plus and Pluto TV): iptv-org's
-#   RugbyPassTV.uk id is marked closed (it was the old Setanta-era channel), so the build drops
-#   it. Samsung "Rugby Challenge" (Spain) has no iptv-org id either. No rugby channel can be
-#   listed until iptv-org/database has the current one.
-# - FAST channels with no iptv-org id: UFC, Tennis+, GolfPass, Golf Life, MODUS Super Series
-#   Darts, MotoGP Channel, MotoAmerica TV, MAVTV Motorsports, Combate Global, Fight TV,
-#   Wrestling Legends TV.
+# - Tennis+, Genie K-Drama, K-Drama+: their Samsung TV Plus feeds refuse requests from outside
+#   their region or are served from the channel's own ad server (its-newid.net), not a listed host.
+# - FAST channels whose owner is unclear: Golf Life, MAVTV Motorsports, Fight TV, Wrestling
+#   Legends TV, Samsung "Rugby Challenge" (Spain).
 # - Formula 1 Channel on Samsung TV Plus US: the stream is DRM-protected.
 # - Premium sports-rights channels (Sky Sports, beIN, ESPN, DAZN 1-6, SuperSport, Willow
 #   cable, Fox Cricket, Astro Cricket): never listed, see docs/curator.md.
@@ -51,3 +51,32 @@ https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8
 https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSnooker900.us@SD",Pluto TV Snooker 900 Italia
 https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8
+
+# Channels from policy/extra-channels.csv (not in iptv-org/database yet)
+# Rugby: World Rugby's RugbyPass TV
+#EXTINF:-1 tvg-id="RugbyPassTVFAST.uk",RugbyPass TV (US)
+https://jmp2.uk/stvp-US1000004YJ
+#EXTINF:-1 tvg-id="RugbyPassTVFAST.uk",RugbyPass TV (UK)
+https://jmp2.uk/stvp-GB330000144
+#EXTINF:-1 tvg-id="RugbyPassTVFAST.uk",RugbyPass TV (Pluto TV UK)
+https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
+# UFC's own channel
+#EXTINF:-1 tvg-id="UFC.us",UFC
+https://jmp2.uk/stvp-US2900017P2
+#EXTINF:-1 tvg-id="UFC.us",UFC (Pluto TV US)
+https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8
+#EXTINF:-1 tvg-id="UFC.us",UFC (Pluto TV UK)
+https://jmp2.uk/plu-66ed3e9d5e4a6e0008b346e0.m3u8
+# Combat, golf, darts, motorcycle racing
+#EXTINF:-1 tvg-id="CombateGlobal.us",Combate Global MMA
+https://jmp2.uk/stvp-US4600006R8
+#EXTINF:-1 tvg-id="GolfPass.us",GolfPass
+https://jmp2.uk/stvp-USBB400000145
+#EXTINF:-1 tvg-id="GolfPass.us",GolfPass (Pluto TV)
+https://jmp2.uk/plu-65493029ab052400089e9d2f.m3u8
+#EXTINF:-1 tvg-id="MODUSSuperSeriesDarts.uk",MODUS Super Series Darts
+https://jmp2.uk/plu-67063e78b2ffb10008195d08.m3u8
+#EXTINF:-1 tvg-id="MotoGPChannel.es",MotoGP Channel
+https://jmp2.uk/stvp-US3500007C4
+#EXTINF:-1 tvg-id="MotoAmericaTV.us",MotoAmerica TV
+https://jmp2.uk/stvp-US1000014I6

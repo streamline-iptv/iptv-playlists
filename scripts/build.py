@@ -2,7 +2,9 @@
 
 Domain model
 ------------
-Channel   a TV channel from iptv-org/database (id, country, categories, website).
+Channel   a TV channel from iptv-org/database (id, country, categories, website), or from
+          policy/extra-channels.csv: official FAST channels iptv-org does not list yet, each with
+          its evidence. An id iptv-org already has (even closed) is never taken from that file.
 Feed      a variant of a channel (SD/HD/regional) carrying its languages.
 Stream    a URL from one of the sources (iptv-org/iptv, other curated lists in
           sources.yml, or streams found by scripts/discover.py), pointing at one channel feed.
@@ -156,14 +158,43 @@ def split(value: str) -> tuple[str, ...]:
     return tuple(v for v in value.split(";") if v)
 
 
+EXTRA_CHANNELS = ROOT / "policy" / "extra-channels.csv"
+# The iptv-org channels.csv columns, also used for dist/channels.csv (the website reads it).
+CHANNEL_COLUMNS = ("id", "name", "alt_names", "network", "owners", "country", "categories", "is_nsfw",
+                   "launched", "closed", "replaced_by", "website")
+
+
+def load_extra_channels(data: Path, path: Path = EXTRA_CHANNELS) -> list[dict]:
+    """Rows of policy/extra-channels.csv that may be used: an evidence note, a country and categories,
+    and an id iptv-org/database does not have (iptv-org stays the source of truth for its ids)."""
+    if not path.exists():
+        return []
+    known = {r["id"] for r in read_csv(data / "channels.csv")}
+    rows = []
+    for r in read_csv(path):
+        if r["id"] in known:
+            print(f"extra channel {r['id']} skipped: iptv-org/database already has this id")
+        elif not (r.get("evidence") and r.get("country") and r.get("categories")):
+            print(f"extra channel {r['id']} skipped: evidence, country and categories are required")
+        else:
+            rows.append(r)
+    return rows
+
+
 def load_channels(data: Path) -> dict[str, Channel]:
-    return {
+    channels = {
         r["id"]: Channel(
             id=r["id"], name=r["name"], country=r["country"], categories=split(r["categories"]),
             website=r["website"], is_nsfw=r["is_nsfw"] == "TRUE", closed=bool(r["closed"]),
         )
         for r in read_csv(data / "channels.csv")
     }
+    for r in load_extra_channels(data):
+        channels[r["id"]] = Channel(
+            id=r["id"], name=r["name"], country=r["country"], categories=split(r["categories"]),
+            website=r["website"], is_nsfw=False, closed=False,
+        )
+    return channels
 
 
 def load_feeds(data: Path) -> dict[tuple[str, str], Feed]:
@@ -178,7 +209,27 @@ def load_logos(data: Path) -> dict[tuple[str, str], str]:
     logos: dict[tuple[str, str], str] = {}
     for r in read_csv(data / "logos.csv"):
         logos.setdefault((r["channel"], r["feed"]), r["url"])
+    for r in load_extra_channels(data):
+        if r.get("logo"):
+            logos.setdefault((r["id"], ""), r["logo"])
     return logos
+
+
+def write_channel_data(data: Path, out: Path, listed: set[str]) -> None:
+    """dist/channels.csv: the iptv-org columns for every listed channel, extra channels included, and
+    dist/extra-guides.json: where the extra channels' programme guides are, in iptv-org's guides.json
+    format (i.mjh.nz "<file>#<channel>"), so the website can show their schedules too."""
+    extras = load_extra_channels(data)
+    rows = [r for r in read_csv(data / "channels.csv") if r["id"] in listed]
+    rows += [{**{c: "" for c in CHANNEL_COLUMNS}, **{c: r[c] for c in CHANNEL_COLUMNS if c in r}, "is_nsfw": "FALSE"}
+             for r in extras if r["id"] in listed]
+    with (out / "channels.csv").open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=CHANNEL_COLUMNS, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(sorted(rows, key=lambda r: r["id"].lower()))
+    guides = [{"channel": r["id"], "site": "i.mjh.nz", "site_id": g}
+              for r in extras if r["id"] in listed for g in split(r.get("guide", ""))]
+    (out / "extra-guides.json").write_text(json.dumps(guides, indent=1), encoding="utf-8")
 
 
 def load_lines(path: Path) -> set[str]:
@@ -454,6 +505,7 @@ def build(data: Path, streams_dir: Path, out: Path, check: bool, registry: Path 
             by_language[lang].append(e)
 
     write_playlist(out / "index.m3u", entries)
+    write_channel_data(data, out, {e.channel.id for e in entries})
     for group, folder in ((by_country, "countries"), (by_category, "categories"), (by_language, "languages")):
         for key, items in group.items():
             write_playlist(out / folder / f"{key}.m3u", items)
