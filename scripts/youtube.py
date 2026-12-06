@@ -42,8 +42,14 @@ HEADERS = {
     "Cookie": "SOCS=CAI; CONSENT=YES+1",
 }
 PREVIOUS = "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/youtube.json"
-CATEGORIES = {"news", "drama", "documentary", "general"}
+# The broadcaster categories make up youtube.m3u and the site's /youtube/ page. The topic categories
+# are channels listed only for a themed playlist (`topics`), such as a company's own channel.
+BROADCAST = {"news", "drama", "documentary", "general"}
+CATEGORIES = BROADCAST | {"business", "technology", "science", "weather", "shopping"}
+# Themed playlists on doubo.tv (streamline-site _config.yml topic_pages with `youtube_topic`).
+TOPICS = {"finance", "crypto-commodities", "ai-tech", "ecommerce", "space-weather"}
 REQUIRED = ("handle", "channel_id", "name", "broadcaster", "country", "languages", "category", "website")
+OPTIONAL = ("topics",)
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "media": "http://search.yahoo.com/mrss/"}
 
 
@@ -87,6 +93,11 @@ def load_channels(path: Path) -> list[dict]:
             errors.append(f"{where}: languages must be ISO 639-3 codes")
         if not str(ch.get("website", "")).startswith("https://"):
             errors.append(f"{where}: website must be an https URL")
+        topics = ch.get("topics") or []
+        if not isinstance(topics, list) or not set(topics) <= TOPICS:
+            errors.append(f"{where}: topics must be a list from {sorted(TOPICS)}")
+        if ch.get("category") not in BROADCAST and not topics:
+            errors.append(f"{where}: a {ch.get('category')} channel is only listed for a topic; add topics")
         if ch.get("channel_id") in seen:
             errors.append(f"{where}: channel_id listed twice")
         seen.add(ch.get("channel_id"))
@@ -151,13 +162,18 @@ def uploads(channel_id: str, limit: int) -> list[dict]:
 
 # ---- build ----------------------------------------------------------------------------------
 
+def listed(ch: dict) -> dict:
+    """The fields copied from channels.yml into youtube.json."""
+    return {key: ch[key] for key in REQUIRED + OPTIONAL if key in ch}
+
+
 def entry(ch: dict, limit: int) -> dict:
     found, logo = channel_page(ch["handle"])
     if found and found != ch["channel_id"]:
         # The handle now belongs to another channel: never point people at it.
         raise SystemExit(f"@{ch['handle']} now resolves to {found}, not the listed {ch['channel_id']}; review youtube/channels.yml")
     cid = ch["channel_id"]
-    out = {key: ch[key] for key in REQUIRED}
+    out = listed(ch)
     out["url"] = f"https://www.youtube.com/@{ch['handle']}"
     if logo:
         out["logo"] = logo
@@ -182,6 +198,8 @@ def m3u(channels: list[dict]) -> str:
 
     lines = ["#EXTM3U", "# Official broadcaster YouTube channels. Play only in YouTube's embedded player (POLICY.md)."]
     for c in channels:
+        if c.get("category") not in BROADCAST:
+            continue  # listed for a themed playlist only (doubo.tv topic pages)
         live = c.get("live")
         if live and live.get("embeddable"):
             url = f"https://www.youtube.com/watch?v={live['video']}"
@@ -228,7 +246,7 @@ def main() -> None:
             old = previous.get(ch["channel_id"])
             print(f"  @{ch['handle']}: {type(e).__name__} {e}; {'kept previous entry' if old else 'left out'}", file=sys.stderr)
             if old:
-                built.append({**old, **{key: ch[key] for key in REQUIRED}})
+                built.append({**{k: v for k, v in old.items() if k not in OPTIONAL}, **listed(ch)})
                 kept += 1
             continue
         live = item["live"]

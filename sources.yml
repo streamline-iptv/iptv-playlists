@@ -49,6 +49,12 @@ sources:
     path: sources/sports.m3u
     # reviewed 2026-12-06 for the doubo.tv sport topic pages: iptv-org ids only, Samsung TV Plus / Pluto TV feeds
 
+  - id: topics
+    name: Business and technology channels on official FAST platforms
+    kind: curated
+    path: sources/topics.m3u
+    # reviewed 2026-12-06 for the doubo.tv themed playlists (markets, AI): owners' own Samsung TV Plus / Pluto TV feeds
+
   - id: discovered
     name: Streams found by scripts/discover.py
     kind: discovered
