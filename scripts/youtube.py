@@ -116,10 +116,12 @@ def live_now(handle: str) -> dict | None:
     form no longer resolves to the stream)."""
     page = get(f"https://www.youtube.com/@{handle}/live").decode("utf-8", "replace")
     # YouTube serves two shapes of this page: one with the player response (canonical link,
-    # isLiveNow) and a lighter one with only the watch-next data (videoId, isLive on the view count).
+    # isLiveNow) and a lighter one with only the watch-next data (current video endpoint, isLive on the
+    # view count). Its first "videoId" is often a recommended video, so only these markers are trusted.
     live = '"isLiveNow":true' in page or '"isLive":true,"extraShortViewCount"' in page
     m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"', page) \
-        or re.search(r'"videoId":"([\w-]{11})"', page)
+        or re.search(r'"currentVideoEndpoint":\{.{0,400}?"videoId":"([\w-]{11})"', page) \
+        or re.search(r'"updatedMetadataEndpoint":\{"videoId":"([\w-]{11})"', page)
     if not m or not live:
         return None
     runs = re.search(r'"videoPrimaryInfoRenderer":\{"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"', page)
