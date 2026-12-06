@@ -79,6 +79,11 @@ the channel's own domain, grouped by the stream's hostname. For each host, top d
 6. A broadcaster whose streams sit on a second domain it owns (not its website's) goes into
    `policy/official-domains.csv` with the evidence column filled; discovery will then add its
    streams by itself.
+7. An official FAST channel that iptv-org/database does not list at all (or lists only under a
+   closed id of an older channel) goes into `policy/extra-channels.csv`: a new id in iptv-org's
+   style, country, categories, logo, its i.mjh.nz guide key (`SamsungTVPlus/us#<id>`,
+   `PlutoTV/all#<id>`) and the evidence. Never reuse an id iptv-org has; when iptv-org adds the
+   channel, switch the streams to its id and delete the row.
 
 ### 3. Add official free sports channels
 
