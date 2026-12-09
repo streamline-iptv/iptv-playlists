@@ -7,8 +7,10 @@ For every channel the build records:
 - the live stream it is running now, if any, and whether that stream may be embedded,
 - its latest uploads that may be embedded (Shorts left out).
 
-Only public pages are read: the channel page, its /live page, the uploads RSS feed and
-oEmbed (which answers 401 when the owner turned embedding off). No API key, no video data is
+Only public pages are read: the channel page, its /live page, the uploads RSS feed and each
+video's embed page (the player's own verdict on whether it plays on another site; oEmbed when that
+page does not answer). A video the owner keeps to YouTube itself is left out, and a channel left
+with nothing playable is left out of youtube.m3u. No API key, no video data is
 downloaded, and players must play everything in YouTube's own embedded player.
 
 If YouTube does not answer for a channel, its entry from the previous build is kept so one
@@ -57,11 +59,12 @@ class Unavailable(Exception):
     """YouTube did not answer usefully for this channel."""
 
 
-def get(url: str, tries: int = 2, timeout: int = 20) -> bytes:
+def get(url: str, tries: int = 2, timeout: int = 20, referer: str | None = None) -> bytes:
     last: Exception | None = None
+    headers = {**HEADERS, "Referer": referer} if referer else HEADERS
     for attempt in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=timeout) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code < 500 and e.code != 429:
@@ -117,12 +120,58 @@ def channel_page(handle: str) -> tuple[str | None, str | None]:
     return (m.group(1) if m else None), avatar
 
 
-def embeddable(video: str) -> bool:
+# What a site sees when it embeds a video. oEmbed alone is not enough: it answers 200 for videos whose
+# content owner blocks display "on this website or application" (seen live on TTV NEWS, 2026-12-09), and
+# YouTube's embedded player then shows only "Watch on YouTube". The embed page, loaded with a third-party
+# Referer, carries the player's own verdict in previewPlayabilityStatus.
+EMBED_REFERER = "https://doubo.tv/"
+REGION = ("not made this video available in your country", "not available in your country")
+
+
+def playability(video: str) -> str:
+    """ok, region (blocked only where the build runs: viewers elsewhere can play it), offline (a live stream or
+    premiere that is not on now), blocked (never plays in an embed: owner or content claim blocks other sites,
+    private, removed, age-restricted), or unknown (the embed page did not answer)."""
+    try:
+        page = get(f"https://www.youtube.com/embed/{video}?hl=en", timeout=20, referer=EMBED_REFERER).decode("utf-8", "replace")
+    except Exception:
+        return "unknown"
+    i = page.find("previewPlayabilityStatus")
+    if i < 0:
+        return "unknown"
+    part = page[i:i + 3000].replace('\\"', '"')
+    m = re.search(r'"status":"([A-Z_]+)"', part)
+    if not m:
+        return "unknown"
+    status = m.group(1)
+    if status == "OK":
+        return "ok"
+    if status == "LIVE_STREAM_OFFLINE":
+        return "offline"
+    if status == "UNPLAYABLE" and any(r in part for r in REGION):
+        return "region"
+    if status in ("UNPLAYABLE", "LOGIN_REQUIRED", "ERROR", "AGE_CHECK_REQUIRED", "CONTENT_CHECK_REQUIRED"):
+        return "blocked"
+    return "unknown"
+
+
+def oembed_ok(video: str) -> bool:
+    """oEmbed answers 401 when the owner turned embedding off (and 404 when the video is gone)."""
     try:
         get(f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={video}", timeout=15)
         return True
     except urllib.error.HTTPError:
         return False
+
+
+def embeddable(video: str) -> bool:
+    """Whether YouTube's embedded player will play the video on a third-party site or app."""
+    state = playability(video)
+    if state == "unknown":
+        return oembed_ok(video)
+    if state == "offline":
+        return False
+    return state in ("ok", "region")
 
 
 def live_now(handle: str) -> dict | None:
@@ -214,6 +263,19 @@ def m3u(channels: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def recheck(entry: dict) -> dict:
+    """A previous build's entry, with what no longer plays in an embed taken out (older builds only asked
+    oEmbed, which passes videos the owner keeps to YouTube itself)."""
+    live = entry.get("live")
+    if live and live.get("embeddable"):
+        entry["live"] = {**live, "embeddable": embeddable(live["video"])}
+    videos = entry.get("videos") or []
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
+        allowed = list(pool.map(lambda i: embeddable(i["video"]), videos))
+    entry["videos"] = [v for v, ok in zip(videos, allowed) if ok]
+    return entry
+
+
 def previous_entries(url: str) -> dict[str, dict]:
     try:
         data = json.loads(get(url, tries=2))
@@ -246,11 +308,15 @@ def main() -> None:
             old = previous.get(ch["channel_id"])
             print(f"  @{ch['handle']}: {type(e).__name__} {e}; {'kept previous entry' if old else 'left out'}", file=sys.stderr)
             if old:
-                built.append({**{k: v for k, v in old.items() if k not in OPTIONAL}, **listed(ch)})
+                built.append(recheck({**{k: v for k, v in old.items() if k not in OPTIONAL}, **listed(ch)}))
                 kept += 1
             continue
         live = item["live"]
-        print(f"  @{ch['handle']}: live={'yes' if live and live['embeddable'] else 'no'}, {len(item['videos'])} videos")
+        state = "yes" if live and live["embeddable"] else "not embeddable" if live else "no"
+        print(f"  @{ch['handle']}: live={state}, {len(item['videos'])} videos")
+        if not (live and live["embeddable"]) and not item["videos"]:
+            # Nothing plays outside YouTube (TTV NEWS, 2026-12): players hide it; review channels.yml.
+            print(f"::warning::@{ch['handle']} has nothing that plays in an embed; left out of youtube.m3u")
         built.append(item)
 
     out = {
