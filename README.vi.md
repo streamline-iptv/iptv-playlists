@@ -43,6 +43,8 @@ Danh sách phát dựng sẵn theo sở thích, cập nhật hằng ngày. Mỗi
 | Dã ngoại, câu cá & golf | [doubo.tv/vi/outdoor/](https://doubo.tv/vi/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
 | TV Nhật Bản & Hàn Quốc trực tiếp | [doubo.tv/vi/japan-korea/](https://doubo.tv/vi/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
 | Kênh phim tài liệu | [doubo.tv/vi/documentaries/](https://doubo.tv/vi/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+| K-pop: chương trình âm nhạc & nhóm nhạc thần tượng | [doubo.tv/vi/kpop/](https://doubo.tv/vi/kpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=kpop) | `https://doubo.tv/m3u/topics/kpop.m3u` |
+| J-pop: chương trình âm nhạc & nhóm nhạc thần tượng | [doubo.tv/vi/jpop/](https://doubo.tv/vi/jpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=jpop) | `https://doubo.tv/m3u/topics/jpop.m3u` |
 
 ## Nguyên tắc chọn kênh
 

@@ -43,6 +43,8 @@
 | กลางแจ้ง ตกปลา และกอล์ฟ | [doubo.tv/th/outdoor/](https://doubo.tv/th/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
 | ทีวีญี่ปุ่นและเกาหลีสด | [doubo.tv/th/japan-korea/](https://doubo.tv/th/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
 | ช่องสารคดี | [doubo.tv/th/documentaries/](https://doubo.tv/th/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+| K-pop: รายการเพลงและวงไอดอล | [doubo.tv/th/kpop/](https://doubo.tv/th/kpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=kpop) | `https://doubo.tv/m3u/topics/kpop.m3u` |
+| J-pop: รายการเพลงและวงไอดอล | [doubo.tv/th/jpop/](https://doubo.tv/th/jpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=jpop) | `https://doubo.tv/m3u/topics/jpop.m3u` |
 
 ## หลักการคัดเลือก
 
