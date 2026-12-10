@@ -43,6 +43,8 @@
 | 户外·钓鱼·高尔夫 | [doubo.tv/outdoor/](https://doubo.tv/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
 | 日本·韩国电视直播 | [doubo.tv/japan-korea/](https://doubo.tv/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
 | 纪录片频道 | [doubo.tv/documentaries/](https://doubo.tv/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+| K-pop：音乐节目与男团女团 | [doubo.tv/kpop/](https://doubo.tv/kpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=kpop) | `https://doubo.tv/m3u/topics/kpop.m3u` |
+| J-pop：音乐节目与偶像团体 | [doubo.tv/jpop/](https://doubo.tv/jpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=jpop) | `https://doubo.tv/m3u/topics/jpop.m3u` |
 
 ## 收录规则
 

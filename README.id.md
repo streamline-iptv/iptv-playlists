@@ -43,6 +43,8 @@ Playlist siap pakai per minat, diperbarui setiap hari. Setiap halaman topik mena
 | Outdoor, memancing & golf | [doubo.tv/id/outdoor/](https://doubo.tv/id/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
 | TV Jepang & Korea live | [doubo.tv/id/japan-korea/](https://doubo.tv/id/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
 | Saluran dokumenter | [doubo.tv/id/documentaries/](https://doubo.tv/id/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+| K-pop: acara musik & grup idola | [doubo.tv/id/kpop/](https://doubo.tv/id/kpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=kpop) | `https://doubo.tv/m3u/topics/kpop.m3u` |
+| J-pop: acara musik & grup idola | [doubo.tv/id/jpop/](https://doubo.tv/id/jpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=jpop) | `https://doubo.tv/m3u/topics/jpop.m3u` |
 
 ## Apa yang dicantumkan
 

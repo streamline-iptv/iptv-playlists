@@ -12,7 +12,7 @@
 # country     ISO 3166-1 alpha-2 of the broadcaster
 # languages   ISO 639-3, the main spoken languages
 # category    news | drama | documentary | general (broadcasters), or business | technology |
-#             science | weather | shopping (listed only for a themed playlist, needs topics)
+#             science | weather | shopping | music (listed only for a themed playlist, needs topics)
 # topics      optional: the doubo.tv themed playlists the channel belongs to (see the end of the list)
 # website     the broadcaster's own site
 #
@@ -31,7 +31,7 @@ channels:
   - { handle: newsebc, channel_id: UCR3asjvr_WAaxwJYEDV_Bfw, name: 東森新聞 EBC News, broadcaster: Eastern Broadcasting, country: TW, languages: [zho], category: news, website: https://news.ebc.net.tw }
   # South Korea
   - { handle: KBSDrama, channel_id: UChpjIaEgwtDZtmWEkzFulSA, name: KBS Drama, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: drama, website: https://www.kbs.co.kr }
-  - { handle: KBSWorldTV, channel_id: UC5BMQOsAB8hKUyHu9KI6yig, name: KBS WORLD TV, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: general, website: https://kbsworld.kbs.co.kr }
+  - { handle: KBSWorldTV, channel_id: UC5BMQOsAB8hKUyHu9KI6yig, name: KBS WORLD TV, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: general, website: https://kbsworld.kbs.co.kr, topics: [kpop] }
   - { handle: newskbs, channel_id: UCcQTRi69dsVYHN3exePtZ1A, name: KBS News, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: news, website: https://news.kbs.co.kr }
   - { handle: MBCdrama, channel_id: UCBAEVMr0li9YYF8IwZHfusw, name: MBC DRAMA, broadcaster: Munhwa Broadcasting Corporation, country: KR, languages: [kor], category: drama, website: https://www.imbc.com }
   - { handle: sbsnews8, channel_id: UCkinYTS9IHqOEwR1Sze2JTw, name: SBS 뉴스, broadcaster: Seoul Broadcasting System, country: KR, languages: [kor], category: news, website: https://news.sbs.co.kr }
@@ -169,3 +169,38 @@ channels:
   - { handle: worldmetorg, channel_id: UCMCDaG2oNwzEZLTk4ZJiWjg, name: World Meteorological Organization, broadcaster: WMO, country: CH, languages: [eng], category: weather, website: https://wmo.int, topics: [space-weather] }
   - { handle: CopernicusECMWF, channel_id: UCdK5sfMQcJ64q8AGR_7-ZRw, name: Copernicus ECMWF, broadcaster: ECMWF, country: GB, languages: [eng], category: weather, website: https://climate.copernicus.eu, topics: [space-weather] }
   - { handle: noaa, channel_id: UCe9IxQeBttZIYl5c43ycf9g, name: NOAA, broadcaster: National Oceanic and Atmospheric Administration, country: US, languages: [eng], category: weather, website: https://www.noaa.gov, topics: [space-weather] }
+  # K-pop and J-pop (doubo.tv /kpop/ and /jpop/): broadcasters' music channels and the groups' or labels' own channels
+  - { handle: KBSKpop, channel_id: UCeLPm9yH_a_QH8n6445G-Ow, name: KBS Kpop, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: music, website: https://www.kbs.co.kr, topics: [kpop] }
+  - { handle: MBCkpop, channel_id: UCe52oeb7Xv_KaJsEzcKXJJg, name: MBCkpop, broadcaster: Munhwa Broadcasting Corporation, country: KR, languages: [kor], category: music, website: https://www.imbc.com, topics: [kpop] }
+  - { handle: sbskpop, channel_id: UCS_hnpJLQTvBkqALgapi_4g, name: SBSKPOP X INKIGAYO, broadcaster: Seoul Broadcasting System, country: KR, languages: [kor], category: music, website: https://www.sbs.co.kr, topics: [kpop] }
+  - { handle: Mnet, channel_id: UCbD8EppRX3ZwJSou-TVo90A, name: Mnet K-POP, broadcaster: CJ ENM, country: KR, languages: [kor], category: music, website: https://www.cjenm.com, topics: [kpop] }
+  - { handle: MnetM2, channel_id: UCTQVIXvcHrR9jYoJ6qaBAow, name: M2, broadcaster: CJ ENM, country: KR, languages: [kor], category: music, website: https://www.cjenm.com, topics: [kpop] }
+  - { handle: STUDIOCHOOM, channel_id: UCEIi7zFR_wE23jFncVtd6-A, name: STUDIO CHOOM, broadcaster: CJ ENM, country: KR, languages: [kor], category: music, website: https://www.cjenm.com, topics: [kpop] }
+  - { handle: arirangworld, channel_id: UC_6zPf4uuteHFFctnQtEaXQ, name: ARIRANG K-POP, broadcaster: Arirang International Broadcasting, country: KR, languages: [kor], category: music, website: https://www.arirang.com, topics: [kpop] }
+  - { handle: 1theK, channel_id: UCweOkPb1wVVH0Q0Tlj4a5Pw, name: 1theK, broadcaster: Kakao Entertainment, country: KR, languages: [kor], category: music, website: https://www.kakaoent.com, topics: [kpop] }
+  - { handle: BTS, channel_id: UCLkAepWjdylmXSltofFvsYQ, name: BANGTANTV, broadcaster: BIGHIT MUSIC, country: KR, languages: [kor], category: music, website: https://ibighit.com/bts/, topics: [kpop] }
+  - { handle: HYBELABELS, channel_id: UC3IZKseVpdzPSBaWxBxundA, name: HYBE LABELS, broadcaster: HYBE, country: KR, languages: [kor], category: music, website: https://hybecorp.com, topics: [kpop] }
+  - { handle: pledis17, channel_id: UCfkXDY7vwkcJ8ddFGz8KusA, name: SEVENTEEN, broadcaster: PLEDIS Entertainment, country: KR, languages: [kor], category: music, website: https://www.pledis.co.kr, topics: [kpop] }
+  - { handle: StrayKids, channel_id: UC9rMiEjNaCSsebs31MRDCRA, name: Stray Kids, broadcaster: JYP Entertainment, country: KR, languages: [kor], category: music, website: https://straykids.jype.com, topics: [kpop] }
+  - { handle: TXT_bighit, channel_id: UCtiObj3CsEAdNU6ZPWDsddQ, name: TOMORROW X TOGETHER OFFICIAL, broadcaster: BIGHIT MUSIC, country: KR, languages: [kor], category: music, website: https://ibighit.com/txt/, topics: [kpop] }
+  - { handle: ENHYPENOFFICIAL, channel_id: UCArLZtok93cO5R9RI4_Y5Jw, name: ENHYPEN, broadcaster: BELIFT LAB, country: KR, languages: [kor], category: music, website: https://www.belift.kr, topics: [kpop] }
+  - { handle: ATEEZofficial, channel_id: UC2e4Ukj5Pfr7cb3KpJAFBdQ, name: ATEEZ, broadcaster: KQ Entertainment, country: KR, languages: [kor], category: music, website: https://www.kqent.com, topics: [kpop] }
+  - { handle: NCT127, channel_id: UCk2E0dbAyEJWnrN2bbQOcbg, name: NCT 127, broadcaster: SM Entertainment, country: KR, languages: [kor], category: music, website: https://www.smentertainment.com, topics: [kpop] }
+  - { handle: BLACKPINK, channel_id: UCOmHUn--16B90oW2L6FRR3A, name: BLACKPINK, broadcaster: YG Entertainment, country: KR, languages: [kor], category: music, website: https://www.ygfamily.com, topics: [kpop] }
+  - { handle: TWICE, channel_id: UCzgxx_DM2Dcb9Y1spb9mUJA, name: TWICE, broadcaster: JYP Entertainment, country: KR, languages: [kor], category: music, website: https://twice.jype.com, topics: [kpop] }
+  - { handle: aespa, channel_id: UC9GtSLeksfK4yuJ_g1lgQbg, name: aespa, broadcaster: SM Entertainment, country: KR, languages: [kor], category: music, website: https://www.smentertainment.com, topics: [kpop] }
+  - { handle: IVEstarship, channel_id: UC-Fnix71vRP64WXeo0ikd0Q, name: IVE, broadcaster: Starship Entertainment, country: KR, languages: [kor], category: music, website: https://www.starship-ent.com, topics: [kpop] }
+  - { handle: LESSERAFIM_official, channel_id: UCs-QBT4qkj_YiQw1ZntDO3g, name: LE SSERAFIM, broadcaster: SOURCE MUSIC, country: KR, languages: [kor], category: music, website: https://www.sourcemusic.com, topics: [kpop] }
+  - { handle: BABYMONSTER, channel_id: UCqwUnggBBct-AY2lAdI88jQ, name: BABYMONSTER, broadcaster: YG Entertainment, country: KR, languages: [kor], category: music, website: https://www.ygfamily.com, topics: [kpop] }
+  - { handle: official_i_dle, channel_id: UCritGVo7pLJLUS8wEu32vow, name: "i-dle (아이들)", broadcaster: CUBE Entertainment, country: KR, languages: [kor], category: music, website: https://www.cubeent.co.kr, topics: [kpop] }
+  - { handle: nhk_music, channel_id: UC8T8_deSUS97DWZeKO_TL9Q, name: NHK MUSIC, broadcaster: NHK, country: JP, languages: [jpn], category: music, website: https://www.nhk.jp, topics: [jpop] }
+  - { handle: The_FirstTake, channel_id: UC9zY_E8mcAo_Oq772LEZq8Q, name: THE FIRST TAKE, broadcaster: Sony Music Entertainment (Japan), country: JP, languages: [jpn], category: music, website: https://www.sonymusic.co.jp, topics: [jpop] }
+  - { handle: nogizaka46SMEJ, channel_id: UCUzpZpX2wRYOk3J8QTFGxDg, name: 乃木坂46 OFFICIAL YouTube CHANNEL, broadcaster: Sony Music Records, country: JP, languages: [jpn], category: music, website: https://www.nogizaka46.com, topics: [jpop] }
+  - { handle: sakurazaka46SMEJ, channel_id: UCmr9bYmymcBmQ1p2tLBRvwg, name: 櫻坂46 OFFICIAL YouTube CHANNEL, broadcaster: Sony Music Records, country: JP, languages: [jpn], category: music, website: https://sakurazaka46.com, topics: [jpop] }
+  - { handle: 46officialyoutubechannel99, channel_id: UCR0V48DJyWbwEAdxLL5FjxA, name: 日向坂46 OFFICIAL YouTube CHANNEL, broadcaster: Sony Music Records, country: JP, languages: [jpn], category: music, website: https://www.hinatazaka46.com, topics: [jpop] }
+  - { handle: SnowMan.official.9, channel_id: UCuFPaemAaMR8R5cHzjy23dQ, name: Snow Man, broadcaster: STARTO ENTERTAINMENT, country: JP, languages: [jpn], category: music, website: https://starto.jp, topics: [jpop] }
+  - { handle: SixTONES_official, channel_id: UCwjAKjycHHT1QzHrQN5Stww, name: SixTONES, broadcaster: STARTO ENTERTAINMENT, country: JP, languages: [jpn], category: music, website: https://starto.jp, topics: [jpop] }
+  - { handle: akb48, channel_id: UCxjXU89x6owat9dA8Z-bzdw, name: AKB48, broadcaster: DH, country: JP, languages: [jpn], category: music, website: https://www.akb48.co.jp, topics: [jpop] }
+  - { handle: BEFIRSTOfficial, channel_id: UChNkqst-cjAoIbXb-ukn_tQ, name: "BE:FIRST Official", broadcaster: BMSG, country: JP, languages: [jpn], category: music, website: https://befirst.tokyo, topics: [jpop] }
+  - { handle: JO1_official, channel_id: UCsmXiDP8S40uBeJYxvyulmA, name: JO1, broadcaster: LAPONE Entertainment, country: JP, languages: [jpn], category: music, website: https://jo1.jp, topics: [jpop] }
+  - { handle: NiziUOfficial, channel_id: UCHp2q2i85qt_9nn2H7AvGOw, name: NiziU Official, broadcaster: JYP Entertainment / Sony Music, country: JP, languages: [jpn], category: music, website: https://niziu.com, topics: [jpop] }

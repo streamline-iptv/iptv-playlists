@@ -46,6 +46,8 @@ Ready-made playlists by interest, rebuilt daily. Each topic page shows what is o
 | Outdoor, fishing & golf | [doubo.tv/en/outdoor/](https://doubo.tv/en/outdoor/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=outdoor) | `https://doubo.tv/m3u/topics/outdoor.m3u` |
 | Japan & Korea TV live | [doubo.tv/en/japan-korea/](https://doubo.tv/en/japan-korea/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=japan-korea) | `https://doubo.tv/m3u/topics/japan-korea.m3u` |
 | Documentary channels | [doubo.tv/en/documentaries/](https://doubo.tv/en/documentaries/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=documentaries) | `https://doubo.tv/m3u/topics/documentaries.m3u` |
+| K-pop: music shows & idol groups | [doubo.tv/en/kpop/](https://doubo.tv/en/kpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=kpop) | `https://doubo.tv/m3u/topics/kpop.m3u` |
+| J-pop: music shows & idol groups | [doubo.tv/en/jpop/](https://doubo.tv/en/jpop/?utm_source=github&utm_medium=readme&utm_campaign=topics&utm_content=jpop) | `https://doubo.tv/m3u/topics/jpop.m3u` |
 
 ## What gets listed
 
