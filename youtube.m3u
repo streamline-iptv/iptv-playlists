@@ -1,0 +1,70 @@
+#EXTM3U
+# Official broadcaster YouTube channels. Play only in YouTube's embedded player (POLICY.md).
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/JY3kTIUsWsz3Tm8xO9A79pvzAl0PWkqioShESz6hoZWzZ9QthZJIyX3yj_U2dgJhJW0VKPTxWw=s176-c-k-c0x00ffffff-no-rj" group-title="News",公視新聞網
+https://www.youtube.com/watch?v=hg4nYb3jE9A
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/5nboxayX_3zxd3H__hLHnEsPJ72DE0PXsE5-CIudd1W1FVPEcaKWQieuJ4JourbcnF9B5MPsqog=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",公視戲劇 PTS Drama
+https://www.youtube.com/playlist?list=UUH_5vj94el18quHAg_QwlMw
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/IrPD-qWFtgEr0kplk7RvA5HWJz3BLzg8mBMh9bz2lNvRSE_YgCErB7dheHcQohExnC_VCdCKnA=s176-c-k-c0x00ffffff-no-rj" group-title="News",TVBS NEWS
+https://www.youtube.com/watch?v=m_dhMSvUCIc
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/eq9GJ0t1CmnqrVFqohCpAQYtW6pzTwtg4ATiPJbjOtKGlHrcQ8FmY7b5taNl0crRQXs3GnOl=s176-c-k-c0x00ffffff-no-rj" group-title="News",民視新聞網 Formosa TV News
+https://www.youtube.com/watch?v=ylYJSBUgaMA
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mbxqm70pFW2yf3wGxpR6k4wc2kxLpBear0tb-rECjdpA=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",民視戲劇館 Formosa TV Dramas
+https://www.youtube.com/watch?v=nN8BLLOI05Y
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/bNiPVeUS2UrnSYACw9l-MmxLPus732f22CycYL5El6Z5pgH865m0jEfqcxNNFsXEKPPt0wWc=s176-c-k-c0x00ffffff-no-rj" group-title="News",華視新聞 CH52
+https://www.youtube.com/watch?v=KMMHw8rllic
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/KcqMSY_tjSx4sHUtCQJfsxINiI7QVshxcERJgcy3VfNzMbcC8NE8ghC2DEkhrlsxF94LL_NA=s176-c-k-c0x00ffffff-no-rj" group-title="News",中視新聞
+https://www.youtube.com/watch?v=baDV1O5EBP0
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/HV25RWLf24-YGW2YvR6J6o1hJQ3DWfrE-OYcnNtTE5tjuMaq6Oy9GXgdmCPFXUeNHolY_19kBA=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",三立戲劇
+https://www.youtube.com/watch?v=DKMaphEBoYo
+#EXTINF:-1 tvg-country="TW" tvg-logo="https://yt3.googleusercontent.com/3SP20B5NfOMGNTvAd4PkffLIHt7vA5_SrtefsCbmKBm4k4uD5JhSE2LzDsPyxWT6RP3BiW4vAA=s176-c-k-c0x00ffffff-no-rj" group-title="News",東森新聞 EBC News
+https://www.youtube.com/watch?v=V1p33hqPrUk
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m19daA-KZgxvYoXuRtSHO6vCjzoOBoqLdNxSfmHjZgdNY=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",KBS Drama
+https://www.youtube.com/watch?v=Cvuip6DvACs
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kWAyYX8IuruW0YuQuEK6Jn-cfqZZ8oFZCcpy7HnzB3C_FA=s176-c-k-c0x00ffffff-no-rj" group-title="General",KBS WORLD TV
+https://www.youtube.com/watch?v=-rleEnGt__s
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/LIRDgU59ID6x9CqOQQR5TO9WsaenXRWOwD5kj4pwY4mz24hRW6qxIiKZl1JSso-u6auqakRj0g=s176-c-k-c0x00ffffff-no-rj" group-title="News",KBS News
+https://www.youtube.com/watch?v=7wTAQCmg2TI
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/YToOaX2h1ouHnhGr99Z837_JtOajCohTl78bPl5aJKNMpoBOJDcCtBxtn3MZAbYS3nRJ2LCo_A=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",MBC DRAMA
+https://www.youtube.com/playlist?list=UUBAEVMr0li9YYF8IwZHfusw
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/SqFZwlQcqLs4JMZd3lthkg79kCHi68eerNpkkahvEYSPWhm2afUNqFkbMC6J6JJcy9JJ_DzQ8w=s176-c-k-c0x00ffffff-no-rj" group-title="News",SBS 뉴스
+https://www.youtube.com/watch?v=z9v5Yqf6TWs
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/Sd77hfGXNh1K4VgLCnYVrzWVkUKh04N5VDClPweoP-sbaZXzH3llUz2W1N_-Z4RX5_XauYpvSQ=s176-c-k-c0x00ffffff-no-rj" group-title="News",YTN
+https://www.youtube.com/watch?v=rlPhwjnNVh0
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m9YDtPWqgZW91_-QTdsVWLbnR0ZQ1BaHX38ZcSRVGnfd0=s176-c-k-c0x00ffffff-no-rj" group-title="General",NHK WORLD-JAPAN
+https://www.youtube.com/watch?v=IimtbuqYIE8
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://yt3.googleusercontent.com/YNCCp1NNe4z2aL7Iv82YHL8qKYmU6uOSn8NKep4qKRBK_E2XJCF5evjRiArUbs-gmLX2dnwtIQ=s176-c-k-c0x00ffffff-no-rj" group-title="News",ANNnewsCH
+https://www.youtube.com/watch?v=iaWynZQJPrY
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://yt3.googleusercontent.com/E-A54dDrjqIAfIqwdEGPolaKeVj-jW4kEQR-M6BMR-hiBtw1DhwM_kXGT-4uezIq0-ioeoElZg=s176-c-k-c0x00ffffff-no-rj" group-title="News",TBS NEWS DIG
+https://www.youtube.com/watch?v=eJbaN6xgmmQ
+#EXTINF:-1 tvg-country="JP" tvg-logo="https://yt3.googleusercontent.com/ODHqqg-MLNwwhDANj85qin9Gy76_Z8bSDApTPVAneSXs3r3A_YnPYCF1OeMLnA9sa5uYAipiMQ=s176-c-k-c0x00ffffff-no-rj" group-title="News",日テレNEWS
+https://www.youtube.com/playlist?list=UUlh812WF78mA2zTl9ilADKw
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://yt3.googleusercontent.com/M6iV4eesWybx93qEC-3__-NNP1e4kHBzdSzuvM8LPUJL3mE3qztNRbNCwlS917yetduSW5qgbyQ=s176-c-k-c0x00ffffff-no-rj" group-title="General",RTHK 香港電台
+https://www.youtube.com/playlist?list=UU6of7UYhctnYmqABjUqzuxw
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://yt3.googleusercontent.com/bYq3mgpcaOwwhfB7lQWCnLMdUxujirRBNLy5fc2rRNagfBr2gKmHBL2Pi8QNuktzFByqUKOqePk=s176-c-k-c0x00ffffff-no-rj" group-title="News",TVB NEWS 無綫新聞
+https://www.youtube.com/playlist?list=UU_ifDTtFAcsj-wJ5JfM27CQ
+#EXTINF:-1 tvg-country="HK" tvg-logo="https://yt3.googleusercontent.com/DhHqqmyEgiTsNtqEy7Of7w90GK05siC3bmsx3TDXv0jLGRyydAiSyGaFso1iSeqbvfU4UyyG=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",TVB 國語劇場
+https://www.youtube.com/playlist?list=UUJL8FI5LLq1G_qE5Ny-Zsqw
+#EXTINF:-1 tvg-country="CN" tvg-logo="https://yt3.googleusercontent.com/ZswtbrleL4K7ameGvmiWb-FTsBCPpWf9Awwt6rUTQtbKe-sf1MbdvxtCGAqcdp7rksGs0oi1=s176-c-k-c0x00ffffff-no-rj" group-title="News",CGTN
+https://www.youtube.com/watch?v=0i7n3r01L2U
+#EXTINF:-1 tvg-country="CN" tvg-logo="https://yt3.googleusercontent.com/iI9wCyPjt51JS1jObvCKs7n9GCxjDVT7w7wVgTs6ehgDwswVysdYxIEbusqigsJADtlJ-72X75c=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",WeTV English
+https://www.youtube.com/playlist?list=UUiu3bj4rR8KOYcUA4KNkOAA
+#EXTINF:-1 tvg-country="SG" tvg-logo="https://yt3.googleusercontent.com/doSuEkTIDs-gIx_9HpvQPo3SQWYuxIWLRk8WLrCndT-o1t8Ui9_lU1IddCYHxoHoMaFLSlUOOg=s176-c-k-c0x00ffffff-no-rj" group-title="Documentary",CNA Insider
+https://www.youtube.com/watch?v=9Y4kOQk_K3Y
+#EXTINF:-1 tvg-country="TH" tvg-logo="https://yt3.googleusercontent.com/XD0AYjOK_uV72CFJtqIKht7nOlIEn7zKckfBfOHtbiW9F8lSXv-3oHwdIAR_9dAONH5498tSiA=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",GMMTV OFFICIAL
+https://www.youtube.com/playlist?list=UU8BzJM6_VbZTdiNLD4R1jxQ
+#EXTINF:-1 tvg-country="TH" tvg-logo="https://yt3.googleusercontent.com/IZDkh6GBsQXnk5TzgrY5LFEw9-G7769ChBOoU-7yK7w0SQfTThkzNUvkq6y8jLesYu7uYBC21w=s176-c-k-c0x00ffffff-no-rj" group-title="Drama",Ch3Thailand
+https://www.youtube.com/playlist?list=UU48h7Dst_hX82HxOf3xJw_w
+#EXTINF:-1 tvg-country="DE" tvg-logo="https://yt3.googleusercontent.com/NSOdTQTWlqMy8O_j32dx-ftfTCHMOt04Hm7KZ4pfAK6-eQzQSZMWvvss90kG8KQfJ7iNP3phyA=s176-c-k-c0x00ffffff-no-rj" group-title="News",DW News
+https://www.youtube.com/watch?v=LuKwFajn37U
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n_QTJ5-GLGnftQFkb7Kp36W2eBH3H-7ZqTQxzFkkqGrIE=s176-c-k-c0x00ffffff-no-rj" group-title="News",FRANCE 24 English
+https://www.youtube.com/watch?v=HvZt-nh9sGg
+#EXTINF:-1 tvg-country="QA" tvg-logo="https://yt3.googleusercontent.com/XsTga3Nsfc1E6ZgC6HfHfzTG_3zhuZleOnsKxSK2aILMjwkkIm-0vdALFaU-yt0Lw07iLtbSifk=s176-c-k-c0x00ffffff-no-rj" group-title="News",Al Jazeera English
+https://www.youtube.com/watch?v=gCNeDWCI0vo
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://yt3.googleusercontent.com/dGnkztdrLtXRlzkdqReeL-NES2761xxmNVcJhGKqFpR0vQBoP9XaxnXF95FDpwrjyFr2iJvV8Es=s176-c-k-c0x00ffffff-no-rj" group-title="News",Sky News
+https://www.youtube.com/watch?v=53SxFKpbKDE
+#EXTINF:-1 tvg-country="AU" tvg-logo="https://yt3.googleusercontent.com/sc9xa2bYk6pIuKX3qgMHSrxEkuPmg57JMl_lRaJqCZxuSIeQt1B6BV23c-16Q3b7Aep0on1b=s176-c-k-c0x00ffffff-no-rj" group-title="News",ABC News (Australia)
+https://www.youtube.com/watch?v=vOTiJkg1voo
+#EXTINF:-1 tvg-country="FR" tvg-logo="https://yt3.googleusercontent.com/8MyE7rxMBfLZOpYkJVJFm1C8I9jxbceBbOJS9OhrepZMVGxGV-OEJU-UdLOew_qR_l-knETWeu4=s176-c-k-c0x00ffffff-no-rj" group-title="News",euronews
+https://www.youtube.com/watch?v=pykpO5kQJ98
+#EXTINF:-1 tvg-country="GB" tvg-logo="https://yt3.googleusercontent.com/bCcVVrrV0EhGFJKsSvmeZHA9Y-YzSL9Keqrrr0HWYUPQy3-mVUVNHMbjwt7IoVkpsHt4E6BZ3pM=s176-c-k-c0x00ffffff-no-rj" group-title="News",Reuters
+https://www.youtube.com/watch?v=zxRebDtpjzc

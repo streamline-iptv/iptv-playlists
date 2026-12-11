@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
+#EXTINF:-1 tvg-id="AhlouSunnahTV.sn@SD" tvg-logo="https://sunnahmediagroupe.com/logo.webp" tvg-country="SN" tvg-language="fra;wol;arb" group-title="Religious",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
+#EXTINF:-1 tvg-id="QTVGambia.gm@SD" tvg-logo="https://i.imgur.com/ZsTuADb.png" tvg-country="GM" tvg-language="eng;fuc;mnk;wol" group-title="General",QTV Gambia (720p) [Not 24/7]
+https://player.qtv.gm/hls/live.stream.m3u8
