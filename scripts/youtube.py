@@ -49,7 +49,7 @@ PREVIOUS = "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dis
 BROADCAST = {"news", "drama", "documentary", "general"}
 CATEGORIES = BROADCAST | {"business", "technology", "science", "weather", "shopping", "music"}
 # Themed playlists on doubo.tv (streamline-site _config.yml topic_pages with `youtube_topic`).
-TOPICS = {"finance", "crypto-commodities", "ai-tech", "ecommerce", "space-weather", "kpop", "jpop"}
+TOPICS = {"finance", "crypto-commodities", "ai-tech", "ecommerce", "space-weather", "el-nino", "kpop", "jpop"}
 REQUIRED = ("handle", "channel_id", "name", "broadcaster", "country", "languages", "category", "website")
 OPTIONAL = ("topics",)
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015", "media": "http://search.yahoo.com/mrss/"}

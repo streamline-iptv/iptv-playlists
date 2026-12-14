@@ -65,7 +65,7 @@ channels:
   # the company, broadcaster or institution runs itself, checked on 2026-12-06 against a link from its
   # own website or YouTube's verified badge. business / technology / science / weather / shopping
   # channels appear only in their topic playlists, not in youtube.m3u or the /youtube/ page.
-  # topics: finance | crypto-commodities | ai-tech | ecommerce | space-weather
+  # topics: finance | crypto-commodities | ai-tech | ecommerce | space-weather | el-nino | kpop | jpop
 
   # Global markets and business news
   - { handle: markets, channel_id: UCIALMKvObZNtJ6AmdCLP7Lg, name: Bloomberg Television, broadcaster: Bloomberg, country: US, languages: [eng], category: business, website: https://www.bloomberg.com, topics: [finance, crypto-commodities] }
@@ -157,18 +157,24 @@ channels:
   - { handle: blueorigin, channel_id: UCVxTHEKKLxNjGcvVaZindlg, name: Blue Origin, broadcaster: Blue Origin, country: US, languages: [eng], category: science, website: https://www.blueorigin.com, topics: [space-weather] }
   - { handle: RocketLabCorp, channel_id: UCsWq7LZaizhIi-c-Yo_bcpw, name: Rocket Lab, broadcaster: Rocket Lab, country: US, languages: [eng], category: science, website: https://www.rocketlabcorp.com, topics: [space-weather] }
   - { handle: SpaceflightNowVideo, channel_id: UCoLdERT4-TJ82PJOHSrsZLQ, name: Spaceflight Now, broadcaster: Spaceflight Now, country: US, languages: [eng], category: science, website: https://spaceflightnow.com, topics: [space-weather] }
-  - { handle: TheWeatherChannel, channel_id: UCGTUbwceCMibvpbd2NaIP7A, name: The Weather Channel, broadcaster: Weather Group, country: US, languages: [eng], category: weather, website: https://weather.com, topics: [space-weather] }
-  - { handle: Foxweather, channel_id: UC1FbPiXx59_ltnFVx7IxWow, name: FOX Weather, broadcaster: Fox Corporation, country: US, languages: [eng], category: weather, website: https://www.foxweather.com, topics: [space-weather] }
-  - { handle: accuweather, channel_id: UCuYqi3hOfz6-3Hdp6tEJjAg, name: AccuWeather, broadcaster: AccuWeather, country: US, languages: [eng], category: weather, website: https://www.accuweather.com, topics: [space-weather] }
-  - { handle: weathernation, channel_id: UCiOmTCan1HRYtZ_wWu15KJQ, name: WeatherNation, broadcaster: WeatherNation, country: US, languages: [eng], category: weather, website: https://www.weathernationtv.com, topics: [space-weather] }
-  - { handle: weathernetwork, channel_id: UClQK9j4uUAnrZamq1_FhtcQ, name: The Weather Network, broadcaster: Pelmorex, country: CA, languages: [eng], category: weather, website: https://www.theweathernetwork.com, topics: [space-weather] }
-  - { handle: weathernews, channel_id: UCNsidkYpIAQ4QaufptQBPHQ, name: ウェザーニュース, broadcaster: Weathernews, country: JP, languages: [jpn], category: weather, website: https://weathernews.jp, topics: [space-weather] }
-  - { handle: tenkijp, channel_id: UCnywNO-FpXDyQYKDf3EECJg, name: tenki.jp, broadcaster: Japan Weather Association, country: JP, languages: [jpn], category: weather, website: https://tenki.jp, topics: [space-weather] }
-  - { handle: hkweather, channel_id: UC7RQjGU3P6fPKoe74Vw2uXg, name: 香港天文台, broadcaster: Hong Kong Observatory, country: HK, languages: [yue], category: weather, website: https://www.hko.gov.hk, topics: [space-weather] }
-  - { handle: metoffice, channel_id: UC40Tw2tFuMzK305mi7nj8rg, name: Met Office, broadcaster: Met Office, country: GB, languages: [eng], category: weather, website: https://www.metoffice.gov.uk, topics: [space-weather] }
-  - { handle: worldmetorg, channel_id: UCMCDaG2oNwzEZLTk4ZJiWjg, name: World Meteorological Organization, broadcaster: WMO, country: CH, languages: [eng], category: weather, website: https://wmo.int, topics: [space-weather] }
-  - { handle: CopernicusECMWF, channel_id: UCdK5sfMQcJ64q8AGR_7-ZRw, name: Copernicus ECMWF, broadcaster: ECMWF, country: GB, languages: [eng], category: weather, website: https://climate.copernicus.eu, topics: [space-weather] }
-  - { handle: noaa, channel_id: UCe9IxQeBttZIYl5c43ycf9g, name: NOAA, broadcaster: National Oceanic and Atmospheric Administration, country: US, languages: [eng], category: weather, website: https://www.noaa.gov, topics: [space-weather] }
+  - { handle: TheWeatherChannel, channel_id: UCGTUbwceCMibvpbd2NaIP7A, name: The Weather Channel, broadcaster: Weather Group, country: US, languages: [eng], category: weather, website: https://weather.com, topics: [space-weather, el-nino] }
+  - { handle: Foxweather, channel_id: UC1FbPiXx59_ltnFVx7IxWow, name: FOX Weather, broadcaster: Fox Corporation, country: US, languages: [eng], category: weather, website: https://www.foxweather.com, topics: [space-weather, el-nino] }
+  - { handle: accuweather, channel_id: UCuYqi3hOfz6-3Hdp6tEJjAg, name: AccuWeather, broadcaster: AccuWeather, country: US, languages: [eng], category: weather, website: https://www.accuweather.com, topics: [space-weather, el-nino] }
+  - { handle: weathernation, channel_id: UCiOmTCan1HRYtZ_wWu15KJQ, name: WeatherNation, broadcaster: WeatherNation, country: US, languages: [eng], category: weather, website: https://www.weathernationtv.com, topics: [space-weather, el-nino] }
+  - { handle: weathernetwork, channel_id: UClQK9j4uUAnrZamq1_FhtcQ, name: The Weather Network, broadcaster: Pelmorex, country: CA, languages: [eng], category: weather, website: https://www.theweathernetwork.com, topics: [space-weather, el-nino] }
+  - { handle: weathernews, channel_id: UCNsidkYpIAQ4QaufptQBPHQ, name: ウェザーニュース, broadcaster: Weathernews, country: JP, languages: [jpn], category: weather, website: https://weathernews.jp, topics: [space-weather, el-nino] }
+  - { handle: tenkijp, channel_id: UCnywNO-FpXDyQYKDf3EECJg, name: tenki.jp, broadcaster: Japan Weather Association, country: JP, languages: [jpn], category: weather, website: https://tenki.jp, topics: [space-weather, el-nino] }
+  - { handle: hkweather, channel_id: UC7RQjGU3P6fPKoe74Vw2uXg, name: 香港天文台, broadcaster: Hong Kong Observatory, country: HK, languages: [yue], category: weather, website: https://www.hko.gov.hk, topics: [space-weather, el-nino] }
+  - { handle: metoffice, channel_id: UC40Tw2tFuMzK305mi7nj8rg, name: Met Office, broadcaster: Met Office, country: GB, languages: [eng], category: weather, website: https://www.metoffice.gov.uk, topics: [space-weather, el-nino] }
+  - { handle: worldmetorg, channel_id: UCMCDaG2oNwzEZLTk4ZJiWjg, name: World Meteorological Organization, broadcaster: WMO, country: CH, languages: [eng], category: weather, website: https://wmo.int, topics: [space-weather, el-nino] }
+  - { handle: CopernicusECMWF, channel_id: UCdK5sfMQcJ64q8AGR_7-ZRw, name: Copernicus ECMWF, broadcaster: ECMWF, country: GB, languages: [eng], category: weather, website: https://climate.copernicus.eu, topics: [space-weather, el-nino] }
+  - { handle: noaa, channel_id: UCe9IxQeBttZIYl5c43ycf9g, name: NOAA, broadcaster: National Oceanic and Atmospheric Administration, country: US, languages: [eng], category: weather, website: https://www.noaa.gov, topics: [space-weather, el-nino] }
+  # Climate and El Niño (doubo.tv /el-nino/): national weather services that post ENSO outlooks; checked 2026-12-14 (own site linked from the channel, or verified badge)
+  - { handle: NOAAClimate, channel_id: UCAoqY69CgTdx-xT55DwtiXg, name: NOAA Climate.gov, broadcaster: National Oceanic and Atmospheric Administration, country: US, languages: [eng], category: weather, website: https://www.climate.gov, topics: [space-weather, el-nino] }
+  - { handle: BureauofMeteorology, channel_id: UCNOlLwBZQLUPYUs31hVFeSA, name: Bureau of Meteorology, broadcaster: Bureau of Meteorology, country: AU, languages: [eng], category: weather, website: https://www.bom.gov.au, topics: [space-weather, el-nino] }
+  - { handle: dost_pagasa, channel_id: UCpyLikj1x70S8UPxVqsPr6g, name: DOST-PAGASA Weather Report, broadcaster: PAGASA, country: PH, languages: [fil, eng], category: weather, website: https://www.pagasa.dost.gov.ph, topics: [space-weather, el-nino] }
+  - { handle: senamhiperu, channel_id: UCSy_etV_nlGLFlq7KTx1e9Q, name: SENAMHI Perú, broadcaster: Servicio Nacional de Meteorología e Hidrología del Perú, country: PE, languages: [spa], category: weather, website: https://www.senamhi.gob.pe, topics: [space-weather, el-nino] }
+  - { handle: smn_argentina, channel_id: UCHmbfl4-AUAFyrzaz6gsaLQ, name: Servicio Meteorológico Nacional Argentina, broadcaster: Servicio Meteorológico Nacional, country: AR, languages: [spa], category: weather, website: https://www.smn.gob.ar, topics: [space-weather, el-nino] }
   # K-pop and J-pop (doubo.tv /kpop/ and /jpop/): broadcasters' music channels and the groups' or labels' own channels
   - { handle: KBSKpop, channel_id: UCeLPm9yH_a_QH8n6445G-Ow, name: KBS Kpop, broadcaster: Korean Broadcasting System, country: KR, languages: [kor], category: music, website: https://www.kbs.co.kr, topics: [kpop] }
   - { handle: MBCkpop, channel_id: UCe52oeb7Xv_KaJsEzcKXJJg, name: MBCkpop, broadcaster: Munhwa Broadcasting Corporation, country: KR, languages: [kor], category: music, website: https://www.imbc.com, topics: [kpop] }
