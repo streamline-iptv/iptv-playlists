@@ -23,3 +23,17 @@ dsgtq5sngxkde.cloudfront.net
 # YuppTV (paid Indian OTT aggregator): its FTA-live account relays 27 unrelated Indian news,
 # music and religious broadcasters; top host in discovery on 2026-12-07
 yuppftalive.akamaized.net
+
+# YuppTV (paid Indian OTT aggregator), a second account relaying unrelated Telugu news and
+# religious broadcasters (BIG TV, HMTV, INews, Hosanna TV); discovery 2026-12-14
+yuppnimresmum.akamaized.net
+
+# CloudFront account relaying 17 unrelated Indian and UK networks (9X, ABP, CNBC TV18, Kolkata TV,
+# Brit Asia TV); top discovery host on 2026-12-07 and 2026-12-14
+d35j504z0x2vu2.cloudfront.net
+
+# Relay of US pay-TV channels (CNN, CNBC, Start TV); discovery 2026-12-07 and 2026-12-14
+16live00.akamaized.net
+
+# Relay of UK pay and licence-fee channels (BBC Two, Nickelodeon, Nick Jr., NickToons UK)
+d20opqftbkv2z0.cloudfront.net

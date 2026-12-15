@@ -116,3 +116,10 @@ https://jmp2.uk/stvp-IN3300004EI
 # Added 2026-12-08 (probed ok): Motorvision's own FAST channel on Samsung TV Plus Germany.
 #EXTINF:-1 tvg-id="Motorvision.de",Motorvision
 https://jmp2.uk/stvp-DEBD2600005U6
+# Added 2026-12-15 (probed ok): RMC's own FAST channels (After Foot, Mecanic) on Samsung TV Plus France and Italian Fishing TV's own channel on Samsung TV Plus Italy.
+#EXTINF:-1 tvg-id="RMCAfterFootTV.fr",RMC After Foot TV
+https://jmp2.uk/stvp-FR1100002RF
+#EXTINF:-1 tvg-id="RMCMecanic.fr",RMC Mecanic
+https://jmp2.uk/stvp-FR300003ZB
+#EXTINF:-1 tvg-id="ItalianFishingTV.it",Italian Fishing TV
+https://jmp2.uk/stvp-IT600001L6
