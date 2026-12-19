@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
+#EXTINF:-1 tvg-id="TVAlBayane.ci@SD" tvg-logo="https://i.imgur.com/Xs9oEG8.png" tvg-country="CI" tvg-language="fra" group-title="Religious",TV Al Bayane (1080p)
+https://api.albayane.ci/streams/tv/playlist.m3u8
