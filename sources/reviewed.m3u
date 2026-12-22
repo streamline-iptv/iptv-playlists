@@ -38,12 +38,6 @@ https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-
 #EXTINF:-1 tvg-id="Channel18GAC.us@SD",Channel 18 GAC (480p)
 https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8
 
-# reflect-monroe-public-access.cablecast.tv: Monroe Community Media, public access (US): monroecommunitymedia.org loads this host. Reviewed 2026-12-01.
-#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us@SD",Monroe Community Media Education Channel (1920p)
-https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
-#EXTINF:-1 tvg-id="MonroeCommunityMediaPublicAccessChannel.us@SD",Monroe Community Media Public Access Channel (1920p)
-https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8
-
 # reflect-montgomerycommunitymedia.cablecast.tv: Montgomery Community Media, public access (US): montgomerycommunitymediatv.org Cablecast public site loads this host. Reviewed 2026-12-01.
 #EXTINF:-1 tvg-id="Access19.us@SD",Access 19
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
@@ -71,6 +65,16 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f92b625c1ffbc0007
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ea7215005d66d0007e8128a/master.m3u8?advertisingId=&appName=web&appVersion=5.14.0-0f5ca04c21649b8c8aad4e56266a23b96d73b83a&app_name=web&clientDeviceType=0&clientID=6fbead95-26b1-415d-998f-1bdef62d10be&clientModelNumber=na&deviceDNT=false&deviceId=6fbead95-26b1-415d-998f-1bdef62d10be&deviceLat=19.4358&deviceLon=-99.1441&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=88.0.4324.150&marketingRegion=VE&serverSideAds=false&sessionID=b8e5a857-714a-11eb-b532-0242ac110002&sid=b8e5a857-714a-11eb-b532-0242ac110002&userId=
 #EXTINF:-1 tvg-id="PlutoTVTween.us",Pluto TV Tween (720p)
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5db0ae5af8797b00095c0794/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5db0ae5af8797b00095c0794&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=991&terminate=false&userId=
+
+# mdstrm.com (Mediastream accounts 6287fda8…, 6287fdc9…): Corporación Televicentro (HN): televicentro.hn embeds these exact mdstrm live-stream ids. Reviewed 2026-12-22.
+#EXTINF:-1 tvg-id="Canal5ElLider.hn@SD",Canal 5 El Líder
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
+#EXTINF:-1 tvg-id="TSi.hn@SD",TSi
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
+
+# livestream.telvue.com (account lexmedia1): Lexington Media Collaborative, public access (US): lexmedia.org/programming/live-streams/ embeds its TelVue player. Reviewed 2026-12-22.
+#EXTINF:-1 tvg-id="LPTV.us@SD",LPTV
+https://livestream.telvue.com/lexmedia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia1/stream1/playlist.m3u8
 
 # Official free sports channels on FAST platforms (docs/curator.md step 3). Each link is the
 # platform's own channel (via jmp2.uk, resolved and judged at build time), matched to iptv-org by
@@ -113,9 +117,6 @@ https://jmp2.uk/stvp-IN4600020Q3
 https://jmp2.uk/stvp-IN2100015RL
 #EXTINF:-1 tvg-id="wedotvCars.ch",wedotv Cars
 https://jmp2.uk/stvp-IN3300004EI
-# Added 2026-12-08 (probed ok): Motorvision's own FAST channel on Samsung TV Plus Germany.
-#EXTINF:-1 tvg-id="Motorvision.de",Motorvision
-https://jmp2.uk/stvp-DEBD2600005U6
 # Added 2026-12-15 (probed ok): RMC's own FAST channels (After Foot, Mecanic) on Samsung TV Plus France and Italian Fishing TV's own channel on Samsung TV Plus Italy.
 #EXTINF:-1 tvg-id="RMCAfterFootTV.fr",RMC After Foot TV
 https://jmp2.uk/stvp-FR1100002RF
@@ -123,3 +124,12 @@ https://jmp2.uk/stvp-FR1100002RF
 https://jmp2.uk/stvp-FR300003ZB
 #EXTINF:-1 tvg-id="ItalianFishingTV.it",Italian Fishing TV
 https://jmp2.uk/stvp-IT600001L6
+# Added 2026-12-22 (probed ok): the leagues' and networks' own FAST channels on Samsung TV Plus US (DP World Tour and MotoGP via C15 Studio, Yahoo Sports Network, Allen Media's Cars.TV).
+#EXTINF:-1 tvg-id="DPWorldTour.uk",DP World Tour
+https://jmp2.uk/stvp-US4600010KE
+#EXTINF:-1 tvg-id="MotoGPChannel.uk",MotoGP Channel
+https://jmp2.uk/stvp-US3500007C4
+#EXTINF:-1 tvg-id="YahooSportsNetwork.us",Yahoo Sports Network
+https://jmp2.uk/stvp-US3200012O8
+#EXTINF:-1 tvg-id="CarsTV.us",Cars.TV
+https://jmp2.uk/stvp-USAJ3504545A
