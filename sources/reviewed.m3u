@@ -16,14 +16,6 @@ https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
 #EXTINF:-1 tvg-id="BXOmni.us@SD",BX Omni (720p)
 https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
 
-# reflect-hudsonctv.cablecast.tv: Hudson Community Television, public/education/government access (US): hudsonctv.com Cablecast public site loads this host. Reviewed 2026-12-01.
-#EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us@SD",HCTV Educational Access Channel
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="HCTVGovernmentChannel.us@SD",HCTV Government Channel
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
-#EXTINF:-1 tvg-id="HCTVPublicAccessChannel.us@SD",HCTV Public Access Channel
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
-
 # reflect-vod-cmac.cablecast.tv: CMAC, Central Michigan public access (US): cmac.tv/public/ loads this host. Reviewed 2026-12-01.
 #EXTINF:-1 tvg-id="CMAC1.us@SD",CMAC 1
 https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8
@@ -75,6 +67,16 @@ https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
 # livestream.telvue.com (account lexmedia1): Lexington Media Collaborative, public access (US): lexmedia.org/programming/live-streams/ embeds its TelVue player. Reviewed 2026-12-22.
 #EXTINF:-1 tvg-id="LPTV.us@SD",LPTV
 https://livestream.telvue.com/lexmedia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia1/stream1/playlist.m3u8
+
+# reflect-creatv.cablecast.tv: CreaTV San Jose, public, community and education access (US): creatvsj.org links its Cablecast public site creatv.cablecast.tv (watch/1), the same account. Main-stream URLs probe dead, the stream-N renditions play. Reviewed 2026-12-29.
+#EXTINF:-1 tvg-id="CreaTVChannel15.us@SD",CreaTV Channel 15
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="CreaTVChannel27.us@SD",CreaTV Channel 27
+https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="CreaTVChannel28.us@SD",CreaTV Channel 28
+https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-id="CreaTVChannel30.us@SD",CreaTV Channel 30
+https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8
 
 # Official free sports channels on FAST platforms (docs/curator.md step 3). Each link is the
 # platform's own channel (via jmp2.uk, resolved and judged at build time), matched to iptv-org by
