@@ -1,0 +1,5 @@
+#EXTM3U x-tvg-url="https://doubo.tv/epg/doubo.xml.gz"
+#EXTINF:-1 tvg-id="BBSTV.ug@SD" tvg-logo="https://i.imgur.com/Hub1AXv.png" tvg-country="UG" tvg-language="lug" group-title="General",BBS TV
+https://bbstv.ug/hls/ch01/index.m3u8
+#EXTINF:-1 tvg-id="KTV.ug@SD" tvg-logo="https://i.imgur.com/IA8Srft.jpg" tvg-country="UG" tvg-language="eng;lug" group-title="General",KTV (1080p)
+https://stream.kingdommediaug.com/ktv/video.m3u8
